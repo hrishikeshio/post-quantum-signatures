@@ -22,7 +22,7 @@ At the smaller query volume, spending 388 more modeled gas than the cheapest ver
 
 ## Evidence and scope
 
-The byte-floor theorem applies across independent layer heights, full-capacity integer radices, word lengths and target sums, under the study's 10,000,000 expected signing-hash and 450 raw verifier-hash caps. It excludes FORS+C at both byte minima under either study occupancy predicate. The separate gas theorem establishes the first gas value at each byte minimum. The nine-row signing-work tradeoff was computed by exhaustive integer search. [Byte theorem](../split-universal/README.md) · [Gas theorem](../split-gas-at-minimum-size/README.md)
+The byte-floor theorem applies across independent layer heights, full-capacity integer radices, word lengths and target sums, under the study's 10,000,000 expected signing-hash and 450 raw verifier-hash caps. It excludes FORS+C at both byte minima under either study occupancy predicate. A combined Lean theorem proves that the nine rows above give every efficient signing-work and verifier-gas pair. For every feasible profile at the corresponding byte minimum, at least one row uses the same or less signing work and the same or less verifier gas. [Complete frontier theorem and source archive](exact/README.md) · [Byte theorem](../split-universal/README.md) · [Gas theorem](../split-gas-at-minimum-size/README.md)
 
 Both enumerations start from the same published list of remaining parameter ranges after the all-radix search bounds. The first repeats the original pair search in all 18 and 26 ranges, retains every passing row, and independently replays each displayed witness. The second requires exact byte equality from the start, finds the minimum radix by binary search, counts WOTS+C words by sliding polynomial sums, and tests every cutoff before the chosen one. It matches all 17 and 266 passing row counts and all nine pairs of costs. These counts use the search's layer-order convention. An exchange of equivalent layers can describe the same costs. [Search bounds and reproduction](../split-pors/README.md) · [Smaller-volume results](q16.json) · [Larger-volume results](q20.json)
 
@@ -42,7 +42,7 @@ cmp q20.json /tmp/q20.json
 python3 -B crosscheck.py ../split-pors /tmp
 ```
 
-To check the two attainment theorems, first rebuild the 54-module archive described in [the byte proof](../split-universal/README.md). Then run the command below using absolute paths. The script checks the pinned Lean and Mathlib revisions and compiles the proof at trust level zero.
+To check the nine profiles, comparison with the original profile and the exact retry count, first rebuild the 54-module archive described in [the byte proof](../split-universal/README.md). Then run the command below using absolute paths. The script checks the pinned Lean and Mathlib revisions and compiles both source files at trust level zero.
 
 ```sh
 bash check_witnesses.sh "$lean_root" "$mathlib" "$out/oleans" /tmp/frontier-check
