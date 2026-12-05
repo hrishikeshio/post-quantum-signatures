@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "imports": [
+    "Mathlib.Data.Nat.Choose.Bounds",
+    "Mathlib.Tactic"
+  ],
+  "source": "open Finset\n\nnamespace RadixWitness\n\n/-- The inclusion-exclusion count used by costs.sage, evaluated at the\ncomplementary digit sum (the number of remaining hash-chain steps). -/\ndef binom (n k : ℕ) := n.descFactorial k / k.factorial\n\nprivate theorem binom_eq (n k : ℕ) : binom n k = n.choose k :=\n  (Nat.choose_eq_descFactorial_div_factorial ..).symm\n\ndef term (w l e j : ℕ) : ℤ :=\n  (-1 : ℤ)^j * binom l j * binom (e-j*w+l-1) (l-1)\n\ndef prefixSum (w l e : ℕ) : ℕ → ℤ\n  | 0 => 0\n  | j+1 => prefixSum w l e j + term w l e j\n\ntheorem partial_eq (w l e n : ℕ) :\n    prefixSum w l e n = ∑ j ∈ range n,\n      (-1 : ℤ)^j * (l.choose j : ℤ) *\n      ((e-j*w+l-1).choose (l-1) : ℤ) := by\n  induction n with\n  | zero => simp [prefixSum]\n  | succ n ih => simp only [prefixSum, sum_range_succ, ih, term, binom_eq]\n\ndef wordCount (w l e : ℕ) : ℕ := (prefixSum w l e (e/w+1)).toNat\n\n/-- h=24 and d=2 in the attaining profiles. The count of accepted Octopus\nsubsets and the Octopus threshold are inputs from the exact tree recurrence. -/\ndef metrics (k a w l s m subsets : ℕ) : ℕ × ℕ × ℕ :=\n  let e := (w-1)*l - s\n  let c := wordCount w l e\n  let attempts := (w^l + c - 1) / c\n  let t := k*2^a\n  let oct := (binom t k + subsets - 1) / subsets\n  let bytes := 32 + 8 + 16*(24 + 2*l + k + m)\n  let verify := 1 + 24 + k + m + 2*(e+2)\n  let sign := 2*(2^12*(l*w+2)-1+attempts) + (3*t-1) + 2*oct\n  (bytes,verify,sign)\n\ntheorem full_costs :\n    metrics 9 13 24 28 480 83 548413957504506183422573325328384 =\n      (2792,449,9698479) ∧\n    metrics 8 16 22 29 450 95 368856360913341826384007936050397184 =\n      (3000,450,9903881) := by\n  exact ⟨rfl, rfl⟩\n\ntheorem floor_costs :\n    metrics 9 13 24 27 466 83 548413957504506183422573325328384 =\n      (2760,431,9675993) ∧\n    metrics 8 16 24 27 463 95 368856360913341826384007936050397184 =\n      (2936,448,9981219) := by\n  exact ⟨rfl, rfl⟩\n\n/-- Two attaining profiles in the full-word model. The clipped risk follows\nfrom the same (h,k,a) geometries previously checked in contribution 134. -/\ntheorem result :\n    let p : ℚ := 1 / 16777216\n    let secure := fun q k t : ℕ ↦\n      (∑ r ∈ range (q+1), (q.choose r : ℚ) * p^r * (1-p)^(q-r) *\n        ((min (r*k) t).choose k : ℚ) / t.choose k) ≤ (1/2 : ℚ)^128\n    secure 65536 9 73728 ∧ secure 1048576 8 524288 ∧\n    metrics 9 13 24 28 480 83 548413957504506183422573325328384 =\n      (2792,449,9698479) ∧\n    metrics 8 16 22 29 450 95 368856360913341826384007936050397184 =\n      (3000,450,9903881) := by\n  have prior := _root_.B_dd5722d396c04bdce0f482559fa1f913f6fedd93002ec1c471fe5e00dc135536.PorsProof.result\n  exact ⟨prior.1, prior.2.1, full_costs⟩\n\nend RadixWitness\n",
+  "theorem": "RadixWitness.result",
+  "dependencies": [
+    {
+      "id": "pr-134-ce9a6d1de2a9-45c3ef4c8966",
+      "bundle_hash": "dd5722d396c04bdce0f482559fa1f913f6fedd93002ec1c471fe5e00dc135536"
+    }
+  ]
+}

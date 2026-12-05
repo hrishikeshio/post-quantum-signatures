@@ -1,0 +1,68 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "8478d2aa076241405ba9a8067148df7db668d6c9",
+  "base": "8478d2aa076241405ba9a8067148df7db668d6c9",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "52314c9de96c86e30ebeaf3cde72134fe0da01bbe90e7accdefd2c49d230bd53",
+  "artifact_hash": "52314c9de96c86e30ebeaf3cde72134fe0da01bbe90e7accdefd2c49d230bd53",
+  "assembly_hash": "63a2f5f5333969a8071b6095e7e92d40deb103c902ee6ef9a52d1fbb90065ef9",
+  "proof_hash": "d8c5f9519c79d51d23d00061ef8db9cd4299e3434368dc36d6edc56cec616edd",
+  "statement_hash": "20d904aed186699d9c0503b9202eeaed001aa62060d647e3408946621d28b86b",
+  "proposition_hash": "94fc492f64d4aa5987a0bf683514a137a1aba431db8dbf5d3c089aad30e065ae",
+  "formal_statement": "theorem : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #5) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #5) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #5) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #4) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #4) #5)) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #9) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #8)) (app (app (app OfNat.ofNat.{0} Nat) 22) (app instOfNatNat 22)))) #7) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #11)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #7) #6)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #10) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #9))))) (app (app (app OfNat.ofNat.{0} Nat) 10000000) (app instOfNatNat 10000000))) (forall (app (app (app (app LE.le.{0} Rat) Rat.instLE) (app (app (app (app (app Finset.sum.{0,0} Nat) Rat) Rat.addCommMonoid) (app Finset.range (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20)))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20)))) #0))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) #13))) #0))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Rat) Rat) Rat) (app (app instHSub.{0} Rat) Rat.instSub)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) #13)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20)))) #0)))) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose (app (app (app (app Min.min.{0} Nat) instMinNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #12)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #12) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #11)))) #12)))) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #12) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #11))) #12)))))) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) (app (app NPow.toPow.{0} Rat) (app (app Monoid.toNPow.{0} Rat) Rat.monoid)))) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app OfNat.ofNat.{0} Nat) 3000) (app instOfNatNat 3000))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 36) (app instOfNatNat 36))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #13) #9)) #12)) #10))))))))))))))))))",
+  "canonical_semantics": {
+    "definitions": [],
+    "levelParams": [],
+    "type": "85c09a8da60e058e71d4e45cc018395e7229e2155aac6a9b44feced23d71c18e",
+    "version": 1
+  },
+  "theorem": "B_52314c9de96c86e30ebeaf3cde72134fe0da01bbe90e7accdefd2c49d230bd53.PorsSingle.result",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_52314c9de96c86e30ebeaf3cde72134fe0da01bbe90e7accdefd2c49d230bd53.PorsSingle.result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "b651a98cb851fdd1b63dca4044bc25e89c2287ab0801732d08227c8560d338b8",
+    "baseline_hash": "1037719f09cb59b21a494aa3877d90be5ae6ff8e9fbdad40c072a8e4c2322903",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

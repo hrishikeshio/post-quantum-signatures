@@ -1,0 +1,196 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "1111111111111111111111111111111111111111",
+  "base": "2222222222222222222222222222222222222222",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "8dfcc5264acdc58748d2441a0780930af0949cc67c6be91a70e5282d08ae1b6a",
+  "artifact_hash": "8dfcc5264acdc58748d2441a0780930af0949cc67c6be91a70e5282d08ae1b6a",
+  "assembly_hash": "159c6ebb5944e5ab88b8093abfc51a6969b5c89bbc8a4219c6e0331e47cbbf25",
+  "proof_hash": "9b63c7d2a75e2479950ac10462f7d81ecc6fa6e01c36076c1228d171534ed160",
+  "statement_hash": "46038f623cd45e8c5fb7fe7cda4b498465a3d01bf22d76349e236eecee12ceda",
+  "proposition_hash": "a215eed1192324d03a3fa219ca35a84154d9784500fc06093ebd570284d1ee3c",
+  "formal_statement": "theorem : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app List.{0} Bool) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #6) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) #6) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) #7)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #8) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #7) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) #4) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app SELF.PorsLower.exponent #3)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #10) (app (app Nat.choose #6) #7))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app Finset.sum.{0,0} Nat) Nat) Nat.instAddCommMonoid) (app Finset.range #5)) (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app SELF.PorsLower.lowerMass (app (app (app SELF.PorsLower.powLower #11) #9) #5)) (app SELF.PorsLower.exponent #5)) #10) #0)) (app (app Nat.choose (app (app (app (app Min.min.{0} Nat) instMinNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #8)) #7)) #8)))))) (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #10) (app SELF.PorsLower.exponent #5))) (app (app Nat.choose #7) #8))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app Finset.sum.{0,0} Nat) Nat) Nat.instAddCommMonoid) (app Finset.range (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app SELF.PorsLower.exponent #5)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app SELF.PorsLower.weight (app SELF.PorsLower.exponent #6)) #11) #0)) (app (app Nat.choose (app (app (app (app Min.min.{0} Nat) instMinNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #9)) #8)) #9))))))))))))))))))\ndef SELF.PorsLower.exponent : (forall (app List.{0} Bool) Nat) := (lambda (app List.{0} Bool) (app (app (app (app List.brecOn.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) SELF.PorsLower.exponent._f))\ndef SELF.PorsLower.exponent._f : (forall (app List.{0} Bool) (forall (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) Nat)) := (lambda (app List.{0} Bool) (lambda (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) (app (app (app (app (app SELF.PorsLower.exponent.match_1.{(succ 0)} (lambda (app List.{0} Bool) (forall (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) Nat))) #1) (lambda Unit (lambda (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) (app List.nil.{0} Bool)) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))))) (lambda Bool (lambda (app List.{0} Bool) (lambda (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) (app (app (app List.cons.{0} Bool) #1) #0)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (proj PProd 0 #0)) (proj PProd 0 #0))) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #2) Bool.true)) (app (app instDecidableEqBool #2) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))))))) #0)))\ndef SELF.PorsLower.exponent.match_1 : (forall (forall (app List.{0} Bool) (Sort u0)) (forall (app List.{0} Bool) (forall (forall Unit (app #2 (app List.nil.{0} Bool))) (forall (forall Bool (forall (app List.{0} Bool) (app #4 (app (app (app List.cons.{0} Bool) #1) #0)))) (app #3 #2))))) := (lambda (forall (app List.{0} Bool) (Sort u0)) (lambda (app List.{0} Bool) (lambda (forall Unit (app #2 (app List.nil.{0} Bool))) (lambda (forall Bool (forall (app List.{0} Bool) (app #4 (app (app (app List.cons.{0} Bool) #1) #0)))) (app (app (app (app (app List.casesOn.{u0,0} Bool) (lambda (app List.{0} Bool) (app #4 #0))) #2) (app #1 Unit.unit)) (lambda Bool (lambda (app List.{0} Bool) (app (app #2 #1) #0))))))))\ndef SELF.PorsLower.lowerMass : (forall Nat (forall Nat (forall Nat (forall Nat Nat)))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app Nat.brecOn.{(succ 0)} (lambda Nat Nat)) #0) (app (app (app SELF.PorsLower.lowerMass._f #3) #2) #1))))))\ndef SELF.PorsLower.lowerMass._f : (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app Nat.below.{(succ 0)} (lambda Nat Nat)) #0) Nat))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda (app (app Nat.below.{(succ 0)} (lambda Nat Nat)) #0) (app (app (app (app (app SELF.PorsLower.lowerMass.match_1.{(succ 0)} (lambda Nat (forall (app (app Nat.below.{(succ 0)} (lambda Nat Nat)) #0) Nat))) #1) (lambda Unit (lambda (app (app Nat.below.{(succ 0)} (lambda Nat Nat)) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #6))) (lambda Nat (lambda (app (app Nat.below.{(succ 0)} (lambda Nat Nat)) (app Nat.succ #0)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (proj PProd 0 #0)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #5) #1))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #4) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #1) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))))) #0))))))\ndef SELF.PorsLower.lowerMass.match_1 : (forall (forall Nat (Sort u0)) (forall Nat (forall (forall Unit (app #2 (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (forall (forall Nat (app #3 (app Nat.succ #0))) (app #3 #2))))) := (lambda (forall Nat (Sort u0)) (lambda Nat (lambda (forall Unit (app #2 (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (lambda (forall Nat (app #3 (app Nat.succ #0))) (app (app (app (app Nat.casesOn.{u0} (lambda Nat (app #4 #0))) #2) (app #1 Unit.unit)) (lambda Nat (app #1 #0)))))))\ndef SELF.PorsLower.powLower : (forall Nat (forall Nat (forall (app List.{0} Bool) Nat))) := (lambda Nat (lambda Nat (lambda (app List.{0} Bool) (app (app (app (app List.brecOn.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) (app (app SELF.PorsLower.powLower._f #2) #1)))))\ndef SELF.PorsLower.powLower._f : (forall Nat (forall Nat (forall (app List.{0} Bool) (forall (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) Nat)))) := (lambda Nat (lambda Nat (lambda (app List.{0} Bool) (lambda (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) (app (app (app (app (app SELF.PorsLower.exponent.match_1.{(succ 0)} (lambda (app List.{0} Bool) (forall (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) #0) Nat))) #1) (lambda Unit (lambda (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) (app List.nil.{0} Bool)) #5))) (lambda Bool (lambda (app List.{0} Bool) (lambda (app (app (app List.below.{(succ 0),0} Bool) (lambda (app List.{0} Bool) Nat)) (app (app (app List.cons.{0} Bool) #1) #0)) (let Nat (proj PProd 0 #0) (let Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #0)) #7) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #4) Bool.true)) (app (app instDecidableEqBool #4) Bool.true)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #7)) #8)) #0))))))) #0)))))\ndef SELF.PorsLower.weight : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app Nat.choose #2) #0)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #1) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) #0))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "exponent"
+        ],
+        "type": "a50738651299efda61dc53000c5afac033684be3f4671dbf0f85f8de7ac17002",
+        "value": "303bda25252e1a3bbe56d789295180e42f98c657334eb0fea36809d0ffd97b46"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "exponent",
+          "_f"
+        ],
+        "type": "fdb314053403073e52edbe375ff057a410bd0aba06cee2be1c4425780b7a9722",
+        "value": "4f64e52d05c75240b6ab1087afd1933c0f4c8d524824f56c77da3217e1127ed9"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "exponent",
+          "match_1"
+        ],
+        "type": "e680b4e1cf0eab889f1d218feae6a6dca8a4db2fae00aaa3c796f50dadf3209b",
+        "value": "5ce5c772f855b482d270518573fb615d86306ad987550c78159f941474080197"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "lowerMass"
+        ],
+        "type": "2be6596be84fb2016fd5a75c7729bc62a6625b72a4528e401fc491f5704a9a5d",
+        "value": "c51a5293b8d1211e4c711086d6b4612c59e0ad9b32dbec9af8552a2bb8f0d0f2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "lowerMass",
+          "_f"
+        ],
+        "type": "21d0d0bde5881ca342300b0264479915152cf35c7770b904abaf347e5a0be884",
+        "value": "e80282e8e1e0816d8614f4939f20deba6e3e20d8770128bc306e37c19d6b5910"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "lowerMass",
+          "match_1"
+        ],
+        "type": "c1381c04d8eedb3425a1898193c8781e06ea7bd705d9b7052a807746b24eb1ed",
+        "value": "db5c93b8ea01ec86d505895c3a1e6dee8e25d0d5ad2fea9f462468993d74c1b3"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "powLower"
+        ],
+        "type": "789329819dd365846f6ab556d7cc7d30964e4ffed2a90c26f68eceed945d50fb",
+        "value": "b6ff1cd2939d377152d96317cd34d16bf9dd5dc1790d78776338c9db783397e7"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "powLower",
+          "_f"
+        ],
+        "type": "4a223dce141c595d321684cd6b6b18c9c7c208c169b902c1f7ecd4749f3bb011",
+        "value": "1bfb8557c5d1048fdaeedcf4637e2fdf55b7a27dc264f1bee0ff511cf25db111"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsLower",
+          "weight"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "c83a0929cb47f5ec1d3b5a8263f1d95fbc6424b6adb5a160015232cd072880c8"
+      }
+    ],
+    "levelParams": [],
+    "type": "728eece5b4003ad5e49b217c6b0f89f5a34f1f1eb0a1964d9e714723f7d0982b",
+    "version": 1
+  },
+  "theorem": "B_8dfcc5264acdc58748d2441a0780930af0949cc67c6be91a70e5282d08ae1b6a.PorsLower.result",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_8dfcc5264acdc58748d2441a0780930af0949cc67c6be91a70e5282d08ae1b6a.PorsLower.result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "bdc573c958aacff2de96a5f40c2e46f6b59637581a015991772129670614d340",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "78bd1138a43a4ce0bc26489baaf465792be14549834feb38f52181ca8845ddcc",
+    "baseline_hash": "89a6dc756b5b59a8b410f0232d4ecced4f746feabb717dbc76f2fff58d4d7fa5",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes.",
+  "local_check": true,
+  "diagnostics": {
+    "sourceBytes": 5163,
+    "bundleBytes": 5518,
+    "reachableDefinitions": [
+      "exponent",
+      "lowerMass",
+      "powLower",
+      "weight"
+    ],
+    "rawSpecBytes": 828,
+    "estimatedStatementBytes": 7770,
+    "statementLimitBytes": 32768,
+    "estimatedEvidenceBytes": 15788,
+    "evidenceLimitBytes": 65536,
+    "verifierTimeoutSeconds": 1100,
+    "warnings": []
+  },
+  "assessment": "Isolated proof check of these local files. The worker must independently check the exact signed PR; this is not a merit decision or an award."
+}
