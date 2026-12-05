@@ -15,6 +15,8 @@ The theorem compiled at trust level zero. Its serialized proof is 66,192,199 byt
 
 TrackZone1 introduced the original 2,984-byte construction. The witness using independent radices lowers its modeled gas from 213,007 to 211,454, while expected signing work rises from 9,239,482 to 9,888,063 hashes. At the lower signing volume the previous uniform witness used 205,663 modeled gas. [TrackZone1's construction](https://github.com/MuncleUscles/post-quantum-signatures/pull/154) · [Exact signature-size proof and witness parameters](../split-universal/README.md)
 
+At the same 2,984-byte size, three other parameter choices reduce both modeled verifier gas and expected signing work relative to TrackZone1's original witness. One uses 212,036 gas and 9,217,353 signing hashes. [Signing-work and verifier-gas tradeoffs at both byte minima](../split-signing-frontier/README.md)
+
 ## Replay
 
 The [complete source archive](checked-source.zip) adds seven Lean modules to the original 54 byte-minimum modules. The [manifest](sources.json) records every module hash. To replay it, use Lean 4.36.0 commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`, the release archive pinned in `pins.json`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, and verifier protocol checkout `5c34c5d6d50e8e4da0932cbbf3d692315ea662f7`. The replay requires Python 3.11 or newer and bubblewrap.

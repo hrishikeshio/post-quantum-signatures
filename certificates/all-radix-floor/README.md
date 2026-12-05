@@ -40,7 +40,7 @@ Removing the 450-hash verifier cap gives full-word minima of 2,536 and 2,732 byt
 
 ## Independently chosen layer parameters
 
-Allowing each layer its own height, radix, length and target gives PORS+FP signatures of 2,792 and 2,984 bytes at the two query budgets. A Lean theorem excludes every FORS+C signature up to and including these two sizes under both study occupancy predicates, for all positive tree counts and every grinding depth at least as large as the FORS tree depth. The global PORS+FP lower bound in this larger model uses exhaustive integer enumeration. [Mixed-layer witnesses](split-witness/README.md) · [Universal FORS+C exclusion](split-fors-lower/README.md) · [PORS+FP enumeration](split-pors/README.md)
+Six local checkers accepted the Lean proof that every feasible signature has at least 2,792 or 2,984 bytes at the respective query budgets, even when layers choose their heights, radices, lengths and targets independently. The theorem constructs PORS+FP witnesses at both sizes and proves that FORS+C exceeds each size under either study occupancy predicate. A separate Lean theorem proves that the least modeled verifier gas at those sizes is 205,469 and 211,454, respectively. [Size theorem and checker receipts](split-universal/README.md) · [Gas theorem](split-gas-at-minimum-size/README.md) · [Independent PORS+FP enumeration](split-pors/README.md)
 
 ## Reproduce the exhaustive calculation
 
