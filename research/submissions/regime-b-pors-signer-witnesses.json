@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "Certify 2,536- and 2,732-byte PORS+FP profiles under the Regime B signer cap",
+  "claim": "For PORS+FP, Lean proves that the full-word tuples (h,d,k,a,w,l,S,m) (18,2,9,15,566,14,5809,101) and (27,3,10,12,371,15,4161,86) have 2,536 and 2,732 signature bytes and expected signer work of 9,846,229 and 9,990,836 hashes when supplied with 248,666 and 131,946 rounded Octopus trials. The native theorem derives the fixed-sum WOTS cardinalities and full 128-bit word capacity. The companion Lean attainment proof derives the Octopus trial counts and first accepted cutoffs and checks the exact clipped occupancy risk at the two signing-query budgets.",
+  "novelty": "Earlier PORS+FP witnesses and all-depth byte minima kept a 450-hash verifier cap. These profiles use radices 566 and 371 under the 10,000,000-hash signer cap. The native proof evaluates their actual fixed-sum word cardinalities, signer workload, and byte cost.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/tree/00d4244949b27dd5e419d988037f55918b8aa7a6",
+      "relationship": "Pinned cost, byte, first-cutoff and occupancy formulas."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/134",
+      "relationship": "Earlier dual-hash-cap PORS+FP witnesses and exact occupancy methods."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/136",
+      "relationship": "Earlier WOTS+C layer counting and fixed-profile completion bound."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/137",
+      "relationship": "Earlier full-word size optima under the 450-verifier-hash cap and a distinct verifier-uncapped single-tree lower bound. Both new witnesses have multiple hypertree layers and exceed 450 verifier hashes."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/141",
+      "relationship": "Earlier dual-hash-cap verifier/byte Pareto frontier."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/142",
+      "relationship": "Distinct verification-gas objective and dual-hash-cap witnesses."
+    }
+  ],
+  "research_direction": "Regime B: signer-bounded PORS+FP signature bytes with unrestricted verification work",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/tree/00d4244949b27dd5e419d988037f55918b8aa7a6",
+        "title": "EVM-SPHINCs-Parameters",
+        "authors": [
+          "Nicolas Consigny",
+          "Blockstream Research"
+        ],
+        "relationship": "Supplies the PORS+FP chooser and cost conventions used in the theorem.",
+        "priority_evidence": "Pinned revision 00d42449 predates this search."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/137",
+        "title": "Full-word SPHINCS− byte floors",
+        "authors": [
+          "Hrishikesh Huilgolkar (@hrishikeshio)"
+        ],
+        "relationship": "Supplies the earlier optimization model and dual-cap comparison.",
+        "priority_evidence": "Merged result on the canonical research branch."
+      }
+    ],
+    "discovery_basis": "Exhaustive integer signer-only search, followed by independent exact arithmetic and Lean proofs of both concrete witnesses."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/regime-b-pors-signer-witnesses.json",
+    "reproduce": "Run pnp check research/submissions/regime-b-pors-signer-witnesses.json --lean using the track's pinned Policy 6 checker."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xf3C292732BDcb60C83aFf4624aF65d1e89C42696",
+    "contributions": "Hrishikesh Huilgolkar (@hrishikeshio) is the contributor and credit recipient. AI-assisted tools were used for search, formalization, cross-checks and submission preparation."
+  },
+  "limitations": "The native signer calculation uses the stated Octopus trial inputs. The separate standalone proof derives those inputs and verifies first cutoff, clipped risk and universal exclusions. The profiles require 4,335 and 4,297 modeled verifier hashes. The model assumes uniform radix digits and classical occupancy. Implementation security and a QROM reduction are outside its scope."
+}
