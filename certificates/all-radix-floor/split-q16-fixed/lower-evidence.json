@@ -1,0 +1,251 @@
+{
+  "result": "pass",
+  "scope": "standalone six-kernel release replay and Mathlib-only audit",
+  "theorem": "SplitQ16Fixed.lower",
+  "source_hashes": {
+    "GasOnlyMinima.lean": "be17111faf6715ab4840481e371d446a0e56dd9151b0bf88263709bca68227da",
+    "SplitShape.lean": "b53393894181d6de92df3a4556103b2fd42902c001ecd4d3543b03405087f090",
+    "SplitQ16Shape.lean": "93e3f6843fbd82269e53e11fa1a81d39732c0a5a313fe6feeb30c09d5dffcc4f",
+    "SplitQ16Counts.lean": "389b9093d8b033289d4950b3718a2d4c4fdb54e46a14af46ab7f5be242008150",
+    "SplitQ16Geometry.lean": "f5eddb3a94a4d57ba48f3fa732855a77782457393cc390fd01830e4ea66f11d0",
+    "SplitQ16Fixed.lean": "e94d5749d0d857f99cbcaefb298576783e6a5fbd22cb3ba82d024797fd028160"
+  },
+  "export_sha256": "340bf37945b733e909aad9c8e4adff55d489b078f535de3059464e65ce368a0b",
+  "export_bytes": 38954065,
+  "baseline_sha256": "89f7e30d20eed69b3b794b775316ce55325beb987ace4397376e2256e4db08de",
+  "baseline_declarations": 8909,
+  "reachable_declarations": 8986,
+  "untrusted_reachable_declarations": 385,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "source_sha256": "e94d5749d0d857f99cbcaefb298576783e6a5fbd22cb3ba82d024797fd028160",
+  "lean_release_archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+  "kernels": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "successful_kernel_checks": {
+    "leanchecker": {
+      "report": "kernels/report.json",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          3
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+      "command": [
+        "/opt/lean/bin/leanchecker",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 67.021,
+      "stdout": {
+        "file": "leanchecker.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "leanchecker.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "leanchecker-paranoid": {
+      "report": "kernels/report.json",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          3
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+      "command": [
+        "/opt/lean/bin/leanchecker-paranoid",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 105.96,
+      "stdout": {
+        "file": "leanchecker-paranoid.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "leanchecker-paranoid.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "lean4lean": {
+      "report": "kernels/report.json",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          3
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "command": [
+        "/opt/lean/bin/lean4lean",
+        "--import",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 83.669,
+      "stdout": {
+        "file": "lean4lean.stdout",
+        "bytes": 1194,
+        "sha256": "e90d1b1c0f1745c58992032fcb34a4e8b6a2c1a71279604532187acff3cde0aa"
+      },
+      "stderr": {
+        "file": "lean4lean.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "nanoda": {
+      "report": "kernels/report.json",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          3
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+      "command": [
+        "/opt/lean/bin/nanoda_bin",
+        "/input/nanoda.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 100.737,
+      "stdout": {
+        "file": "nanoda.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "nanoda.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "con-leche": {
+      "report": "kernels/report.json",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          3
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+      "command": [
+        "/opt/lean/bin/con-leche",
+        "--verified",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 123.245,
+      "stdout": {
+        "file": "con-leche.stdout",
+        "bytes": 51,
+        "sha256": "557cf5846f5ffa5edabad119eba7e362c069eda6329db8b1997d4f7b00dfcbaa"
+      },
+      "stderr": {
+        "file": "con-leche.stderr",
+        "bytes": 162,
+        "sha256": "6705e65c397918977c7d1da98d494d4c37d4cd44b9b890b467bd781ae3ed4f59"
+      }
+    },
+    "con-ron": {
+      "report": "kernels/report.json",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          3
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "command": [
+        "/opt/lean/bin/con-ron",
+        "--verified",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 221.356,
+      "stdout": {
+        "file": "con-ron.stdout",
+        "bytes": 49,
+        "sha256": "ea96fa1845e58408df870f19d47e33a97cae8dea8bd20de3692164a00d87f373"
+      },
+      "stderr": {
+        "file": "con-ron.stderr",
+        "bytes": 160,
+        "sha256": "b765c67dc18be0dc15dcc90598f61f229ab4784e48fadf939807cea16858ae8c"
+      }
+    }
+  },
+  "audit_sha256": "7a5d0b9dff2cc08bf90dc4f4646e151251cac2643155d8ab17c217a789969099",
+  "runner_sha256": "cb0731db19d8367b65e4bc2031dbe68e4d0d2a56cf8a387b282ef954c8b05688",
+  "kernel_receipts": {
+    "sha256": "e60fa4363fa34da99985c061292ec4ca4605157c5078245208c98c7936dc39d4",
+    "members": {
+      "baseline/audit.json": "7a5d0b9dff2cc08bf90dc4f4646e151251cac2643155d8ab17c217a789969099",
+      "kernels/con-leche.stderr": "6705e65c397918977c7d1da98d494d4c37d4cd44b9b890b467bd781ae3ed4f59",
+      "kernels/con-leche.stdout": "557cf5846f5ffa5edabad119eba7e362c069eda6329db8b1997d4f7b00dfcbaa",
+      "kernels/con-ron.stderr": "b765c67dc18be0dc15dcc90598f61f229ab4784e48fadf939807cea16858ae8c",
+      "kernels/con-ron.stdout": "ea96fa1845e58408df870f19d47e33a97cae8dea8bd20de3692164a00d87f373",
+      "kernels/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+      "kernels/lean4lean.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/lean4lean.stdout": "e90d1b1c0f1745c58992032fcb34a4e8b6a2c1a71279604532187acff3cde0aa",
+      "kernels/leanchecker-paranoid.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/leanchecker-paranoid.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/leanchecker.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/leanchecker.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/nanoda.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/nanoda.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/report.json": "33d4855817507d87662f4b13a56149352d34577bcc4cda8564df955d4e789a64"
+    }
+  }
+}

@@ -36,3 +36,5 @@ done
 The selected declaration is `SplitForsLower.exclusion`. The local trust-zero check reported only `propext`, `Classical.choice` and `Quot.sound`. The 36,294,710-byte serialized proof has SHA-256 `f7f2da7f47a7ce743a3635f7539bf00031649c7876ff4ff7baeec6ac7fb76246`. [Lean output](elaboration.log)
 
 A fresh baseline built from Init and the pinned Mathlib imports covered 8,521 reachable declarations. The audit checked 335 declarations outside that trusted baseline. [Dependency and axiom audit](dependency-audit.json)
+
+All six pinned release checkers accepted that same serialized proof, including Nanoda and the two CON checkers in verified mode. [Individual commands, runtimes and exit codes](kernels/report.json)
