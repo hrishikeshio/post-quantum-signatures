@@ -36,6 +36,10 @@ With a 189,168-gas verification ceiling and a 10,000,000-hash signer ceiling, th
 
 Removing the 450-hash verifier cap gives full-word minima of 2,536 and 2,732 bytes. The two attaining signatures use 4,335 and 4,297 verification hashes. The Lean theorem covers the two families and every positive layer count. [Exact signer-only minima, Sage costs and replay](signer-only/README.md) Restricting to exactly one tree gives 2,932 and 3,764 bytes at the same query budgets. [Exact single-tree signer-only proof](signer-only-single/README.md)
 
+## Independently chosen layer parameters
+
+Allowing each layer its own height, radix, length and target gives PORS+FP signatures of 2,792 and 2,984 bytes at the two query budgets. A Lean theorem excludes every FORS+C signature up to and including these two sizes under both study occupancy predicates, for all positive tree counts and every grinding depth at least as large as the FORS tree depth. The global PORS+FP lower bound in this larger model uses exhaustive integer enumeration. [Mixed-layer witnesses](split-witness/README.md) · [Universal FORS+C exclusion](split-fors-lower/README.md) · [PORS+FP enumeration](split-pors/README.md)
+
 ## Reproduce the exhaustive calculation
 
 Run `python3 verify.py` here with Python 3.12 or newer and normal assertions enabled. The calculations use the standard library. They bound the search using the cost and capacity inequalities, certify the clipped-risk inequality at both attaining PORS tuples using an upper bound from factorial moments, and count every feasible strict improvement. The FORS audit uses outward-rounded probability intervals. The PORS audit uses downward-rounded positive terms for exclusions and integer Octopus subtree counts for the final candidates. No numerical tolerance decides an inequality.

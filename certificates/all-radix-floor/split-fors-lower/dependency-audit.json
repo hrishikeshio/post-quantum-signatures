@@ -1,0 +1,35 @@
+{
+  "result": "pass",
+  "theorem": "SplitForsLower.exclusion",
+  "source_sha256": {
+    "GasOnlyMinima.lean": "be17111faf6715ab4840481e371d446a0e56dd9151b0bf88263709bca68227da",
+    "Global.lean": "029f285a94d25602a04e10039d40add292cfb5b36197faa4cf70bcd06a27a9b1",
+    "SingleMinima.lean": "5d413d93d333df3c0b9410d99f9b5e8b457c7a7b5301e7e589ab02afe8352720",
+    "StockFors.lean": "1ebecd7adabd665902a1ababf5a00874f94e5dd020b16fb4dd2596736b0944fe",
+    "StockJoint.lean": "924f15128491a97f90dbb78e6c948e56e811aa1fbab92ad242e277643168e91a",
+    "StockKOne.lean": "2ee1cf38101108652adcd0819aca4cdbc6ac182d0382144faff7a07c52547a7c",
+    "RiskAtlas.lean": "046ce99e13a6905e5ed6c3884a7f89458bb3cf9f69efa3f0008e70142412a687",
+    "WordTable.lean": "f8d82a23ffbb4d1f4b609b58b51030a07024a348e1aaf2bdda637e818245a6b3",
+    "Geometry.lean": "72f46909656618423ecd4104e1f2d80762cdb8360e4a36b249c88a0f76f80565",
+    "Affine.lean": "6450968c42f4f9b7f40e5a52f54d92a6ef6957e22f102d8b7e1c049fdd42f605",
+    "Coverage.lean": "05361a8079a06a76f42ac01a919b2caee1dd78f74aa62dafe684b0333894a3e9",
+    "CornerCore.lean": "4133a8ceb1beebe35463e6edb0df1720325dab0c1048194e7cd6e8466f64438c",
+    "CornerTable.lean": "a477028ddef34a4f792fc02509811221b789780f1b98d699992279e2587ae4c7",
+    "Cone.lean": "05570af3856591d38cd04e94caca6c5363e2d3af9662121e7c85e92d6e31db5a",
+    "CornerProof.lean": "740ec695328f80f844ed5190ba11cc9eb2f8d1974e15ab3d3b624a31a32029e3",
+    "SplitForsLower.lean": "ab49a2e4e0e8864a9b8f8cf48385d03d05c71bac88b388e43fcba03cda514bcc"
+  },
+  "export_bytes": 36294710,
+  "export_sha256": "f7f2da7f47a7ce743a3635f7539bf00031649c7876ff4ff7baeec6ac7fb76246",
+  "baseline_sha256": "d449c352f98f5e65d55e689fb188695d71f695459a5eab5ea7a7eda63d68b638",
+  "reachable_declarations": 8521,
+  "untrusted_reachable_declarations": 335,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}
