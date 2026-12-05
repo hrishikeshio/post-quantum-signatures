@@ -1,0 +1,31 @@
+{
+  "result": "pass",
+  "scope": "fresh Mathlib-only baseline dependency audit",
+  "theorem": "SplitWitness.attained",
+  "reachable_declarations": 8660,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "baseline_declarations": 8685,
+  "protocol_revision": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "imports": [
+    "Init",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.Order.Floor.Div",
+    "Mathlib.Combinatorics.Enumerative.Stirling",
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.Data.Nat.Choose.Bounds",
+    "Mathlib.Data.Sym.Card",
+    "Mathlib.Tactic"
+  ],
+  "candidate_sha256": "9392d9a7703e8e8963d40405c9e26bf9fe22f8869d454d651aea74c42a5f6045",
+  "baseline_sha256": "1e22a29496617beee453dec5d366e401e4452baa70479fed48fedd0f56b65d51"
+}
