@@ -1,0 +1,2 @@
+'FullWordPorsModel.exactWorkLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=30.91 peak_rss=3212720 exit=0

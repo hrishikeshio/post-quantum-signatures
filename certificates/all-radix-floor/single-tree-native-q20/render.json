@@ -1,0 +1,23 @@
+{
+  "result": "pass",
+  "scope": "local native bundle assembly, trust-zero compile and rendered Mathlib audit",
+  "native_proof_and_statement_json_bytes": 41327,
+  "bundle_bytes": 30396,
+  "bundle_sha256": "47f2a927c292b3610337cb6336a80031e0f0fca17873d39cae8976c6b5ce5838",
+  "source_sha256": "55cc5e296b12955b1075ec9c4c057736d297c799627a03ce3982a640305bf5b0",
+  "bundle_source_bytes": 29586,
+  "candidate_source_sha256": "9e63218f3215a87e20d3498e2a327a27fa2b3729872dd9b5552753677f6e7a40",
+  "target": "B_47f2a927c292b3610337cb6336a80031e0f0fca17873d39cae8976c6b5ce5838.oneTreeFullWordPors20",
+  "statement_bytes": 10228,
+  "statement_hash": "5e2febacb84e1afb7fb419c16798bb83de6bdea1b47a29dfbea6fff4993c9d32",
+  "definitions_hash": "5303506d95a6d1963b6919431351968079ea37cbc7e454bcee35c5dd1d14d85a",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable": 6687,
+  "proof_bytes": 27480579,
+  "export_sha256": "a9f2868489c6ca7f701e7828389edf468d77485238660409fc4458630dcbaabc",
+  "baseline_sha256": "f33efc32d0da98f3f290cc33e4dd1fa2941ac8792679e374252fbafd13573add"
+}
