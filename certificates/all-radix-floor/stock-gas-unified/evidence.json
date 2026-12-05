@@ -1,0 +1,31 @@
+{
+  "result": "pass",
+  "scope": "standalone trust-zero Lean composition",
+  "theorem": "StockGasMinima.results",
+  "trust_level": 0,
+  "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_version": "4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "command": "STOCK_CPU=1 bash replay.sh joint",
+  "cpu_affinity": [
+    1
+  ],
+  "virtual_address_space_bytes": 25769803776,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_sha256": "b2a944145d383cc69342807f6aba8419d08013787bb62c50f5424c2418bf0c17",
+  "compiled_object_sha256": "d82cd2e904ed82f3c5c6b4361b96bd8019a2c570567de460c111e19c3b4c5094",
+  "compile_log_sha256": "338e04ef4d94bfd78f8a4caddd0b35450632054e3a63bc474ac83fd0016b2db8",
+  "dependency_source_hashes": {
+    "original StockMinimum.lean": "5805d9edf9a73ba1413bc09dbe5435e03fa0344146a92bcd5c0e962a65bde1a4",
+    "RawBudget.lean": "e5878551155642abb522e084168fb4f0a0608bc589dfd72524fc979fe83f4ad7",
+    "StockGasTransfer.lean": "03565129004892aba4b809402b7085a476f03b9c14861bc5dddcee5c2bbb229d"
+  },
+  "dependency_object_hashes": {
+    "RawBudget.olean": "4537e3267ddcd2d03d35e967e885401d638d56dcdc47b8d9ce07cf3b67331262",
+    "StockGasTransfer.olean": "ed5e7257af2c81b981b135ab0565bd40893533656b9db5da7014328f3f7e5ece"
+  }
+}
