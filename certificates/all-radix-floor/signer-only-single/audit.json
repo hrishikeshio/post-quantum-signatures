@@ -1,0 +1,22 @@
+{
+  "result": "pass",
+  "scope": "standalone dependency/axiom audit",
+  "theorem": "SignerOneBytes.minima",
+  "reachable_declarations": 9714,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "baseline_declarations": 9326,
+  "protocol_revision": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "candidate_sha256": "ada8eb093049f016e2ebfbf19f4417a0c5c7fb1bb78184fa40f412c2d8cee153",
+  "baseline_sha256": "09ce0632f954b57a7f5e70c63f15d08e57a99f6e4f9f132e1bcf47b8741db442"
+}

@@ -1,0 +1,21 @@
+{
+  "log_queries": 16,
+  "minimum": 2932,
+  "params": [
+    12,
+    1,
+    11,
+    16,
+    85,
+    20,
+    1243
+  ],
+  "sign": 9994974,
+  "raw": 601,
+  "cutoff": 138,
+  "source_gas": 251016,
+  "search": {
+    "relaxed": 3,
+    "radices": 6
+  }
+}

@@ -26,7 +26,7 @@ The standalone Lean theorem proves both exact one-tree minima under the two hash
 
 ## Signer budget with unrestricted verification
 
-Removing the 450-hash verifier cap gives full-word minima of 2,536 and 2,732 bytes. The two attaining signatures use 4,335 and 4,297 verification hashes. The Lean theorem covers the two families and every positive layer count. [Exact signer-only minima, Sage costs and replay](signer-only/README.md)
+Removing the 450-hash verifier cap gives full-word minima of 2,536 and 2,732 bytes. The two attaining signatures use 4,335 and 4,297 verification hashes. The Lean theorem covers the two families and every positive layer count. [Exact signer-only minima, Sage costs and replay](signer-only/README.md) Restricting to exactly one tree gives 2,932 and 3,764 bytes at the same query budgets. [Exact single-tree signer-only proof](signer-only-single/README.md)
 
 ## Reproduce the exhaustive calculation
 
