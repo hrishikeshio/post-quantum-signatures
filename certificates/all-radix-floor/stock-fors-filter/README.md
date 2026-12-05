@@ -2,6 +2,8 @@
 
 **Hrishikesh Huilgolkar (@hrishikeshio)**
 
+The stock FORS+C domain in this certificate uses at least two FORS trees (`k≥2`). The hypertree layer count `d` is independent of `k`, so the single-layer case `d=1` is included.
+
 The stock Sage tuner maps `W+C_F+C` to its `FORS` security dispatcher. This search uses the resulting vanilla FORS expectation, while keeping FORS+C signature size and work with the fixed rule `z=a`. It covers every integer radix `w≥2`, positive chain length with `w^l≥2^128`, live target sum, and positive layer count dividing the total height. The two query budgets are 65,536 and 1,048,576. Every result uses at most 10,000,000 expected signing hashes.
 
 ## Exact FORS+C byte minima

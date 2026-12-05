@@ -2,6 +2,8 @@
 
 **Hrishikesh Huilgolkar (@hrishikeshio)**
 
+The stock FORS+C domain in this certificate uses at least two FORS trees (`k≥2`). The hypertree layer count `d` is independent of `k`, so the single-layer case `d=1` is included.
+
 This check changes the security predicate to vanilla FORS while keeping the all-radix, full-word signer and gas model. It takes `R ~ Binomial(2^20, 2^-h)` and compares the expectation of `[1-(1-2^-a)^R]^k` with `2^-128`. The pinned Sage tuner routes `W+C_F+C` through this predicate. Its built-in radix and word-length restrictions are outside the statement. [Pinned dispatch and filter](https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/costs.sage#L837-L947) · [Pinned FORS predicate](https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/security.sage#L90-L137)
 
 | Scope | `(h,d,k,a,z,w,L,S)` | Bytes | Verifier hashes | Expected signer hashes | Modeled gas |
