@@ -1,0 +1,14 @@
+{"name": "PR134-A", "family": "pors", "cutoff": 83, "ops": 563, "headline": 154499, "upstream": [2920, 369, 192175, 9352009, 65536]}
+{"name": "PR134-B", "family": "pors", "cutoff": 95, "ops": 600, "headline": 160228, "upstream": [3096, 384, 202176, 9470293, 1048576]}
+{"name": "PR134-C", "family": "pors", "cutoff": 114, "ops": 440, "headline": 131360, "upstream": [3284, 205, 174111, 9992863, 65536]}
+{"name": "PR134-D", "family": "pors", "cutoff": 83, "ops": 435, "headline": 160320, "upstream": [4008, 241, 184724, 9781299, 1048576]}
+{"name": "PR137-bytes-16", "family": "pors", "cutoff": 83, "ops": 643, "headline": 167987, "upstream": [2792, 449, 205663, 9698479, 65536]}
+{"name": "PR137-bytes-20", "family": "pors", "cutoff": 95, "ops": 666, "headline": 171509, "upstream": [3000, 450, 213458, 9903881, 1048576]}
+{"name": "PR135-gas-16", "family": "fors", "cutoff": 0, "ops": 239, "headline": 136162, "upstream": [3364, 238, 136356, 8494809, 65536]}
+{"name": "source-fixed-fors-16", "family": "fors", "cutoff": 0, "ops": 233, "headline": 134997, "upstream": [3364, 232, 135191, 9741510, 65536]}
+{"name": "source-extended-fors-16", "family": "fors", "cutoff": 0, "ops": 231, "headline": 134352, "upstream": [3348, 230, 134547, 9813885, 65536]}
+{"name": "source-fixed-fors-20", "family": "fors", "cutoff": 0, "ops": 287, "headline": 153920, "upstream": [3848, 286, 153920, 9564751, 1048576]}
+{"name": "hash-fixed-fors-20", "family": "fors", "cutoff": 0, "ops": 301, "headline": 153899, "upstream": [3720, 300, 154093, 9582537, 1048576]}
+{"name": "source-extended-fors-20", "family": "fors", "cutoff": 0, "ops": 299, "headline": 153510, "upstream": [3720, 298, 153705, 9455908, 1048576]}
+{"name": "hash-pors-16", "family": "pors", "cutoff": 118, "ops": 457, "headline": 127520, "upstream": [3188, 208, 175877, 9980271, 65536]}
+{"name": "hash-pors-20", "family": "pors", "cutoff": 92, "ops": 480, "headline": 147693, "upstream": [3672, 272, 188088, 8717353, 1048576]}

@@ -1,0 +1,497 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "5a0da8a2d5025cb6119205834a7837db6c66adfb",
+  "base": "5a0da8a2d5025cb6119205834a7837db6c66adfb",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "8c44dbff21b1b4bffb101c1f5f088d1c948f5f6e32c855324173b6c7d92de0db",
+  "artifact_hash": "8c44dbff21b1b4bffb101c1f5f088d1c948f5f6e32c855324173b6c7d92de0db",
+  "assembly_hash": "c18c59f0297616286804d084145f231cd21d998ccd66def41688172a0b7b48c3",
+  "proof_hash": "cf076272a77f1443b1110540c15bd2b01a05ee7690b78031d13f263f9d79354b",
+  "statement_hash": "bcf28e6a114811dbf1cc02ef2c5060b07a7c0b5ea7a0413be2b5c3d6ecbaff95",
+  "proposition_hash": "478f4b94038ef9b80e0644fdd44f2e8015f0a898511d5f2955066cdfa51ffc5c",
+  "formal_statement": "theorem : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app Exists.{(succ 0)} SELF.GasTerminal.Row) (lambda SELF.GasTerminal.Row (app (app And (app (app (app (app (app Membership.mem.{0,0} SELF.GasTerminal.Row) (app List.{0} SELF.GasTerminal.Row)) (app List.instMembership.{0} SELF.GasTerminal.Row)) (app SELF.GasTerminal.rows #9)) #0)) (app (app (app (app (app (app (app (app (app SELF.GasTerminal.covered #0) #8) #7) #6) #5) #4) #3) #2) #1)))) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #3) #2) #1)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #2) (app Fin #4))) (lambda (forall (app Fin #2) (app Fin #4)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #3)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #3)) (app Fin.fintype #3))) (lambda (app Fin #3) (app (app Fin.val #5) (app #1 #0))))) #2))) (lambda (forall (app Fin #2) (app Fin #4)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #3)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #3)) (app Fin.fintype #3))) (lambda (app Fin #3) (app (app Fin.val #5) (app #1 #0))))) #2))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #2)) (lambda (app Fin #2) (app Fin #4))) (app instDecidableEqFin #2)) (app Fin.fintype #2)) (lambda (app Fin #2) (app Fin.fintype #4)))))) (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 10000000) (app instOfNatNat 10000000))) (app (app (app (app (app (app (app (app SELF.GasTerminal.work #9) #8) #7) #6) #5) #4) #3) #2)))))))))))))\ninduct SELF.GasTerminal.Row : (Sort (succ 0)) [{\"all\":[[\"SELF\",\"GasTerminal\",\"Row\"]],\"ctors\":[[\"SELF\",\"GasTerminal\",\"Row\",\"mk\"]],\"isRec\":false,\"isReflexive\":false,\"isUnsafe\":false,\"kind\":\"induct\",\"numIndices\":0,\"numNested\":0,\"numParams\":0}]\nctor SELF.GasTerminal.Row.mk : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat SELF.GasTerminal.Row))))))))) [{\"cidx\":0,\"induct\":[\"SELF\",\"GasTerminal\",\"Row\"],\"isUnsafe\":false,\"kind\":\"ctor\",\"numFields\":9,\"numParams\":0}]\ndef SELF.GasTerminal.covered : (forall SELF.GasTerminal.Row (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (Sort 0)))))))))) := (lambda SELF.GasTerminal.Row (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app And (app (app (app Eq.{(succ 0)} Nat) #7) (app SELF.GasTerminal.Row.d #8))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #6) (app SELF.GasTerminal.Row.u #8))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #5) (app SELF.GasTerminal.Row.k #8))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #4) (app SELF.GasTerminal.Row.a #8))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasTerminal.Row.minZeros #8)) #3)) (app (app And (app (app (app Eq.{(succ 0)} Nat) #1) (app SELF.GasTerminal.Row.chains #8))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasTerminal.Row.minRadix #8)) #2)) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #1)) #0)) (app SELF.GasTerminal.Row.maxDeficit #8))))))))))))))))))\ndef SELF.GasTerminal.Row.a : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 3 #0))\ndef SELF.GasTerminal.Row.chains : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 5 #0))\ndef SELF.GasTerminal.Row.d : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 0 #0))\ndef SELF.GasTerminal.Row.k : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 2 #0))\ndef SELF.GasTerminal.Row.maxDeficit : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 7 #0))\ndef SELF.GasTerminal.Row.minRadix : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 6 #0))\ndef SELF.GasTerminal.Row.minZeros : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 4 #0))\ndef SELF.GasTerminal.Row.u : (forall SELF.GasTerminal.Row Nat) := (lambda SELF.GasTerminal.Row (proj SELF.GasTerminal.Row 1 #0))\ndef SELF.GasTerminal.rows : (forall Nat (app List.{0} SELF.GasTerminal.Row)) := (lambda Nat (app (app (app (app (app ite.{(succ 0)} (app List.{0} SELF.GasTerminal.Row)) (app (app (app Eq.{(succ 0)} Nat) #0) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16)))) (app (app instDecidableEqNat #0) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16)))) SELF.GasTerminal.rows16) SELF.GasTerminal.rows20))\ndef SELF.GasTerminal.rows16 : (app List.{0} SELF.GasTerminal.Row) := (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row16_0) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row16_1) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row16_2) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row16_3) (app List.nil.{0} SELF.GasTerminal.Row)))))\ndef SELF.GasTerminal.row16_0 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 17) (app instOfNatNat 17))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 43) (app instOfNatNat 43))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 78) (app instOfNatNat 78))) (app (app (app OfNat.ofNat.{0} Nat) 1922696) (app instOfNatNat 1922696)))\ndef SELF.GasTerminal.row16_1 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 17) (app instOfNatNat 17))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 74) (app instOfNatNat 74))) (app (app (app OfNat.ofNat.{0} Nat) 2102920) (app instOfNatNat 2102920)))\ndef SELF.GasTerminal.row16_2 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 17) (app instOfNatNat 17))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 50) (app instOfNatNat 50))) (app (app (app OfNat.ofNat.{0} Nat) 6) (app instOfNatNat 6))) (app (app (app OfNat.ofNat.{0} Nat) 68) (app instOfNatNat 68))) (app (app (app OfNat.ofNat.{0} Nat) 2283144) (app instOfNatNat 2283144)))\ndef SELF.GasTerminal.row16_3 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 14) (app instOfNatNat 14))) (app (app (app OfNat.ofNat.{0} Nat) 10) (app instOfNatNat 10))) (app (app (app OfNat.ofNat.{0} Nat) 15) (app instOfNatNat 15))) (app (app (app OfNat.ofNat.{0} Nat) 18) (app instOfNatNat 18))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 71) (app instOfNatNat 71))) (app (app (app OfNat.ofNat.{0} Nat) 3282569) (app instOfNatNat 3282569)))\ndef SELF.GasTerminal.rows20 : (app List.{0} SELF.GasTerminal.Row) := (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_0) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_1) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_2) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_3) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_4) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_5) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_6) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_7) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_8) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_9) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_10) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_11) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_12) (app (app (app List.cons.{0} SELF.GasTerminal.Row) SELF.GasTerminal.row20_13) (app List.nil.{0} SELF.GasTerminal.Row)))))))))))))))\ndef SELF.GasTerminal.row20_0 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 11) (app instOfNatNat 11))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 43) (app instOfNatNat 43))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 77) (app instOfNatNat 77))) (app (app (app OfNat.ofNat.{0} Nat) 2554692) (app instOfNatNat 2554692)))\ndef SELF.GasTerminal.row20_1 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 11) (app instOfNatNat 11))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 73) (app instOfNatNat 73))) (app (app (app OfNat.ofNat.{0} Nat) 2599748) (app instOfNatNat 2599748)))\ndef SELF.GasTerminal.row20_10 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 15) (app instOfNatNat 15))) (app (app (app OfNat.ofNat.{0} Nat) 19) (app instOfNatNat 19))) (app (app (app OfNat.ofNat.{0} Nat) 47) (app instOfNatNat 47))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 75) (app instOfNatNat 75))) (app (app (app OfNat.ofNat.{0} Nat) 1420100) (app instOfNatNat 1420100)))\ndef SELF.GasTerminal.row20_11 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 43) (app instOfNatNat 43))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 80) (app instOfNatNat 80))) (app (app (app OfNat.ofNat.{0} Nat) 1018692) (app instOfNatNat 1018692)))\ndef SELF.GasTerminal.row20_12 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 76) (app instOfNatNat 76))) (app (app (app OfNat.ofNat.{0} Nat) 1198916) (app instOfNatNat 1198916)))\ndef SELF.GasTerminal.row20_13 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20))) (app (app (app OfNat.ofNat.{0} Nat) 47) (app instOfNatNat 47))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 75) (app instOfNatNat 75))) (app (app (app OfNat.ofNat.{0} Nat) 1141572) (app instOfNatNat 1141572)))\ndef SELF.GasTerminal.row20_2 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 11) (app instOfNatNat 11))) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 14) (app instOfNatNat 14))) (app (app (app OfNat.ofNat.{0} Nat) 21) (app instOfNatNat 21))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 72) (app instOfNatNat 72))) (app (app (app OfNat.ofNat.{0} Nat) 2042692) (app instOfNatNat 2042692)))\ndef SELF.GasTerminal.row20_3 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 12) (app instOfNatNat 12))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 18) (app instOfNatNat 18))) (app (app (app OfNat.ofNat.{0} Nat) 18) (app instOfNatNat 18))) (app (app (app OfNat.ofNat.{0} Nat) 43) (app instOfNatNat 43))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 80) (app instOfNatNat 80))) (app (app (app OfNat.ofNat.{0} Nat) 961347) (app instOfNatNat 961347)))\ndef SELF.GasTerminal.row20_4 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 12) (app instOfNatNat 12))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 18) (app instOfNatNat 18))) (app (app (app OfNat.ofNat.{0} Nat) 18) (app instOfNatNat 18))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 76) (app instOfNatNat 76))) (app (app (app OfNat.ofNat.{0} Nat) 1051459) (app instOfNatNat 1051459)))\ndef SELF.GasTerminal.row20_5 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 12) (app instOfNatNat 12))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 18) (app instOfNatNat 18))) (app (app (app OfNat.ofNat.{0} Nat) 18) (app instOfNatNat 18))) (app (app (app OfNat.ofNat.{0} Nat) 47) (app instOfNatNat 47))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 75) (app instOfNatNat 75))) (app (app (app OfNat.ofNat.{0} Nat) 1022787) (app instOfNatNat 1022787)))\ndef SELF.GasTerminal.row20_6 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 12) (app instOfNatNat 12))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 71) (app instOfNatNat 71))) (app (app (app OfNat.ofNat.{0} Nat) 2919236) (app instOfNatNat 2919236)))\ndef SELF.GasTerminal.row20_7 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 12) (app instOfNatNat 12))) (app (app (app OfNat.ofNat.{0} Nat) 10) (app instOfNatNat 10))) (app (app (app OfNat.ofNat.{0} Nat) 12) (app instOfNatNat 12))) (app (app (app OfNat.ofNat.{0} Nat) 21) (app instOfNatNat 21))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 73) (app instOfNatNat 73))) (app (app (app OfNat.ofNat.{0} Nat) 1520453) (app instOfNatNat 1520453)))\ndef SELF.GasTerminal.row20_8 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 15) (app instOfNatNat 15))) (app (app (app OfNat.ofNat.{0} Nat) 19) (app instOfNatNat 19))) (app (app (app OfNat.ofNat.{0} Nat) 43) (app instOfNatNat 43))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 80) (app instOfNatNat 80))) (app (app (app OfNat.ofNat.{0} Nat) 1297220) (app instOfNatNat 1297220)))\ndef SELF.GasTerminal.row20_9 : SELF.GasTerminal.Row := (app (app (app (app (app (app (app (app (app SELF.GasTerminal.Row.mk (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 15) (app instOfNatNat 15))) (app (app (app OfNat.ofNat.{0} Nat) 19) (app instOfNatNat 19))) (app (app (app OfNat.ofNat.{0} Nat) 46) (app instOfNatNat 46))) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))) (app (app (app OfNat.ofNat.{0} Nat) 76) (app instOfNatNat 76))) (app (app (app OfNat.ofNat.{0} Nat) 1477444) (app instOfNatNat 1477444)))\ndef SELF.GasTerminal.work : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat)))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #7) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #6)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #1) #2)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.PorsRadix.attempts #2) #1) #0)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #5) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #3)))))))))))\ndef SELF.PorsRadix.attempts : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #2) #1)) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3))))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3)))))))))\ndef SELF.PorsRadix.layer : (forall Nat (forall Nat (forall Nat (Sort (succ 0))))) := (lambda Nat (lambda Nat (lambda Nat (app (app Subtype.{(succ 0)} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "datatype": {
+          "all": [
+            [
+              "SELF",
+              "GasTerminal",
+              "Row"
+            ]
+          ],
+          "ctors": [
+            [
+              "SELF",
+              "GasTerminal",
+              "Row",
+              "mk"
+            ]
+          ],
+          "isRec": false,
+          "isReflexive": false,
+          "isUnsafe": false,
+          "kind": "induct",
+          "numIndices": 0,
+          "numNested": 0,
+          "numParams": 0
+        },
+        "kind": "induct",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row"
+        ],
+        "type": "733e2514046449c42d66e7059d7c0a5fb207a617be198f02230a265f24f85a7c"
+      },
+      {
+        "datatype": {
+          "cidx": 0,
+          "induct": [
+            "SELF",
+            "GasTerminal",
+            "Row"
+          ],
+          "isUnsafe": false,
+          "kind": "ctor",
+          "numFields": 9,
+          "numParams": 0
+        },
+        "kind": "ctor",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "mk"
+        ],
+        "type": "d76658f907291713165c206e91df38beb371f4e130e59934b56e99529aed36c2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "covered"
+        ],
+        "type": "808082ea6aa21e2f75938bf841f83880b4c1416e263fac5e6bf836314d8c0442",
+        "value": "962012ff41a49dcb9cb49b65448647ec890cb549f224688e720b2e25df48b4d6"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "a"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "cb4b3038fe82e6009b77474bec8fecf8b304a9e6967ce2656035a8cc1ae19e87"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "chains"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "9995d78c9dcbde7034a8e0e5651691c3aa25faa024af72f8571e0c30dc144942"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "d"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "dc840217ecb1a2f358e44fad5651bcb1f4d056a7c219ca50138ce1987db6ba1f"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "k"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "b86293257116abc3f3f97377f226586a0e7f9f13af84b60269a9816f78966557"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "maxDeficit"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "e8828277be4eb5f07a07cc955ea781af46fcffdb5775d8902b1bad3df6f34b81"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "minRadix"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "72c7ab5cfb2fd0692067b973bd758efb8352af1f424919bb2a57b3099db12d0c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "minZeros"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "ed239ec3bd0e34945d2c0e74e61b28079ad986dab6978bbc51f1ab90fe3d2a81"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "Row",
+          "u"
+        ],
+        "type": "b2a1d4106f98cef1c663e6258a4d6a764651605c5ba2a23e6163b9e7e887c6ea",
+        "value": "4a4638dbf5bed020f1edf6bfb1a0dbe4c5dc060e97104cc3a178f4f2eb916e39"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "rows"
+        ],
+        "type": "3fe689c2021a38b2d9204b06b0a6c6cf6fccdafa094cda59e96a730e43021d06",
+        "value": "58295bc6f1560cdb0c933a0f7dc7a5ac5b468cd0d0bd3ffb67a22671651c3a92"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "rows16"
+        ],
+        "type": "cdba18deaf58efa0c26d4a4692c63f137e200dfa89f6c619a316b9fda6fdd4c9",
+        "value": "d1aefd56b3dee5c927728c6214f30b12884447d74b2cf2f3d7c7ab7f971f05bf"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row16_0"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "b9ae880f93e5e0bbaa9395e3a86f5037a72404ad137afad39fa1183672bed95d"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row16_1"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "ae76bdef67265a7df3a54e1d28f9144167547c73a8c0b426a81c7a23150a1390"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row16_2"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "9bded8908b11483ac96fec775dba2ee320f7068dbbf139003053a7072e72044a"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row16_3"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "dd16c879fee2f5f1cc82ad37d0644daca697d73b821f3c5ec884450b674cc3df"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "rows20"
+        ],
+        "type": "cdba18deaf58efa0c26d4a4692c63f137e200dfa89f6c619a316b9fda6fdd4c9",
+        "value": "665f2b2a144a15843bc84b1137d9b9752bc2b932d21e808bde5281f1cfe327de"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_0"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "644c51b507a034bb217ff00eec3e50f2478cd551e353e9e60943dacb180f8cc8"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_1"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "ee14a2298ca2348a8fe64ef61fe2161cbbece42bc96ced32b08efc21bc827df9"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_10"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "863b4e534972009bce5bc2132434fffe33ae2e21a97bf54b2e53c55c41fc0ef3"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_11"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "b9ae83b0859d6e8776b6be794a55b5e259834689398a2208983bdbdaee1b3362"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_12"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "22ccb5dcf2f638c3d00fdd364af0856ab243b75f3b564895b31afe31a3541120"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_13"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "15915d8428b084aa0d1531143a17faffe35f90fab62842e9d3cf2f7a5e15fac2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_2"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "bbfb5d071bcdaebeb035f9620c22f2a144b2c20be721a8e8c20f51a4c2e76d55"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_3"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "3eaab79fda9209b91bc2be7193628281a8a3914aad907e7e86e2ca77e25978b3"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_4"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "270adc341833b63ed9cb7f1b32af49410a2248608b43adf95c6313c0cf9f6aa8"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_5"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "dddaa96df0ebc09a47eea1ca20cbd381675ea3a5dfd66a469ff922134d2d2123"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_6"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "c3429dad5ef3800c3891d57574ebc523a905157d32711923fce0f7fb3573499d"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_7"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "53126c86a827211446673a18a1cc4648ce47b13995c5d73b35d277d726af68fd"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_8"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "645a820996320f7b7da62ece931e0a65a79a5ccb868c904c373b02914f6bd2a1"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "row20_9"
+        ],
+        "type": "643cb4271f65eeaa535ca7a93e2afb2f770c078430c54d89a8ad627eb5b9a196",
+        "value": "47bba92d5cba6d6738ccd6573ba1e1b8187652a19bbcc7b91082c622c4fa5174"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasTerminal",
+          "work"
+        ],
+        "type": "d42e2af479b37d9ca13288cdafe4077c3f4019f51097b5e7d51951e49914e9f4",
+        "value": "89ebe64cff9e9b3cc8b2c896a5b08edb3433aa0184262e64c9d9e5cdd8acb2c2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "attempts"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "17fda071d6366ccb7574ec7ab037cbd0a9f3b79e062859633f775971808f342c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "layer"
+        ],
+        "type": "858d1f2697d1644a4fc7540dff7d5a6b2a290b6e6c1145ed722ac384b1975f1d",
+        "value": "9c8fa75a15b8004962bfc94cc9c613836932b38499a8fca0e588be90bdf3de2a"
+      }
+    ],
+    "levelParams": [],
+    "type": "a6b7543abd0423839725ce9f4f397223adb3fe1f554acf7e50a749a7849498da",
+    "version": 1
+  },
+  "theorem": "B_8c44dbff21b1b4bffb101c1f5f088d1c948f5f6e32c855324173b6c7d92de0db.GasTerminal.terminal",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_8c44dbff21b1b4bffb101c1f5f088d1c948f5f6e32c855324173b6c7d92de0db.GasTerminal.terminal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "c733d00b96e2d5dc7d68021b07bdeaa69700c74346eecda464d0d856c736ce2d",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "adb5efe0d7dc216dfdca3148c60ba38c118ecee220d8c59e340f71e0532bf35a",
+    "baseline_hash": "a67c85b12da072cf74cda2db7923ff9b40affde062da59b1709a6803a749ef1a",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

@@ -1,0 +1,9 @@
+[
+  ["source-fixed-fors-16", "fors", 16, 14, 1, 17, 9, 6, 50, 180, 17],
+  ["source-extended-fors-16", "fors", 16, 13, 1, 17, 9, 6, 50, 181, 20],
+  ["source-fixed-fors-20", "fors", 20, 24, 2, 18, 7, 6, 50, 179, 18],
+  ["hash-fixed-fors-20", "fors", 20, 24, 2, 18, 7, 7, 46, 198, 18],
+  ["source-extended-fors-20", "fors", 20, 26, 2, 15, 8, 7, 46, 199, 19],
+  ["hash-pors-16", "pors", 16, 14, 1, 17, 9, 5, 56, 160, null],
+  ["hash-pors-20", "pors", 20, 26, 2, 14, 9, 6, 50, 180, null]
+]

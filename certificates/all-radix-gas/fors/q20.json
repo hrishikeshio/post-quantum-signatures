@@ -1,0 +1,151 @@
+{
+  "logq": 20,
+  "gas_ceiling": 155500,
+  "hash_cap": null,
+  "min_layers": 1,
+  "stats": {
+    "cost_shapes": 19301,
+    "security_shapes": 117,
+    "radix_shapes": 54,
+    "passing_radices": 22,
+    "exact_digit_counts": 207
+  },
+  "minima": {
+    "fixed_short_simplified": {
+      "gas": 153899,
+      "witness": {
+        "size": 3720,
+        "h": 24,
+        "d": 2,
+        "k": 7,
+        "a": 18,
+        "z": 18,
+        "w": 7,
+        "l": 46,
+        "target": 198,
+        "signing": 9582537,
+        "verification": 300
+      },
+      "ops": 300
+    },
+    "fixed_short_study": {
+      "gas": 153920,
+      "witness": {
+        "size": 3848,
+        "h": 24,
+        "d": 2,
+        "k": 7,
+        "a": 18,
+        "z": 18,
+        "w": 6,
+        "l": 50,
+        "target": 179,
+        "signing": 9564751,
+        "verification": 286
+      },
+      "ops": 287
+    },
+    "fixed_simplified": {
+      "gas": 153899,
+      "witness": {
+        "size": 3720,
+        "h": 24,
+        "d": 2,
+        "k": 7,
+        "a": 18,
+        "z": 18,
+        "w": 7,
+        "l": 46,
+        "target": 198,
+        "signing": 9582537,
+        "verification": 300
+      },
+      "ops": 300
+    },
+    "fixed_study": {
+      "gas": 153920,
+      "witness": {
+        "size": 3848,
+        "h": 24,
+        "d": 2,
+        "k": 7,
+        "a": 18,
+        "z": 18,
+        "w": 6,
+        "l": 50,
+        "target": 179,
+        "signing": 9564751,
+        "verification": 286
+      },
+      "ops": 287
+    },
+    "free_short_simplified": {
+      "gas": 153510,
+      "witness": {
+        "size": 3720,
+        "h": 26,
+        "d": 2,
+        "k": 8,
+        "a": 15,
+        "z": 19,
+        "w": 7,
+        "l": 46,
+        "target": 199,
+        "signing": 9455908,
+        "verification": 298
+      },
+      "ops": 298
+    },
+    "free_short_study": {
+      "gas": 153705,
+      "witness": {
+        "size": 3720,
+        "h": 26,
+        "d": 2,
+        "k": 8,
+        "a": 15,
+        "z": 19,
+        "w": 7,
+        "l": 46,
+        "target": 199,
+        "signing": 9455908,
+        "verification": 298
+      },
+      "ops": 299
+    },
+    "free_simplified": {
+      "gas": 153510,
+      "witness": {
+        "size": 3720,
+        "h": 26,
+        "d": 2,
+        "k": 8,
+        "a": 15,
+        "z": 19,
+        "w": 7,
+        "l": 46,
+        "target": 199,
+        "signing": 9455908,
+        "verification": 298
+      },
+      "ops": 298
+    },
+    "free_study": {
+      "gas": 153705,
+      "witness": {
+        "size": 3720,
+        "h": 26,
+        "d": 2,
+        "k": 8,
+        "a": 15,
+        "z": 19,
+        "w": 7,
+        "l": 46,
+        "target": 199,
+        "signing": 9455908,
+        "verification": 298
+      },
+      "ops": 299
+    }
+  }
+}
