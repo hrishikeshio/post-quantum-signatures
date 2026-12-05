@@ -1,0 +1,28 @@
+# Nonuniform PORS+FP hypertrees
+
+The search varies positive layer heights, radices, lengths and WOTS+C targets independently. Each full-capacity word satisfies `w^L ≥ 2^128`. The witnesses also satisfy the canonical condition `w^(L−1) < 2^128`. The signer may use at most 10 million hashes and the verifier at most 450 raw hashes. The security criterion is the study's clipped PORS+FP occupancy risk.
+
+| Queries | Minimum bytes | Raw hashes | Source operations | Source-calibrated gas | Signing hashes | `(h,k,a,m)` | `(u,w,L,S)` by layer |
+| ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| 2^16 | 2,792 | 448 | 642 | 205,469 | 9,937,264 | (24,9,13,83) | (12,24,28,480), (12,24,28,481) |
+| 2^20 | 2,984 | 441 | 657 | 211,454 | 9,888,063 | (23,8,16,95) | (11,24,28,481), (12,20,30,423) |
+
+Each row minimizes the calibrated verifier gas among byte-minimal profiles in this model. The gas estimator applies the source operation coefficients and EIP-7623 with all calldata bytes charged as nonzero, excluding the transaction base. Gas is an output of this search. The only verifier cap is 450 raw hashes.
+
+[TrackZone1's #154](https://github.com/MuncleUscles/post-quantum-signatures/pull/154) introduced the split of total height 23 into layers 11 and 12 at q20 with `(k,a,m)=(8,16,95)`. Its same-size witness has 449 raw hashes, 665 source operations, 213,007 source-calibrated gas and 9,239,482 signing hashes. Its smaller short-coefficient gas number uses the raw hash count. The independently chosen radices above save 1,553 source-calibrated gas at the cost of 648,581 signer hashes. The prior [#141](https://github.com/MuncleUscles/post-quantum-signatures/pull/141) is a separate Pareto study.
+
+## Reproduction
+
+Run `bash run.sh` from this directory. The script uses the existing all-radix PORS audit at commit `4e894ef38adfdb5223bcca7638ea82db4576c726`. In the public certificate tree it finds the [adjacent audit](../pors/audit.py). For a standalone checkout, set `PORS_AUDIT_DIR` to the directory containing that file before running the script. It includes a separate two-layer exact-search replay excluding #154's few-time shape at q20. `replay.py` independently evaluates the winning tuples and #154 by sliding-window digit DP, a separate Octopus recurrence, exact rational rounding and finite-difference evaluation of the unclipped risk upper bound.
+
+## Finite bounds
+
+A competitor cannot exceed the search ceiling, which bounds every layer length, depth and the few-time parameter k. The signer must spend at least `3k·2^a+1` hashes on the few-time part, so `a<23`. Each layer of height u has signing cost at least `2^u(Lw+2)`, and `Lw+2` is bounded below by its minimum under the length ceiling and full capacity. This bounds each layer height separately. The clipped-risk checks from the existing audit can prove insecurity at a tested total height. Decreasing the total height increases the binomial occupancy in stochastic order and cannot reduce the expected clipped loss. Every height at or below a certified insecure height is therefore infeasible. The height search retains its last certified insecure height and uses the next height as a lower bound. Height zero is outside the model, so a lower bound of one excludes no allowed height. The search verifies every sharper bound by rerunning the insecurity check at the preceding height. The upper sentinel 192 is secure even from the union bound on nonzero occupancy, at most 2^20 / 2^192.
+
+A single choice of the first L−1 digits determines the last at the given target, so each layer takes at least w attempts. A layer at excess e has at most `C(e+L−1,L−1)` words, by dropping the digit caps. Its attempt budget therefore forces a minimum excess from the global signer ceiling and the smallest possible radix at that length. For each depth and total height, `search.py` minimizes a lower bound for the quantity `tree work + tilt × excess` over all ordered height and length allocations, with total length constrained by the candidate cutoff. Using several nonnegative integer tilts combines the two budgets without dropping feasible rows. The Octopus chooser is defined on the study's 20-value window when its start is at least the smallest supported proof size.
+
+Every row surviving that relaxation has depth two. For each height and length allocation, `exact.py` bounds the radix using tree work and sweeps all possible excess values. It computes the exact bounded word coefficient for each feasible layer, then joins pairs by excess and tree-work sums. For each proposed cutoff m, the sum must meet both the strict acceptance threshold at m and the non-strict rejection threshold at m−1 when present. Monotonicity follows from the nonincreasing Octopus attempt count as m grows. The final cutoff uses the study's unconditional fallback. Stars-and-bars and signer bounds prune candidates before computing bounded coefficients.
+
+The bounds require no probabilistic sampling. This is an integer enumeration of the specified parametric study model and a finite occupancy-risk check.
+
+The q16 sweep checks 18 residual cutoff bands and 373,941 left-layer entries across the pair joins. Precisely 17 enumerated layer pairs pass the exact budgets, all at 2,792 bytes. At q20 the full sweep checks 26 bands and 429,740 left-layer entries, yielding 266 passing layer pairs at 2,984 bytes. The q20 sweep excluding `(k,a)=(8,16)` checks 12 bands and 67,880 left-layer entries, yielding zero. Exchanging the two layer descriptions preserves the aggregate model, so the exact enumeration orders by height and then by length when heights tie.
