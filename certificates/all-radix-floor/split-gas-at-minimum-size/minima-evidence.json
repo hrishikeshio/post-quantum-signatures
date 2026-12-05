@@ -1,0 +1,106 @@
+{
+  "result": "pass",
+  "theorem": "MixedGasMinima.lexicographic",
+  "scope": "local independent release kernels",
+  "candidate_sha256": "b1531070dec9f46a6bf616e4e51161631af262c015b7c6464422c6e7bd4f45f0",
+  "candidate_bytes": 66192199,
+  "baseline_sha256": "939f653cac67e8f247eaeb10664d2887e45f2ef85350870497ff1eb8a7855ee6",
+  "dependency_audit_sha256": "0d78fc57a822b5d1aa1813722d7909eb08324553866bc6480665417a265dfbd9",
+  "source_manifest_sha256": "16e548fd3616a799e27e3085d1343b8d5d75a765938aba48dc25df54124e8f1e",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checkers": {
+    "leanchecker": {
+      "receipt": "kernels/leanchecker/leanchecker/report.json",
+      "sha256": "38c2c41de969ea8b14826ea89579fd4f46320df860fc52bfd8a21c3767a2c19b",
+      "elapsed_seconds": 352.76,
+      "affinity": [
+        4
+      ]
+    },
+    "leanchecker-paranoid": {
+      "receipt": "kernels/leanchecker-paranoid/leanchecker-paranoid/report.json",
+      "sha256": "6f9ae9a6f3444428c7b5dd090d95999710713dc19876378e565d0ad18860cd5e",
+      "elapsed_seconds": 557.801,
+      "affinity": [
+        4
+      ]
+    },
+    "lean4lean": {
+      "receipt": "kernels/lean4lean/lean4lean/report.json",
+      "sha256": "2015622e171a8313a2a25e329c5822d5321961f4031bb0b7f36636c53bd34e59",
+      "elapsed_seconds": 447.488,
+      "affinity": [
+        4
+      ]
+    },
+    "nanoda": {
+      "receipt": "kernels/nanoda/nanoda/report.json",
+      "sha256": "72e307db896071abb29c06145d79d7e7728976a8ab64bcff5fcd35330843360e",
+      "elapsed_seconds": 505.077,
+      "affinity": [
+        4
+      ]
+    },
+    "con-leche": {
+      "receipt": "kernels/parallel-14-15/con-leche/report.json",
+      "sha256": "96d82a7e4fb2b0c6a01b5f116a3397e4978d6b0f20e11bd73f1da3e41a2d4bf8",
+      "elapsed_seconds": 673.735,
+      "affinity": [
+        14
+      ]
+    },
+    "con-ron": {
+      "receipt": "kernels/parallel-14-15/con-ron/report.json",
+      "sha256": "aa4af08d816fc6711cab059942cdd0f395d2eda234952769e99efc0d74e15ea3",
+      "elapsed_seconds": 3021.331,
+      "affinity": [
+        15
+      ]
+    }
+  },
+  "checker_cpu_union": [
+    4,
+    14,
+    15
+  ],
+  "artifact_sha256": {
+    "audit.json": "0d78fc57a822b5d1aa1813722d7909eb08324553866bc6480665417a265dfbd9",
+    "baseline-plan.json": "d602fff7433d001210f6316698eaf3347cc2b34c0b08162d914111938a72e509",
+    "candidate.sha256": "bb9834eefd29775f4dfb16441e84511fc1349c58c4914ea0f61c4fb9526ae318",
+    "kernels/leanchecker/leanchecker/report.json": "38c2c41de969ea8b14826ea89579fd4f46320df860fc52bfd8a21c3767a2c19b",
+    "kernels/leanchecker/leanchecker/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+    "kernels/leanchecker/leanchecker/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/leanchecker/leanchecker/leanchecker.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/leanchecker/leanchecker/leanchecker.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/leanchecker-paranoid/leanchecker-paranoid/report.json": "6f9ae9a6f3444428c7b5dd090d95999710713dc19876378e565d0ad18860cd5e",
+    "kernels/leanchecker-paranoid/leanchecker-paranoid/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+    "kernels/leanchecker-paranoid/leanchecker-paranoid/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/leanchecker-paranoid/leanchecker-paranoid/leanchecker-paranoid.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/leanchecker-paranoid/leanchecker-paranoid/leanchecker-paranoid.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/lean4lean/lean4lean/report.json": "2015622e171a8313a2a25e329c5822d5321961f4031bb0b7f36636c53bd34e59",
+    "kernels/lean4lean/lean4lean/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+    "kernels/lean4lean/lean4lean/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/lean4lean/lean4lean/lean4lean.stdout": "8a2cf9368de416572784c2e2c0d13e3e24efe86c11ad4798cbb0bafb960e082b",
+    "kernels/lean4lean/lean4lean/lean4lean.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/nanoda/nanoda/report.json": "72e307db896071abb29c06145d79d7e7728976a8ab64bcff5fcd35330843360e",
+    "kernels/nanoda/nanoda/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+    "kernels/nanoda/nanoda/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/nanoda/nanoda/nanoda.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/nanoda/nanoda/nanoda.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/parallel-14-15/con-leche/report.json": "96d82a7e4fb2b0c6a01b5f116a3397e4978d6b0f20e11bd73f1da3e41a2d4bf8",
+    "kernels/parallel-14-15/con-leche/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+    "kernels/parallel-14-15/con-leche/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/parallel-14-15/con-leche/con-leche.stdout": "0bac6ec47b376b5861f63d3cb409f1e080ce0f15f2f5923363f6143981dccbbe",
+    "kernels/parallel-14-15/con-leche/con-leche.stderr": "6705e65c397918977c7d1da98d494d4c37d4cd44b9b890b467bd781ae3ed4f59",
+    "kernels/parallel-14-15/con-ron/report.json": "aa4af08d816fc6711cab059942cdd0f395d2eda234952769e99efc0d74e15ea3",
+    "kernels/parallel-14-15/con-ron/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+    "kernels/parallel-14-15/con-ron/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "kernels/parallel-14-15/con-ron/con-ron.stdout": "14888b118a8c14ac26bcac39097d2f0414fefa35b6e649cefa8c72e83cb0bc7f",
+    "kernels/parallel-14-15/con-ron/con-ron.stderr": "b765c67dc18be0dc15dcc90598f61f229ab4784e48fadf939807cea16858ae8c"
+  },
+  "kernel_receipts_zip_sha256": "d7dc25365ad19c3da69f5304ecdd4898b9f99f464e39c1132456103133fddaa4"
+}
