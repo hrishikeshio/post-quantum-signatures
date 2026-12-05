@@ -8,6 +8,8 @@ At 1,048,576 signing queries, eight selected PORS leaves and per-tree height six
 
 The seven source modules depend on Lean 4.36.0 and Mathlib at `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Lean checked the final theorem at trust level zero, with the three standard axioms, in 61.74 seconds. The archive contains the full source set, its hash manifest, the individual checker logs, the independent integer replay and the commands to rebuild the proof. Archive SHA-256 is `42ba164f0c67db22fe81b70096d8e2d455ab61664f906811a6fe39d7043ed61e`. [Complete sources and logs](checked-source.zip) · [Checked theorem receipt](trust-zero.json)
 
+All six pinned release kernels independently accepted the same 42,632,990-byte serialized proof of `SplitFixed.lower`. The Mathlib-only comparison traced 9,505 declarations, including 560 verified outside the trusted baseline. It found only the three standard axioms. The combined kernel time was about 390 seconds. The serialized proof SHA-256 is `b06c3c8052ab8a9749f22fc65d718a3310ec940464de46f503ec4cbe994325f6`. [Six-kernel evidence](lower-evidence.json) · [Individual commands, outputs and baseline audit](kernel-receipts.zip)
+
 ```sh
 unzip checked-source.zip -d split-proof
 cd split-proof
