@@ -1,0 +1,16 @@
+{"sage": "10.6", "queries": 65536, "mode": "raw", "scope": "all", "bytes": 3176, "raw": 442, "gas": 172966, "signer": 9983115, "security": 128.0}
+{"sage": "10.6", "queries": 65536, "mode": "raw", "scope": "one", "bytes": 3188, "raw": 266, "gas": 138978, "signer": 9989862, "security": 128.0}
+{"sage": "10.6", "queries": 65536, "mode": "both", "scope": "all", "bytes": 3176, "raw": 442, "gas": 172966, "signer": 9983115, "security": 128.0}
+{"sage": "10.6", "queries": 65536, "mode": "both", "scope": "one", "bytes": 3188, "raw": 266, "gas": 138978, "signer": 9989862, "security": 128.0}
+{"sage": "10.6", "queries": 65536, "mode": "gas", "scope": "all", "bytes": 3080, "raw": 508, "gas": 184248, "signer": 9943841, "security": 128.0}
+{"sage": "10.6", "queries": 65536, "mode": "gas", "scope": "one", "bytes": 3188, "raw": 266, "gas": 138978, "signer": 9989862, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "raw", "scope": "all", "bytes": 3288, "raw": 445, "gas": 175341, "signer": 9532368, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "raw", "scope": "one", "bytes": 4084, "raw": 357, "gas": 170987, "signer": 9996958, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "both", "scope": "all", "bytes": 3288, "raw": 445, "gas": 175341, "signer": 9532368, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "both", "scope": "one", "bytes": 4084, "raw": 357, "gas": 170987, "signer": 9996958, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "gas", "scope": "all", "bytes": 3192, "raw": 509, "gas": 186234, "signer": 9922654, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "gas", "scope": "one", "bytes": 4084, "raw": 357, "gas": 170987, "signer": 9996958, "security": 128.0}
+{"sage": "10.6", "queries": 65536, "mode": "minimum-gas", "scope": "any", "bytes": 3364, "raw": 232, "gas": 135191, "signer": 9741510, "security": 128.0}
+{"sage": "10.6", "queries": 65536, "mode": "minimum-gas", "scope": "one", "bytes": 3364, "raw": 232, "gas": 135191, "signer": 9741510, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "minimum-gas", "scope": "any", "bytes": 3800, "raw": 299, "gas": 155179, "signer": 9202786, "security": 128.0}
+{"sage": "10.6", "queries": 1048576, "mode": "minimum-gas", "scope": "one", "bytes": 4148, "raw": 319, "gas": 165920, "signer": 9854028, "security": 128.0}

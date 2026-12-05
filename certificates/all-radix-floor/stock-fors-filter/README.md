@@ -47,6 +47,8 @@ At the larger query budget, the stock predicate raises the combined any-layer mi
 
 The minimum-gas objective is evaluated separately. [Minimum-gas results](GAS.md)
 
+With only the 10-million-hash signer limit, the same PORS+FP signatures attain the minimum under both FORS security conventions. Changing the FORS rule can only exclude FORS candidates. The all-layer minima are 2,536 and 2,732 bytes. With one tree, they are 2,932 and 3,764 bytes. [All-layer proof](../signer-only/README.md) · [One-tree proof](../signer-only-single/README.md)
+
 ## Enumeration and exact risk decision
 
 Write `R ∼ Bin(q,2^-h)` and `A=2^a`. The stock condition is `E[(1-(1-1/A)^R)^k]≤2^-128`. The effective fixed-zero condition replaces the integrand with `2^-a·(1-(1-1/A)^R)^(k-1)`. The stock integrand is at least the effective one for `R≥1`. Both vanish at zero in the searched domain `k≥2`.
@@ -64,7 +66,9 @@ Use the study checkout at `00d4244949b27dd5e419d988037f55918b8aa7a6`. The search
 ```sh
 python3 search.py --study-dir /path/to/pinned-study --output results.json
 python3 verify.py
-sage -python replay_sage.py --study-dir /path/to/pinned-study
+sage -python replay_sage.py --study-dir /path/to/pinned-study --minimum-gas minimum-gas.json
 ```
 
-The Python checks completed for all 12 cap/query/scope combinations. The optional replay script calls the pinned Sage dispatcher and cost routines with explicit chain lengths. Its execution remains pending in a SageMath 10.6 environment with SciPy. The completed Python verification is in [verification.json](verification.json), and [results.json](results.json) includes witness parameters, certified risk intervals, and the numbers of shapes and arithmetic checks.
+SageMath 10.6 ran the pinned stock dispatcher and cost functions for all 12 size-minimum rows and four gas-minimum rows, with the full-word WOTS length supplied explicitly. The study code reported 128 security bits for every row and reproduced every signature size, signer count, verifier count and gas figure. The Sage report caps security at the 128-bit hash width. The integer certificate supplies outward-rounded risk bounds. [Sage output](sage-results.jsonl) · [Integer verification](verification.json) · [Parameters and search counts](results.json)
+
+For the eight-tree geometry at 1,048,576 queries, a separate Lean theorem certifies the stock risk bound and the exact costs of the 3,288-byte and 3,800-byte witnesses. The native artifact passed all six hosted kernels. [Formal witness PR](https://github.com/MuncleUscles/post-quantum-signatures/pull/153) · [Hosted proof check](https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47542414671)

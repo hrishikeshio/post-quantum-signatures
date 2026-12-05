@@ -21,3 +21,5 @@ Run the check with Python 3.12 and the pinned study checkout.
 ```sh
 python3 minimize_gas.py --study-dir /path/to/EVM-SPHINCs-Parameters --output minimum-gas.json
 ```
+
+SageMath 10.6 reproduced the stock security result and every witness cost in this table from the pinned study code. [Original Sage output](sage-results.jsonl)
