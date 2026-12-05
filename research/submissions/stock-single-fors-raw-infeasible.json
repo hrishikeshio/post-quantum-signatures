@@ -1,0 +1,90 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "One FORS tree requires at least 451 verifier hashes and 189,306 modeled gas under the stock rule",
+  "research_direction": "Wave 3 Challenge III-C, parameter exclusions for the pinned SPHINCS− study predicate.",
+  "claim": "At every positive query count and with no verifier or byte cap, any full-word stock FORS+C/WOTS+C profile with one FORS tree, z≥a, 128-bit study security and at most 10,000,000 expected signing hashes requires at least 4,088 signature bytes, 451 raw verifier hashes, and 189,306 calibrated EIP-7623 gas. This excludes k=1 from both the 450-hash and 189,168-gas benchmark regimes.",
+  "novelty": "The exclusion covers all signature sizes and all positive query counts. A first-query risk bound forces height at least 106. A uniform binomial bound handles unbounded WOTS length when at most 29 chain steps remain per layer. Higher deficits force at most ten hypertree layers, and an exact finite inequality excludes the remaining cases. Combining the raw bound with the size geometry and the exact calibrated price also excludes the one-tree FORS case when gas is the only verifier constraint.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/costs.sage#L837-L856",
+      "relationship": "Supplies the vanilla FORS dispatcher and fixed z=a signing convention for the parameter study."
+    },
+    {
+      "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/security.sage#L90-L137",
+      "relationship": "Defines the expected vanilla FORS success probability used directly in the hypothesis."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/137",
+      "relationship": "Uses the effective omitted-tree predicate and the WOTS fixed-sum word-count bound. The cardinality argument is reused here."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/144",
+      "relationship": "Compares vanilla and omitted-tree security in its stated domain. Here the one-tree stock expectation is used directly."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/153",
+      "relationship": "Supplies the vanilla occupancy representation and binomial average lemmas. The earlier stock minimum comparisons assume at least two FORS trees."
+    },
+    {
+      "reference": "https://github.com/hrishikeshio/post-quantum-signatures/tree/fc4b1c26077e97bbc2d6648b01769bfb0ad91f52/certificates/all-radix-floor/stock-fors-single",
+      "relationship": "Reuses the exact integer cost and target-layer definitions and the source convention for fixed grinding."
+    }
+  ],
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/costs.sage#L837-L856",
+        "title": "Pinned Sage FORS dispatcher and signing cost",
+        "authors": [
+          "Nicolas Consigny",
+          "Blockstream Research"
+        ],
+        "relationship": "Supplies the vanilla FORS dispatcher and fixed z=a signing convention for the parameter study.",
+        "priority_evidence": "Pinned study commit 00d4244949b27dd5e419d988037f55918b8aa7a6."
+      },
+      {
+        "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/security.sage#L90-L137",
+        "title": "Stock binomial occupancy probability",
+        "authors": [
+          "Nicolas Consigny",
+          "Blockstream Research"
+        ],
+        "relationship": "Defines the expected vanilla FORS success probability used directly in the hypothesis.",
+        "priority_evidence": "The security formula belongs to the pinned study."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/137",
+        "title": "All-radix uniform-layer signature byte floors",
+        "authors": [
+          "Hrishikesh Huilgolkar (@hrishikeshio)"
+        ],
+        "relationship": "Uses the effective omitted-tree predicate and the WOTS fixed-sum word-count bound. The cardinality argument is reused here.",
+        "priority_evidence": "Credited contribution PR 137 predates this proof."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/153",
+        "title": "Stock FORS security and two cost witnesses",
+        "authors": [
+          "Hrishikesh Huilgolkar (@hrishikeshio)"
+        ],
+        "relationship": "Supplies the vanilla occupancy representation and binomial average lemmas. The earlier stock minimum comparisons assume at least two FORS trees.",
+        "priority_evidence": "PR 153 and its linked certificates predate this proof."
+      }
+    ],
+    "discovery_basis": "Separating the fixed-sum word population by remaining chain steps yields an unbounded-length analytic tail plus a finite small-layer calculation."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/stock-single-fors-raw-infeasible.json",
+    "reproduce": "Run pnp check research/submissions/stock-single-fors-raw-infeasible.json --lean. The theorem is StockOneCost.bounds."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xf3C292732BDcb60C83aFf4624aF65d1e89C42696",
+    "contributions": "Hrishikesh Huilgolkar (@hrishikeshio) is the contributor and recipient of any points. AI tools assisted with computation, formalization and drafting."
+  },
+  "limitations": "These are simultaneous lower bounds under the mathematical study model; attainment at those three lower bounds is open. Gas prices all signature bytes as nonzero and excludes the 21,000 transaction base. The theorem separates k=1, a single FORS tree, from d=1, a single hypertree layer. It characterizes the pinned cost and occupancy equations."
+}
