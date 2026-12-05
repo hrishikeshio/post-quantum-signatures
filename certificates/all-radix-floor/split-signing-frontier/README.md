@@ -26,6 +26,8 @@ The byte-floor theorem applies across independent layer heights, full-capacity i
 
 Both enumerations start from the same published list of remaining parameter ranges after the all-radix search bounds. The first repeats the original pair search in all 18 and 26 ranges, retains every passing row, and independently replays each displayed witness. The second requires exact byte equality from the start, finds the minimum radix by binary search, counts WOTS+C words by sliding polynomial sums, and tests every cutoff before the chosen one. It matches all 17 and 266 passing row counts and all nine pairs of costs. These counts use the search's layer-order convention. An exchange of equivalent layers can describe the same costs. [Search bounds and reproduction](../split-pors/README.md) · [Smaller-volume results](q16.json) · [Larger-volume results](q20.json)
 
+`MixedFrontier.allNine` proves that each row satisfies the full mixed-layer feasibility model and attains its listed signature size, signing work, raw verifier hashes, source operations and calibrated gas. `MixedFrontier.strictlyBetter154` checks TrackZone1's original layers in the same model and compares them with all three choices that improve both costs. The proofs use the actual fixed-sum word counts and first qualifying Octopus cutoff. [Lean source](Frontier.lean)
+
 Verifier gas uses the study's calibration with nonzero calldata bytes and excludes the base transaction charge. Signing work uses the study's expected, rounded retry counts. Hex-Capital analyzed the chance of exceeding a fixed signing deadline for two particular profiles. PRs #141 and #160 map other tradeoffs, varying signature size against raw verifier hashes or gas. [Hard signing deadlines](https://github.com/MuncleUscles/post-quantum-signatures/pull/171) · [Size and raw verifier hashes](https://github.com/MuncleUscles/post-quantum-signatures/pull/141) · [Size and headline gas](https://github.com/MuncleUscles/post-quantum-signatures/pull/160)
 
 ## Reproduction
@@ -38,4 +40,10 @@ python3 -B sweep.py 20 ../split-pors /tmp/q20.json
 cmp q16.json /tmp/q16.json
 cmp q20.json /tmp/q20.json
 python3 -B crosscheck.py ../split-pors /tmp
+```
+
+To check the two attainment theorems, first rebuild the 54-module archive described in [the byte proof](../split-universal/README.md). Then run the command below using absolute paths. The script checks the pinned Lean and Mathlib revisions and compiles the proof at trust level zero.
+
+```sh
+bash check_witnesses.sh "$lean_root" "$mathlib" "$out/oleans" /tmp/frontier-check
 ```
