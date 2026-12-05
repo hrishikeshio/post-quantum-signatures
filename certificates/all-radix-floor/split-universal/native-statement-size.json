@@ -1,0 +1,68 @@
+{
+  "theorem": "MixedSignature.results",
+  "candidate_sha256": "4650b45d84aee223ba99b63fa240532af9713e9ca9a62ae373cc0ae348790ef8",
+  "baseline_sha256": "c789b06f4ee04f8ce9bdebf90d4bd01397a07bbc323d73f894dcb63e5f0640ff",
+  "canonical_statement_bytes": 71248,
+  "theorem_line_bytes": 450,
+  "new_semantic_declarations": 83,
+  "new_semantic_kinds": {
+    "def": 71,
+    "induct": 5,
+    "ctor": 6,
+    "rec": 1
+  },
+  "statement_limit": 32768,
+  "passed_pinned_limit": false,
+  "pinned_reason": "Canonical theorem and definitions exceed 32768-byte pilot limit",
+  "largest_lines": [
+    {
+      "bytes": 3883,
+      "prefix": "def PorsModel.grow._f : (forall Nat (forall Nat (forall (app (app Nat.below.{(succ 0)} (lambda Nat (forall Nat PorsOctopus.Shape))) #0)"
+    },
+    {
+      "bytes": 3806,
+      "prefix": "def PorsOctopus.choices._f : (forall PorsOctopus.Shape (forall (app (app PorsOctopus.Shape.below.{(succ 0)} (lambda PorsOctopus.Shape ("
+    },
+    {
+      "bytes": 3665,
+      "prefix": "def SELF.fors : (forall Bool (forall Bool (forall Nat (Sort 0)))) := (lambda Bool (lambda Bool (lambda Nat (app (app Exists.{(succ 0)} "
+    },
+    {
+      "bytes": 3196,
+      "prefix": "def SplitForsAffine.legal : (forall SplitForsAffine.Limb (Sort 0)) := (lambda SplitForsAffine.Limb (app (app And (app (app (app (app LT"
+    },
+    {
+      "bytes": 2887,
+      "prefix": "def SplitShape.valid : (forall SplitShape.Layer (Sort 0)) := (lambda SplitShape.Layer (app (app And (app (app (app (app LT.lt.{0} Nat) "
+    },
+    {
+      "bytes": 2535,
+      "prefix": "def ForsSide.PorsRadix.attempts : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app"
+    },
+    {
+      "bytes": 2508,
+      "prefix": "def PorsRadix.attempts : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (ap"
+    },
+    {
+      "bytes": 2417,
+      "prefix": "ctor SELF.Feasible.mk : (forall Bool (forall SELF.Profile (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.of"
+    },
+    {
+      "bytes": 2144,
+      "prefix": "def PorsOctopus.Shape.brecOn.go : (forall (forall PorsOctopus.Shape (Sort u0)) (forall PorsOctopus.Shape (forall (forall PorsOctopus.Sh"
+    },
+    {
+      "bytes": 1950,
+      "prefix": "def SplitPorsOther.reference : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0}"
+    },
+    {
+      "bytes": 1923,
+      "prefix": "def SplitForsGeometry.signer : (forall (app List.{0} SplitForsAffine.Limb) (forall Nat (forall Nat (forall Nat Nat)))) := (lambda (app "
+    },
+    {
+      "bytes": 1597,
+      "prefix": "def PorsOrder.expectation : (forall Nat (forall Nat (forall Nat (forall Nat Rat)))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat "
+    }
+  ],
+  "scope": "Exact standalone export with no credited research dependencies in the trusted baseline"
+}

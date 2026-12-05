@@ -1,0 +1,507 @@
+{
+  "entry_module": "MixedMinima",
+  "theorem": "MixedSignature.results",
+  "foundation_imports": [
+    "Init",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.Order.Floor.Div",
+    "Mathlib.Combinatorics.Enumerative.Stirling",
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.Data.Nat.Choose.Bounds",
+    "Mathlib.Data.Sym.Card",
+    "Mathlib.Tactic"
+  ],
+  "modules": {
+    "GasOnlyMinima": {
+      "origin": "split-pors-public/certificates/all-radix-floor/gas-only/GasOnlyMinima.lean",
+      "path": "sources/GasOnlyMinima.lean",
+      "sha256": "be17111faf6715ab4840481e371d446a0e56dd9151b0bf88263709bca68227da",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Order.Floor.Div",
+        "Mathlib.Combinatorics.Enumerative.Stirling",
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Data.Nat.Choose.Bounds",
+        "Mathlib.Data.Sym.Card",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Core": {
+      "origin": "split-pors-sieve/common-witness/Core.lean",
+      "path": "sources/Core.lean",
+      "sha256": "62be4c857f5bd7afd14587f80a9b68ad8db3d57d3a3760860a4fcf876da7b904",
+      "imports": [
+        "GasOnlyMinima"
+      ]
+    },
+    "Cdf16": {
+      "origin": "split-pors-sieve/common-witness/Cdf16.lean",
+      "path": "sources/Cdf16.lean",
+      "sha256": "11ee96fa5a8ec2487291c11031c9fe5b9a46bd0dba84b8580d885a59d0f96991",
+      "imports": [
+        "Core"
+      ]
+    },
+    "Words": {
+      "origin": "split-pors-sieve/common-witness/Words.lean",
+      "path": "sources/Words.lean",
+      "sha256": "5b74d06d133f3649ab2537276904aff0d6af671ff1baa7a7b1cc0ce6560d765b",
+      "imports": [
+        "Core"
+      ]
+    },
+    "Point16": {
+      "origin": "split-pors-sieve/common-witness/Point16.lean",
+      "path": "sources/Point16.lean",
+      "sha256": "4b797eab2e4460f208d8c6b15e23f6a1f14f56b25d7396baf983460b1d5fdceb",
+      "imports": [
+        "Cdf16",
+        "Words"
+      ]
+    },
+    "Cdf20": {
+      "origin": "split-pors-sieve/common-witness/Cdf20.lean",
+      "path": "sources/Cdf20.lean",
+      "sha256": "a4d4e8e9dd0dcaf8481ff2a54d9b7830fa3127072c71c3e31b24224dc3db96df",
+      "imports": [
+        "Core"
+      ]
+    },
+    "Point20": {
+      "origin": "split-pors-sieve/common-witness/Point20.lean",
+      "path": "sources/Point20.lean",
+      "sha256": "de59d319f2709bfc28c7653c573efbdae65d2c1934c45b6f5a1597bd15f4599c",
+      "imports": [
+        "Cdf20",
+        "Point16"
+      ]
+    },
+    "Attained": {
+      "origin": "split-pors-sieve/common-witness/Attained.lean",
+      "path": "sources/Attained.lean",
+      "sha256": "63b8bf3450eaad72c15e4ff5b43620e25fc2d4a1188a8074a726a6a4e8b0e68b",
+      "imports": [
+        "Point16",
+        "Point20"
+      ]
+    },
+    "StockFors": {
+      "origin": "stock-fors-single/StockFors.lean",
+      "path": "sources/StockFors.lean",
+      "sha256": "1ebecd7adabd665902a1ababf5a00874f94e5dd020b16fb4dd2596736b0944fe",
+      "imports": [
+        "GasOnlyMinima"
+      ]
+    },
+    "Affine": {
+      "origin": "split-fors-formal/Affine.lean",
+      "path": "sources/Affine.lean",
+      "sha256": "6450968c42f4f9b7f40e5a52f54d92a6ef6957e22f102d8b7e1c049fdd42f605",
+      "imports": [
+        "StockFors"
+      ]
+    },
+    "Global": {
+      "origin": "split-pors-public/certificates/all-radix-floor/global/Global.lean",
+      "path": "sources/Global.lean",
+      "sha256": "029f285a94d25602a04e10039d40add292cfb5b36197faa4cf70bcd06a27a9b1",
+      "imports": [
+        "Init",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Order.Floor.Div",
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Data.Nat.Choose.Bounds",
+        "Mathlib.Data.Sym.Card",
+        "Mathlib.Tactic"
+      ]
+    },
+    "SingleMinima": {
+      "origin": "split-pors-public/certificates/all-radix-floor/single-tree/SingleMinima.lean",
+      "path": "sources/SingleMinima.lean",
+      "sha256": "5d413d93d333df3c0b9410d99f9b5e8b457c7a7b5301e7e589ab02afe8352720",
+      "imports": [
+        "Mathlib.Algebra.Order.Floor.Div",
+        "Mathlib.Combinatorics.Enumerative.Stirling",
+        "Mathlib.Data.Nat.Choose.Bounds",
+        "Mathlib.Data.Sym.Card",
+        "Mathlib.Tactic"
+      ]
+    },
+    "StockJoint": {
+      "origin": "stock-joint-transfer/StockJoint.lean",
+      "path": "sources/StockJoint.lean",
+      "sha256": "924f15128491a97f90dbb78e6c948e56e811aa1fbab92ad242e277643168e91a",
+      "imports": [
+        "Global",
+        "SingleMinima",
+        "StockFors"
+      ]
+    },
+    "StockKOne": {
+      "origin": "stock-joint-transfer/StockKOne.lean",
+      "path": "sources/StockKOne.lean",
+      "sha256": "2ee1cf38101108652adcd0819aca4cdbc6ac182d0382144faff7a07c52547a7c",
+      "imports": [
+        "StockJoint"
+      ]
+    },
+    "WordTable": {
+      "origin": "split-risk-census/WordTable.lean",
+      "path": "sources/WordTable.lean",
+      "sha256": "f8d82a23ffbb4d1f4b609b58b51030a07024a348e1aaf2bdda637e818245a6b3",
+      "imports": [
+        "Mathlib.Data.Nat.Choose.Bounds",
+        "Mathlib.Tactic"
+      ]
+    },
+    "Geometry": {
+      "origin": "split-risk-census/Geometry.lean",
+      "path": "sources/Geometry.lean",
+      "sha256": "72f46909656618423ecd4104e1f2d80762cdb8360e4a36b249c88a0f76f80565",
+      "imports": [
+        "Affine",
+        "StockKOne",
+        "WordTable"
+      ]
+    },
+    "PorsGeometry": {
+      "origin": "split-pors-sieve/PorsGeometry.lean",
+      "path": "sources/PorsGeometry.lean",
+      "sha256": "b6b7b7751091fc51fb63125bb3d8ec94cc2020badbb8a369ad5f0fc96c81f088",
+      "imports": [
+        "Geometry"
+      ]
+    },
+    "ResidualCore": {
+      "origin": "split-pors-other/ResidualCore.lean",
+      "path": "sources/ResidualCore.lean",
+      "sha256": "30d33b61206bb915daf5d5c3207173ade8d8fffd78f6f10b6536d8b4ed4484ea",
+      "imports": [
+        "Geometry"
+      ]
+    },
+    "SplitShape": {
+      "origin": "split-layer-structure/SplitShape.lean",
+      "path": "sources/SplitShape.lean",
+      "sha256": "b53393894181d6de92df3a4556103b2fd42902c001ecd4d3543b03405087f090",
+      "imports": [
+        "GasOnlyMinima"
+      ]
+    },
+    "MixedModel": {
+      "origin": "split-pors-sieve/MixedModel.lean",
+      "path": "sources/MixedModel.lean",
+      "sha256": "93f618d57ecba9efc3809ce3ab77fbac334e8762307221a1114e1b5c480b3e11",
+      "imports": [
+        "PorsGeometry",
+        "ResidualCore",
+        "SplitShape"
+      ]
+    },
+    "MixedAttainment": {
+      "origin": "split-pors-sieve/MixedAttainment.lean",
+      "path": "sources/MixedAttainment.lean",
+      "sha256": "ccfab308ad9d75d09c1695eb80e76b036c79a099615de0cdb8c26a5a287bf5e4",
+      "imports": [
+        "Attained",
+        "MixedModel"
+      ]
+    },
+    "SplitCounts": {
+      "origin": "split-layer-crosscheck/SplitCounts.lean",
+      "path": "sources/SplitCounts.lean",
+      "sha256": "d6a238da851ba3e5f18f9942c28335d26f46f9e2ccfce448158bdcf983a5e2ee",
+      "imports": [
+        "GasOnlyMinima"
+      ]
+    },
+    "ShapeCore": {
+      "origin": "split-layer-crosscheck/ShapeCore.lean",
+      "path": "sources/ShapeCore.lean",
+      "sha256": "8f846cab0758bbac035bad6876ab9c21a0126786ab0e80bdc1da44f07887812d",
+      "imports": [
+        "Mathlib.Data.Nat.Choose.Bounds",
+        "Mathlib.Tactic"
+      ]
+    },
+    "SplitCompact": {
+      "origin": "split-layer-crosscheck/SplitCompact.lean",
+      "path": "sources/SplitCompact.lean",
+      "sha256": "b9a52f5db0ae90840f4281d0919bb46bdffef9fb78d33765ca21e3e23ffbb331",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Order.Floor.Div",
+        "Mathlib.Combinatorics.Enumerative.Stirling",
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Data.Nat.Choose.Bounds",
+        "Mathlib.Data.Sym.Card",
+        "Mathlib.Tactic"
+      ]
+    },
+    "SplitGeometryFull": {
+      "origin": "split-layer-crosscheck/SplitGeometryFull.lean",
+      "path": "sources/SplitGeometryFull.lean",
+      "sha256": "d26e311cce829ade6d1572d6f6675e1f5222ebc8e182128d37198b0b5cfb6575",
+      "imports": [
+        "ShapeCore",
+        "SplitCompact"
+      ]
+    },
+    "SplitFixed": {
+      "origin": "split-layer-crosscheck/SplitFixed.lean",
+      "path": "sources/SplitFixed.lean",
+      "sha256": "15dc2249f49927b28b57c114d10217dc9c8bad059e4cd68e387909292de54cfe",
+      "imports": [
+        "SplitCounts",
+        "SplitGeometryFull",
+        "SplitShape"
+      ]
+    },
+    "SplitQ16Counts": {
+      "origin": "split-q16-fixed/SplitQ16Counts.lean",
+      "path": "sources/SplitQ16Counts.lean",
+      "sha256": "389b9093d8b033289d4950b3718a2d4c4fdb54e46a14af46ab7f5be242008150",
+      "imports": [
+        "SplitShape"
+      ]
+    },
+    "SplitQ16Shape": {
+      "origin": "split-q16-fixed/SplitQ16Shape.lean",
+      "path": "sources/SplitQ16Shape.lean",
+      "sha256": "93e3f6843fbd82269e53e11fa1a81d39732c0a5a313fe6feeb30c09d5dffcc4f",
+      "imports": [
+        "SplitShape"
+      ]
+    },
+    "SplitQ16Geometry": {
+      "origin": "split-q16-fixed/SplitQ16Geometry.lean",
+      "path": "sources/SplitQ16Geometry.lean",
+      "sha256": "f5eddb3a94a4d57ba48f3fa732855a77782457393cc390fd01830e4ea66f11d0",
+      "imports": [
+        "SplitQ16Counts",
+        "SplitQ16Shape"
+      ]
+    },
+    "SplitQ16Fixed": {
+      "origin": "split-q16-fixed/SplitQ16Fixed.lean",
+      "path": "sources/SplitQ16Fixed.lean",
+      "sha256": "e94d5749d0d857f99cbcaefb298576783e6a5fbd22cb3ba82d024797fd028160",
+      "imports": [
+        "SplitQ16Geometry"
+      ]
+    },
+    "MixedFixed": {
+      "origin": "split-pors-sieve/MixedFixed.lean",
+      "path": "sources/MixedFixed.lean",
+      "sha256": "84c1d82596420599368141f90b019373957fb5f251b3855bd509d5096fa6a8bd",
+      "imports": [
+        "MixedModel",
+        "SplitFixed",
+        "SplitQ16Fixed"
+      ]
+    },
+    "LooseCounts": {
+      "origin": "split-pors-cutoff/LooseCounts.lean",
+      "path": "sources/LooseCounts.lean",
+      "sha256": "286ace98bb6ea7024f187604e504a0ef538ab1bed7060887d5f664a219b440ab",
+      "imports": [
+        "SplitShape"
+      ]
+    },
+    "LooseRows": {
+      "origin": "split-pors-cutoff/LooseRows.lean",
+      "path": "sources/LooseRows.lean",
+      "sha256": "6456c35b5d164506ca0721e6342873b1ec2fb359c634e58c002b357f6954371f",
+      "imports": [
+        "LooseCounts",
+        "ResidualCore"
+      ]
+    },
+    "ResidualCounts": {
+      "origin": "split-pors-other/ResidualCounts.lean",
+      "path": "sources/ResidualCounts.lean",
+      "sha256": "9b06a798da8cba2b66634c7b0d5b824c6f3794614bb07a0bcda28dc38fb2a041",
+      "imports": [
+        "SplitShape"
+      ]
+    },
+    "ResidualBands": {
+      "origin": "split-pors-other/ResidualBands.lean",
+      "path": "sources/ResidualBands.lean",
+      "sha256": "8c7ec5ce31fb18ae83b3a2ad756322712c22c4cd77989e8812b49b624eea1ea0",
+      "imports": [
+        "ResidualCore",
+        "ResidualCounts"
+      ]
+    },
+    "CutoffTransfer": {
+      "origin": "split-pors-cutoff/CutoffTransfer.lean",
+      "path": "sources/CutoffTransfer.lean",
+      "sha256": "4c521efcb20b288ef086203ab06e39e0c030b88d817609db1f6af44f485f4411",
+      "imports": [
+        "LooseRows",
+        "ResidualBands"
+      ]
+    },
+    "ExactJoin": {
+      "origin": "split-pors-other/ExactJoin.lean",
+      "path": "sources/ExactJoin.lean",
+      "sha256": "f572670b6b75a10a50ea26a3099ddd0846c23a35b8d339557eab2532d578418a",
+      "imports": [
+        "ResidualBands",
+        "SplitCompact"
+      ]
+    },
+    "Terminal": {
+      "origin": "split-pors-other/Terminal.lean",
+      "path": "sources/Terminal.lean",
+      "sha256": "731f368ed5f911cae2ce141b1091aacc653b86a0bd2f6cd260edc335a2182f7e",
+      "imports": [
+        "ExactJoin"
+      ]
+    },
+    "Interface": {
+      "origin": "split-pors-other/Interface.lean",
+      "path": "sources/Interface.lean",
+      "sha256": "4a000e03fa482b58c745264fe2381fc12387f1398bda24bf080633fcf66df065",
+      "imports": [
+        "Terminal"
+      ]
+    },
+    "PorsRiskHeight": {
+      "origin": "split-pors-sieve/PorsRiskHeight.lean",
+      "path": "sources/PorsRiskHeight.lean",
+      "sha256": "1b42c2922e7e20cebb5305b5c621514093f4473e50438820481a6b6abaedf049",
+      "imports": [
+        "GasOnlyMinima"
+      ]
+    },
+    "CoarseWindows": {
+      "origin": "split-pors-sieve/CoarseWindows.lean",
+      "path": "sources/CoarseWindows.lean",
+      "sha256": "219330c3af79b9eb5bb80dcb0a71c6356fb267b28f9a2fe094b58d7d5f4e835f",
+      "imports": [
+        "PorsGeometry",
+        "PorsRiskHeight"
+      ]
+    },
+    "CoarseTable": {
+      "origin": "split-pors-sieve/CoarseTable.lean",
+      "path": "sources/CoarseTable.lean",
+      "sha256": "c0e7092376d923f0fd5b1c14f0eac7862a91b9345281d60e0e7cc8ecde82af5b",
+      "imports": [
+        "CoarseWindows"
+      ]
+    },
+    "Coverage": {
+      "origin": "split-fors-formal/Coverage.lean",
+      "path": "sources/Coverage.lean",
+      "sha256": "05361a8079a06a76f42ac01a919b2caee1dd78f74aa62dafe684b0333894a3e9",
+      "imports": [
+        "Affine"
+      ]
+    },
+    "RiskAtlas": {
+      "origin": "split-risk-census/RiskAtlas.lean",
+      "path": "sources/RiskAtlas.lean",
+      "sha256": "046ce99e13a6905e5ed6c3884a7f89458bb3cf9f69efa3f0008e70142412a687",
+      "imports": [
+        "StockFors"
+      ]
+    },
+    "CornerCore": {
+      "origin": "split-fors-formal/CornerCore.lean",
+      "path": "sources/CornerCore.lean",
+      "sha256": "4133a8ceb1beebe35463e6edb0df1720325dab0c1048194e7cd6e8466f64438c",
+      "imports": [
+        "Coverage",
+        "RiskAtlas",
+        "WordTable"
+      ]
+    },
+    "Cone": {
+      "origin": "split-fors-formal/Cone.lean",
+      "path": "sources/Cone.lean",
+      "sha256": "05570af3856591d38cd04e94caca6c5363e2d3af9662121e7c85e92d6e31db5a",
+      "imports": [
+        "CornerCore"
+      ]
+    },
+    "LooseCore": {
+      "origin": "split-pors-loose-bound/LooseCore.lean",
+      "path": "sources/LooseCore.lean",
+      "sha256": "2df7aa272d9a599deb69f199389305d34b888ee24281406718a25363565b6256",
+      "imports": [
+        "Cone",
+        "PorsGeometry",
+        "ResidualCore"
+      ]
+    },
+    "LooseTable": {
+      "origin": "split-pors-loose-bound/LooseTable.lean",
+      "path": "sources/LooseTable.lean",
+      "sha256": "e6fd81ee3fb8fbcf3185dbc65f83bd83df2a27450ac3b4f59f530feb1d1862c2",
+      "imports": [
+        "LooseCore",
+        "LooseRows"
+      ]
+    },
+    "LooseBound": {
+      "origin": "split-pors-loose-bound/LooseBound.lean",
+      "path": "sources/LooseBound.lean",
+      "sha256": "e3308a153d933ec02962da6f635622f995a47462c8fca8975a19b6b493e075bc",
+      "imports": [
+        "CoarseTable",
+        "LooseTable"
+      ]
+    },
+    "MixedNonfixed": {
+      "origin": "split-pors-sieve/MixedNonfixed.lean",
+      "path": "sources/MixedNonfixed.lean",
+      "sha256": "3ddacec37ae45114f29e12580f8e368dae9807b6ea404ab55118a1d3ea1f8f26",
+      "imports": [
+        "CutoffTransfer",
+        "Interface",
+        "LooseBound",
+        "MixedModel"
+      ]
+    },
+    "CornerTable": {
+      "origin": "split-fors-formal/CornerTable.lean",
+      "path": "sources/CornerTable.lean",
+      "sha256": "a477028ddef34a4f792fc02509811221b789780f1b98d699992279e2587ae4c7",
+      "imports": [
+        "CornerCore"
+      ]
+    },
+    "CornerProof": {
+      "origin": "split-fors-formal/CornerProof.lean",
+      "path": "sources/CornerProof.lean",
+      "sha256": "740ec695328f80f844ed5190ba11cc9eb2f8d1974e15ab3d3b624a31a32029e3",
+      "imports": [
+        "Cone",
+        "CornerTable"
+      ]
+    },
+    "SplitForsLower": {
+      "origin": "split-risk-census/SplitForsLower.lean",
+      "path": "sources/SplitForsLower.lean",
+      "sha256": "ab49a2e4e0e8864a9b8f8cf48385d03d05c71bac88b388e43fcba03cda514bcc",
+      "imports": [
+        "CornerProof",
+        "Geometry"
+      ]
+    },
+    "MixedMinima": {
+      "origin": "split-pors-sieve/MixedMinima.lean",
+      "path": "sources/MixedMinima.lean",
+      "sha256": "824bde7c888c87a1cf068fcca696f0347d81697e9c9058c33ee6921ee4f56f5c",
+      "imports": [
+        "MixedAttainment",
+        "MixedFixed",
+        "MixedNonfixed",
+        "SplitForsLower"
+      ]
+    }
+  }
+}

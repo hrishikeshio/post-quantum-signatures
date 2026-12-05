@@ -2,7 +2,9 @@
 
 **Hrishikesh Huilgolkar (@hrishikeshio)**
 
-Under a cap of 10,000,000 expected signing hashes and 450 verification hashes, the smallest full-word signatures across FORS+C and PORS+FP are **2,792 bytes at 65,536 signing queries** and **3,000 bytes at 1,048,576 queries**. Both are two-layer PORS+FP signatures. A standalone Lean theorem, replayed in all six pinned kernels, proves these minima across all integer radices, positive layer counts dividing the height, positive word lengths with 128-bit capacity, and attainable WOTS+C target sums. The [formal global theorem and six-kernel replay](global/README.md) cover the combined minima. Independent exhaustive calculations for each family are in [pors](pors/RESULTS.md) and [fors](fors/RESULTS.md).
+Under a cap of 10,000,000 expected signing hashes and 450 verification hashes, the smallest full-word signatures across FORS+C and PORS+FP in the original equal-layer model are **2,792 bytes at 65,536 signing queries** and **3,000 bytes at 1,048,576 queries**. Both are two-layer PORS+FP signatures. A standalone Lean theorem, replayed in all six pinned kernels, proves these minima across all integer radices, positive layer counts dividing the height, positive word lengths with 128-bit capacity, and attainable WOTS+C target sums. The [formal global theorem and six-kernel replay](global/README.md) cover the combined minima. Independent exhaustive calculations for each family are in [pors](pors/RESULTS.md) and [fors](fors/RESULTS.md).
+
+Allowing each layer to choose its own height, radix, word length and target sum preserves the **2,792-byte** floor at the lower signing volume and reduces the higher-volume floor to **2,984 bytes**. [Mixed-layer theorem, attaining signatures and replay](split-universal/README.md)
 
 | Signature family | Queries | Bytes | Layers | Radix | Chains | Target sum | Signing hashes | Verification hashes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
