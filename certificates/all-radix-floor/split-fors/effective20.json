@@ -1,0 +1,25 @@
+{
+  "mode": "effective",
+  "power": 20,
+  "ceiling": 2983,
+  "counts": {
+    "signer_geometry": 53212,
+    "secure_geometry": 1
+  },
+  "excluded_secure": [
+    {
+      "h": 22,
+      "d": 2,
+      "k": 8,
+      "a": 16,
+      "z": 20,
+      "lmax": 42,
+      "raw": 303,
+      "budget": 6526598,
+      "tilt": 5000,
+      "lower": 9003432,
+      "upper": 8041598
+    }
+  ],
+  "residual": []
+}

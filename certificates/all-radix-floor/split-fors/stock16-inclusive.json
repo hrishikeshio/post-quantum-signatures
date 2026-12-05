@@ -1,0 +1,10 @@
+{
+  "mode": "stock",
+  "power": 16,
+  "ceiling": 2792,
+  "counts": {
+    "signer_geometry": 44208
+  },
+  "excluded_secure": [],
+  "residual": []
+}

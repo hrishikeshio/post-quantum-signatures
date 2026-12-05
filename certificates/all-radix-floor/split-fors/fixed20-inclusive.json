@@ -1,0 +1,10 @@
+{
+  "mode": "fixed",
+  "power": 20,
+  "ceiling": 2984,
+  "counts": {
+    "signer_geometry": 53438
+  },
+  "excluded_secure": [],
+  "residual": []
+}

@@ -1,0 +1,51 @@
+{
+  "mode": "effective",
+  "power": 16,
+  "ceiling": 2792,
+  "counts": {
+    "signer_geometry": 44208,
+    "secure_geometry": 3
+  },
+  "excluded_secure": [
+    {
+      "h": 19,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 20,
+      "lmax": 39,
+      "raw": 311,
+      "budget": 3184261,
+      "tilt": 5000,
+      "lower": 6654958,
+      "upper": 4739261
+    },
+    {
+      "h": 20,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "lmax": 38,
+      "raw": 310,
+      "budget": 4757125,
+      "tilt": 5000,
+      "lower": 8357892,
+      "upper": 6307125
+    },
+    {
+      "h": 21,
+      "d": 2,
+      "k": 8,
+      "a": 15,
+      "z": 20,
+      "lmax": 39,
+      "raw": 311,
+      "budget": 7214726,
+      "tilt": 5000,
+      "lower": 9439726,
+      "upper": 8769726
+    }
+  ],
+  "residual": []
+}
