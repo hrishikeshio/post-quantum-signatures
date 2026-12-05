@@ -1,0 +1,16 @@
+{
+  "result": "pass",
+  "theorem": "MixedGasMinima.lexicographic",
+  "method": "Extract the published source archive into a new directory, compile all research modules at trust zero, export the selected theorem, and compare the exact output with the accepted checker input.",
+  "source_archive_sha256": "ad46c106e13938ebe905468d55b5162de404ddba167c8dc05f68fae51803a856",
+  "source_manifest_sha256": "16e548fd3616a799e27e3085d1343b8d5d75a765938aba48dc25df54124e8f1e",
+  "research_modules_compiled": 61,
+  "trust_level": 0,
+  "root_module_compiler_output": "'MixedGasMinima.lexicographic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "candidate_bytes": 66192199,
+  "candidate_sha256": "b1531070dec9f46a6bf616e4e51161631af262c015b7c6464422c6e7bd4f45f0",
+  "six_checker_evidence_sha256": "ec69904c964b4317470e34feb75100f1e3e90adeae1e25ba7c35c43a3bc9d062",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7"
+}

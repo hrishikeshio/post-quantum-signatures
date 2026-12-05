@@ -15,6 +15,8 @@ The theorem compiled at trust level zero. Its serialized proof is 66,192,199 byt
 
 **All six pinned local checker runs accepted the same serialized proof.** The runs used leanchecker, its paranoid mode, lean4lean, nanoda, con-leche and con-ron. Each exited with status zero. The receipt archive includes the individual commands, binary hashes, process output and timings. [Six-checker results](minima-evidence.json) · [Receipt archive](kernel-receipts.zip)
 
+A separate build extracted the published archive into an empty directory and recompiled all 61 research modules at trust level zero. Its exported theorem matched the 66,192,199-byte input to the six checkers byte for byte. [Clean rebuild record](clean-rebuild.json)
+
 TrackZone1 introduced the original 2,984-byte construction. The witness using independent radices lowers its modeled gas from 213,007 to 211,454, while expected signing work rises from 9,239,482 to 9,888,063 hashes. At the lower signing volume the previous uniform witness used 205,663 modeled gas. [TrackZone1's construction](https://github.com/MuncleUscles/post-quantum-signatures/pull/154) · [Exact signature-size proof and witness parameters](../split-universal/README.md)
 
 At the same 2,984-byte size, three other parameter choices reduce both modeled verifier gas and expected signing work relative to TrackZone1's original witness. One uses 212,036 gas and 9,217,353 signing hashes. [Signing-work and verifier-gas tradeoffs at both byte minima](../split-signing-frontier/README.md)
