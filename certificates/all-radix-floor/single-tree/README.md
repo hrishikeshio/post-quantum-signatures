@@ -21,7 +21,7 @@ The FORS proof covers all smaller candidates with 20 and 18 insecure endpoints f
 
 ## Replay
 
-All six pinned kernels accepted the same 47,281,979-byte proof export. The audit checked 10,171 reachable declarations and found only `propext`, `Classical.choice` and `Quot.sound`. The recorded check combines five fresh kernel runs and a separately observed successful con-ron run on the byte-identical export. The command below reproduces all six from the Lean source. [Per-kernel evidence and audit](recovery/composite-evidence.json)
+All six pinned kernels accepted the same 47,281,979-byte proof export. The audit checked 10,171 reachable declarations and found only `propext`, `Classical.choice` and `Quot.sound`. The original evidence combined five fresh kernel runs with an independent con-ron pass on the same proof. A second sequential Docker replay then passed all six kernels, and an independent fresh Mathlib export confirmed the same baseline digest. [Direct replay and fresh audit](direct-six-fresh-audit.json) · [Original receipts](recovery/composite-evidence.json)
 
 The standalone source is `SingleMinima.lean`. On Linux with Docker, the pinned `open-math-full-lean` image, and the verifier repository checked out at `5c34c5d6d50e8e4da0932cbbf3d692315ea662f7`, run the following command.
 

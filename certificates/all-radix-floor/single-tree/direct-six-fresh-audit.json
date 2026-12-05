@@ -1,0 +1,183 @@
+{
+  "result": "pass",
+  "scope": "direct six-kernel Docker replay and fresh native pinned-Mathlib dependency/axiom audit",
+  "theorem": "SingleBytes.minima",
+  "source": {
+    "file": "SingleMinima.lean",
+    "sha256": "5d413d93d333df3c0b9410d99f9b5e8b457c7a7b5301e7e589ab02afe8352720",
+    "bytes": 139367
+  },
+  "export": {
+    "sha256": "6defcc8b0b7184bf0321ff29b501d0dea1fa12a8a9f5db2f6a9bff29b3b2bfdb",
+    "bytes": 47281979
+  },
+  "direct_docker_replay": {
+    "command": [
+      "python3",
+      "-B",
+      ".wave3/next/single-tree-bytes/verify.py",
+      ".wave3/verifier-5c34c5d6",
+      "--kernel-memory-gib",
+      "12",
+      "--con-ron-jobs",
+      "8",
+      "--output",
+      ".wave3/next/single-tree-bytes/parallel-evidence.json"
+    ],
+    "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+    "stage_log": {
+      "file": "parallel-replay.log",
+      "sha256": "c926a1fb949277354bc8b7882a3c6dc87af108bf18589da3014951ea7f26abce",
+      "lines": [
+        "Compiling and exporting the complete theorem",
+        "Checking the serialized proof in six independent kernels",
+        "Checking reachable declarations and axioms against the pinned baseline"
+      ]
+    },
+    "stage_evidence": "The stage log and the live Docker command both reached baseline export, which verify.py starts only after all six pinned run_container checks return successfully. The original Docker baseline invocation was still waiting when inspected. The six kernels were not rerun for this receipt.",
+    "binding_evidence": "The surviving Docker workspace /tmp/sphincs-math-replay-edy07t30 had matching source, plan, proof and kernel log digests. The top-level proof, kernel input and baseline input had the same inode 1944188.",
+    "nanoda_config": {
+      "sha256": "6441c6714317305df81f7ccc166009f3ccdc3a24b3c674ca5fc9cecbda248023",
+      "bytes": 220
+    },
+    "kernels": {
+      "leanchecker": {
+        "command": [
+          "/opt/lean/bin/leanchecker",
+          "--silent",
+          "--from-export",
+          "/input/proof.ndjson"
+        ],
+        "result": "pass",
+        "exit_evidence": "successful progression through ordered kernel loop",
+        "captured_log": {
+          "file": "kernel-0.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        }
+      },
+      "leanchecker-paranoid": {
+        "command": [
+          "/opt/lean/bin/leanchecker-paranoid",
+          "--silent",
+          "--from-export",
+          "/input/proof.ndjson"
+        ],
+        "result": "pass",
+        "exit_evidence": "successful progression through ordered kernel loop",
+        "captured_log": {
+          "file": "kernel-1.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        }
+      },
+      "lean4lean": {
+        "command": [
+          "/opt/lean/bin/lean4lean",
+          "--import",
+          "/input/proof.ndjson"
+        ],
+        "result": "pass",
+        "exit_evidence": "successful progression through ordered kernel loop",
+        "captured_log": {
+          "file": "kernel-2.log",
+          "sha256": "a0515c8fb212aab3582c06b1e86eb224bf6b8565a5fa5661f563149539c4ee25",
+          "bytes": 406
+        }
+      },
+      "nanoda": {
+        "command": [
+          "/opt/lean/bin/nanoda_bin",
+          "/input/nanoda.json"
+        ],
+        "result": "pass",
+        "exit_evidence": "successful progression through ordered kernel loop",
+        "captured_log": {
+          "file": "kernel-3.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        }
+      },
+      "con-leche": {
+        "command": [
+          "/opt/lean/bin/con-leche",
+          "--jobs=1",
+          "/input/proof.ndjson"
+        ],
+        "result": "pass",
+        "exit_evidence": "successful progression through ordered kernel loop",
+        "captured_log": {
+          "file": "kernel-4.log",
+          "sha256": "88247a394fcbb2aa11e5386a91e4711103b1cbcd4aaf481fec66c6dcd548503d",
+          "bytes": 51
+        },
+        "captured_summary": "con-leche: accepted 9673 declarations (--verified)"
+      },
+      "con-ron": {
+        "command": [
+          "/opt/lean/bin/con-ron",
+          "--jobs=8",
+          "/input/proof.ndjson"
+        ],
+        "result": "pass",
+        "exit_evidence": "successful progression through ordered kernel loop",
+        "captured_log": {
+          "file": "kernel-5.log",
+          "sha256": "83376d621822481f8c317a47ef6943e5b3736a65deeae067d901c222578e24d6",
+          "bytes": 49
+        },
+        "captured_summary": "con-ron: accepted 9673 declarations (--verified)"
+      }
+    }
+  },
+  "fresh_native_baseline": {
+    "command": [
+      "bash",
+      ".wave3/next/lean-fallback/check.sh",
+      "one-tree-baseline"
+    ],
+    "command_cwd": "<research workspace>",
+    "steps": [
+      "Verify the preserved proof, source and original plan digests",
+      "Replace only the export path in the input plan to refer to the preserved NDJSON",
+      "lake env lean --run <research workspace>/.wave3/verifier-5c34c5d6/lean/full_lean/ExportBaseline.lean <fallback output>/baseline-plan.json",
+      "Audit SingleBytes.minima with pinned full_lean.export.audit against the fresh baseline"
+    ],
+    "original_plan": {
+      "sha256": "26f06febc7301a41e37c9b2f89878f123dbddf583da219eb29500e4378cf81f7",
+      "bytes": 211
+    },
+    "adjusted_plan_sha256": "14b09f89d5cff305d85ceb2ae848060261892a77593c9032f9d6986161155f31",
+    "imports": [
+      "Init",
+      "Mathlib.Algebra.Order.Floor.Div",
+      "Mathlib.Combinatorics.Enumerative.Stirling",
+      "Mathlib.Data.Nat.Choose.Bounds",
+      "Mathlib.Data.Sym.Card",
+      "Mathlib.Tactic"
+    ],
+    "baseline_bytes": 36463073,
+    "audit": {
+      "result": "pass",
+      "scope": "standalone dependency/axiom audit",
+      "theorem": "SingleBytes.minima",
+      "reachable_declarations": 10171,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "baseline_declarations": 9656,
+      "protocol_revision": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+      "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "candidate_sha256": "6defcc8b0b7184bf0321ff29b501d0dea1fa12a8a9f5db2f6a9bff29b3b2bfdb",
+      "baseline_sha256": "32e8d889c29d6270c949e2ed98f3421c4ae5210001c2c0abf06814eb1cd52ea7"
+    }
+  }
+}
