@@ -1,0 +1,16 @@
+{
+  "result": "pass",
+  "theorem": "MixedSignature.results",
+  "method": "Extract the published source archive into a new directory, compile all research modules at trust zero, export the selected theorem, and compare the exact output with the accepted checker input.",
+  "source_archive_sha256": "5f7b7789f98d646bdfefb84af9e61c8324caf64cdedbc2a80fd6bb76b926b4b6",
+  "source_manifest_sha256": "7790c2fed22aab075dae801ae7b93cacd694480631fae6051ecfd1c5d4d5d7d2",
+  "research_modules_compiled": 54,
+  "trust_level": 0,
+  "root_module_compiler_output": "'MixedSignature.results' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "candidate_bytes": 60838604,
+  "candidate_sha256": "4650b45d84aee223ba99b63fa240532af9713e9ca9a62ae373cc0ae348790ef8",
+  "six_checker_evidence_sha256": "e9df1bb04d1275a0412d027559da40ee49274a66ebdf1bafb8184a9273f4a5d0",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7"
+}
