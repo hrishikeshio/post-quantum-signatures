@@ -1,0 +1,29 @@
+{
+  "result": "pass",
+  "source_sha256": "505984c3ea8aef25573761e98276d597dd2754b9d2dd4b59a96f554a581b475d",
+  "base_sources_manifest_sha256": "7790c2fed22aab075dae801ae7b93cacd694480631fae6051ecfd1c5d4d5d7d2",
+  "export_sha256": "150017bc784a92dd3473974f7296cfbfbf158e785cfd576d0cb8b33d56403423",
+  "export_bytes": 38962432,
+  "baseline_sha256": "e4c5fb0428d383030b7cd1cfafc175d43c60c9e197f68ec5c224a13cdd673705",
+  "baseline_bytes": 33836891,
+  "targets": {
+    "MixedFrontier.allNine": {
+      "reachable": 8978,
+      "untrusted_reachable": 404,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "MixedFrontier.strictlyBetter154": {
+      "reachable": 8897,
+      "untrusted_reachable": 324,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}

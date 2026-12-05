@@ -17,3 +17,5 @@ unset LEAN_PATH LEAN_SRC_PATH LEAN_SYSROOT
 export LEAN_PATH="$modules:$(lake env printenv LEAN_PATH)"
 lean --trust=0 -j1 -s 65536 --root="$here" -o "$out/Frontier.olean" "$here/Frontier.lean" \
     2>&1 | tee "$out/Frontier.log"
+lean --trust=0 -j1 -s 65536 --root="$here" -o "$out/RetryBridge.olean" "$here/RetryBridge.lean" \
+    2>&1 | tee "$out/RetryBridge.log"
