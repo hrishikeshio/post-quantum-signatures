@@ -13,6 +13,17 @@ Under a cap of 10,000,000 expected signing hashes and 450 verification hashes, t
 
 The PORS witnesses use (height, k, a, Octopus cutoff) = (24, 9, 13, 83) and (24, 8, 16, 95). In FORS+C, restricting to two or more layers raises the first floor to 3,144 bytes. Allowing z≥a with two hash calls per grinding attempt gives FORS+C floors of 3,044 and 3,256 bytes.
 
+## Exactly one tree
+
+With both hash caps enforced and d fixed to one, the full-word minima across the two families are **2,980** and **3,764 bytes**. Both are PORS+FP signatures with h=14. These are a separate minimization from the all-layer result.
+
+| Queries | Bytes | k | a | Radix | Chains | Target sum | Octopus cutoff | Signing hashes | Verification hashes |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 65,536 | 2,980 | 9 | 17 | 8 | 43 | 206 | 118 | 9,997,696 | 239 |
+| 1,048,576 | 3,764 | 13 | 16 | 12 | 36 | 281 | 170 | 9,967,629 | 315 |
+
+The checker repeats the strict-improvement search with d=1 and verifies both witnesses. The Lean single-tree theorem below also applies when the verifier has unlimited work. It supplies the weaker but more widely applicable lower bounds of 2,804 and 3,012 bytes.
+
 ## Reproduce the exhaustive calculation
 
 Run `python3 verify.py` here with Python 3.12 or newer and normal assertions enabled. The calculations use the standard library. They bound the search using the cost and capacity inequalities, check the two attaining PORS tuples against the full clipped risk, and count every feasible strict improvement. The FORS audit uses outward-rounded probability intervals. The PORS audit uses downward-rounded positive terms for exclusions and integer Octopus subtree counts for the final candidates. No numerical tolerance decides an inequality.
@@ -23,7 +34,8 @@ The article rounds the chain count up so a radix-w word can contain the whole di
 
 | Bundle in `lean/` | Selected theorem | Scope |
 |---|---|---|
-| `single.json` | `PorsSingle.result` | All full-word single-tree PORS+FP signatures at 1,048,576 queries require at least 3,000 bytes, even with unlimited verifier work. Uses the full clipped binomial predicate. |
+| `single.json` | `SingleTree.result` | All full-word single-tree PORS+FP signatures require at least 2,804 bytes at 65,536 queries and 3,012 bytes at 1,048,576 queries, even with unlimited verifier work. Uses the full clipped binomial predicate. |
+| `fors.json` | `ForsRisk.fors_floor` | All full-word FORS+C cases with z≥a and both hash caps require at least 2,796 and 3,016 bytes. This rules out the entire family below both combined floors, including single trees. |
 | `radix.json` | `PorsRadix.result` | Every PORS candidate of at most 3,096 bytes falls in one of four finite layer/radix bands. All full-word radices above 113 and all layer counts above four are excluded. |
 | `witness.json` | `RadixWitness.result` | The two PORS witnesses satisfy their exact risk inequalities and their cost identities at the given Octopus thresholds and favorable subset counts. The risk proof imports the exact credited artifact from PR 134. |
 | `lower.json` | `PorsLower.result` | A strict lower bound from downward-rounded partial binomial sums excludes a parameter set for the full clipped risk. |
@@ -32,8 +44,8 @@ Each bundle has a matching six-kernel report in `lean/reports/`. Run `bash lean/
 
 ## Model and prior results
 
-The scope is the study's classical occupancy predicates, the study's uniform independent WOTS radix-digit model, and the specified expected hash costs. A concrete arbitrary-radix digest encoding must justify that sampling model separately. A FORS+C signature with one omitted tree fixes its a-bit index, hence z≥a. The degenerate case k=1 leaves zero message-dependent trees and risk 2^(-z); the signer cap forces z≤22 and excludes this case immediately. Calibrated gas optimization, implementation measurements, and a full security reduction are outside the result. [Security model](https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/security.sage) · [FORS+C deployment analysis](https://github.com/nconsigny/SPHINCs-/blob/main/SECURITY-ANALYSIS.md)
+The scope is the study's classical occupancy predicates, the study's uniform independent WOTS radix-digit model, and the specified expected hash costs. A concrete arbitrary-radix digest encoding must justify that sampling model separately. A FORS+C signature with one omitted tree fixes its a-bit index, hence z≥a. The degenerate case k=1 leaves zero message-dependent trees and risk 2^(-z); the signer cap forces z≤22 and excludes this case immediately. Calibrated gas optimization, implementation measurements, and a full security reduction are outside the result. [Security model](https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/security.sage) · [FORS+C deployment analysis](https://github.com/nconsigny/SPHINCs-/blob/213a5539ddffb3d1678d15ac9fed3e0299237931/docs/SECURITY-ANALYSIS.md)
 
 The PORS geometries and risk certificates come from Hrishikesh Huilgolkar's earlier PR 134. TheBarLab reported the 3,272-byte FORS+C row, je26 compared FORS+C floors on twelve radices, and PASdeco reported a 3,092-byte single-tree candidate at radix 36. The improvements here are the smaller PORS witnesses, the exhaustive exclusion of smaller signatures, and the formal bounds listed above. [PR 134](https://github.com/MuncleUscles/post-quantum-signatures/pull/134) · [PR 128](https://github.com/MuncleUscles/post-quantum-signatures/pull/128) · [PR 131](https://github.com/MuncleUscles/post-quantum-signatures/pull/131) · [PR 135](https://github.com/MuncleUscles/post-quantum-signatures/pull/135)
 
-To repeat the source cross-checks, check out EVM-SPHINCs-Parameters at `00d4244949b27dd5e419d988037f55918b8aa7a6`. Run `python3 study/check_octopus.py /path/to/checkout` from this directory. It checks 21 distinct Octopus cutoffs on six trees against the study's floating-point CDF. In the study checkout run `sage --preparse costs.sage` followed by `sage -python /absolute/path/to/study/check_sage_witness.py`. The latter prints the outcome of the original chain-length helper, then checks all four profiles with the indicated length supplied.
+To repeat the source cross-checks, check out EVM-SPHINCs-Parameters at `00d4244949b27dd5e419d988037f55918b8aa7a6`. Run `python3 study/check_octopus.py /path/to/checkout` from this directory. It checks 37 distinct Octopus cutoffs on eleven trees against the study's floating-point CDF. In the study checkout run `sage --preparse costs.sage` followed by `sage -python /absolute/path/to/study/check_sage_witness.py`. The latter prints the outcome of the original chain-length helper, then checks all six profiles with the indicated length supplied.

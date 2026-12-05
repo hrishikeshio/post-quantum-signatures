@@ -22,7 +22,7 @@ path, pin, output = sys.argv[1:]
 dependency = dict(id="pr-134-ce9a6d1de2a9-45c3ef4c8966", bundle_hash=pin, artifact_hash=pin, path=path)
 Path(output).write_text(json.dumps(dict(version=1, artifacts=[dependency]), indent=2) + "\n")
 PY
-for name in single radix lower witness; do
+for name in single fors radix lower witness; do
   options=()
   if [[ "$name" == witness ]]; then
     options+=(--dependencies "$temporary/manifest.json")

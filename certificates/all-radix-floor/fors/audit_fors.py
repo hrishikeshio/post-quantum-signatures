@@ -118,7 +118,9 @@ def choose_count(w, l, e):
     )
 
 
-def audit(q, threshold, floor_chains=False, extra_grind=True):
+def audit(q, threshold, floor_chains=False, extra_grind=True, *, layers=None):
+    if layers is not None and layers < 1:
+        raise ValueError("layers must be positive")
     stats = Counter()
     results = []
     # Discard lengths already impossible at a 450-step per-layer deficit,
@@ -134,6 +136,8 @@ def audit(q, threshold, floor_chains=False, extra_grind=True):
     least_words = min(w**l for l, w in lengths)
     least_lw = min(l * w for l, w in lengths)
     for d in range(1, (threshold - 1 - 32) // 36 + 1):
+        if layers is not None and d != layers:
+            continue
         for u in range(1, 23):
             h = d * u
             room = (threshold - 1 - 32 - 4 * d) // 16 - h
@@ -155,7 +159,10 @@ def audit(q, threshold, floor_chains=False, extra_grind=True):
                     v = (450 - 2 - h - f) // d - 2
                     if v < 0:
                         break
-                    if (free // d) * comb(v + max_l - 1, max_l - 1) < least_words:
+                    # z >= a forces at least two hash calls on each of 2^a
+                    # attempts. Give every remaining hash to WOTS grinding.
+                    max_attempts = (CAP - base_fors - min_tree - 2 * (1 << a)) // d
+                    if max_attempts * comb(v + max_l - 1, max_l - 1) < least_words:
                         continue
                     lower = unground_security_lower(q, h, k, a)
                     zmin = max(a, ceildiv(lower * CAPACITY, UNIT).bit_length() - 1)

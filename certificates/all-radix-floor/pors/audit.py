@@ -131,7 +131,40 @@ def resolve(q, h, d, k, a, w, l, S):
             return size, tree + 3 * t - 1 + 2 * A, 1 + h + k + m + d * (2 + D), m
 
 
-def audit(logq, model, record, verbose=False):
+@cache
+def unclipped_risk(q, h, k, a):
+    """Return numerator and denominator of E[C(kR,k)] / C(k*2^a,k)."""
+    H = 1 << h
+    numerator = 0
+    for j in range(1, min(k, q) + 1):
+        # Choose the j occupied signature blocks, then a subset meeting all j.
+        onto = sum((-1) ** (j - i) * comb(j, i) * comb(k * i, k) for i in range(j + 1))
+        numerator += onto * comb(q, j) * H ** (k - j)
+    return numerator, comb(k << a, k) * H**k
+
+
+@cache
+def clipping_still_insecure(q, h, k, a):
+    """Prove strict failure despite clipping, or leave the shape unresolved."""
+    numerator, denominator = unclipped_risk(q, h, k, a)
+    gap = (numerator << 128) - denominator
+    if gap <= 0:
+        return False
+    threshold = (1 << a) + 1
+    if q < threshold:
+        return True
+    # Clipping only changes R >= threshold. On this event the normalized
+    # loss is at most C(kq,k)/C(k*2^a,k). Markov applied to C(R,u) bounds
+    # the event probability by C(q,u)/(2^(h*u) C(threshold,u)).
+    u = min(32, threshold)
+    loss_num = comb(k * q, k) * comb(q, u)
+    loss_den = comb(k << a, k) * comb(threshold, u) * (1 << (h * u))
+    return gap * loss_den > denominator * (loss_num << 128)
+
+
+def audit(logq, model, record, verbose=False, *, layers=None):
+    if layers is not None and layers < 1:
+        raise ValueError("layers must be positive")
     q = 1 << logq
     stats = Counter()
     unresolved = []
@@ -144,6 +177,8 @@ def audit(logq, model, record, verbose=False):
                 break
             h0 = first_height(q, k, a)
             for d in range(1, (record - 32 - 16 * (h0 + k + least)) // 20 + 1):
+                if layers is not None and d != layers:
+                    continue
                 for u in range(ceildiv(h0, d), 23):
                     h = d * u
                     for l in range(
@@ -162,6 +197,9 @@ def audit(logq, model, record, verbose=False):
                             continue
                         Amax = (W - tree - (3 * t - 1) - 2) // d
                         if low**l > Amax * comb(D + l - 1, l - 1):
+                            continue
+                        if d == 1 and clipping_still_insecure(q, h, k, a):
+                            stats["clipped_risk_exclusion"] += 1
                             continue
                         stats["pre_octopus"] += 1
                         shape = (h, d, k, a, l, low, mcap)
@@ -261,20 +299,22 @@ RECORDS = {
 }
 
 
-def verify_witness(logq, model):
-    size, params, sign, verify, m = RECORDS[logq, model]
+SINGLE_TREE = {
+    16: (2980, (14, 1, 9, 17, 8, 43, 206), 9997696, 239, 118),
+    20: (3764, (14, 1, 13, 16, 12, 36, 281), 9967629, 315, 170),
+}
+
+
+def verify_witness(logq, model, record=None):
+    size, params, sign, verify, m = RECORDS[logq, model] if record is None else record
     h, d, k, a, w, l, S = params
     if model == "floor":
         assert w**l <= 2**128 < w ** (l + 1)
     if model == "full":
         assert w ** (l - 1) < 2**128 <= w**l
     q = 1 << logq
-    H = 1 << h
-    numerator = 0
-    for j in range(1, k + 1):
-        onto = sum((-1) ** (j - i) * comb(j, i) * comb(k * i, k) for i in range(j + 1))
-        numerator += onto * comb(q, j) * H ** (k - j)
-    assert (numerator << 128) <= comb(k << a, k) * H**k
+    numerator, denominator = unclipped_risk(q, h, k, a)
+    assert (numerator << 128) <= denominator
     assert resolve(q, h, d, k, a, w, l, S) == (size, sign, verify, m)
     assert sign <= W and verify <= V
     print("witness", logq, model, params, (size, sign, verify, m))

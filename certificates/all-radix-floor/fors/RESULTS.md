@@ -13,7 +13,7 @@ Run `python ../verify.py` from this directory to check the published tables, or 
 | Floor formula | 1,048,576 | a | 3,208 | 3,208 |
 | Floor formula | 1,048,576 | >= a | 3,192 | 3,192 |
 
-A full 128-bit word requires w^l >= 2^128. The ceiling adds w^(l-1) < 2^128. The pinned Sage floor-log rule, interpreted mathematically, means w^l <= 2^128 < w^(l+1), with l positive. The pinned FORS+C signer sets z=a. The extended model enforces z bits including the omitted a-bit index, scales the conditional forgery term by 2^-z, and charges two hash calls on each of 2^z expected grinding attempts. Both use the FORS+C effective k−1 tree predicate from the deployment analysis. The separate generic FORS routine uses k trees. [Deployment security analysis](https://github.com/nconsigny/SPHINCs-/blob/main/docs/SECURITY-ANALYSIS.md)
+A full 128-bit word requires w^l >= 2^128. The ceiling adds w^(l-1) < 2^128. The pinned Sage floor-log rule, interpreted mathematically, means w^l <= 2^128 < w^(l+1), with l positive. The pinned FORS+C signer sets z=a. The extended model enforces z bits including the omitted a-bit index, scales the conditional forgery term by 2^-z, and charges two hash calls on each of 2^z expected grinding attempts. Both use the FORS+C effective k−1 tree predicate from the deployment analysis. The separate generic FORS routine uses k trees. [Deployment security analysis](https://github.com/nconsigny/SPHINCs-/blob/213a5539ddffb3d1678d15ac9fed3e0299237931/docs/SECURITY-ANALYSIS.md)
 
 ## Finite exclusion
 

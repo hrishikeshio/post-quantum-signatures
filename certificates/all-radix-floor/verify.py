@@ -87,9 +87,24 @@ def verify_pors():
         assert params[1] >= 2
 
 
+def verify_single_tree():
+    for logq, record in pors.SINGLE_TREE.items():
+        size, params, *_ = record
+        assert params[1] == 1
+        pors.verify_witness(logq, "full", record)
+        smaller_pors = pors.audit(logq, "full", size, layers=1)
+        assert not smaller_pors, (logq, "single-tree PORS+FP", smaller_pors)
+        # Extra forced-zero bits may help FORS+C. Charge their actual 2*2^z
+        # grinding cost and exclude even this larger domain at the same size.
+        _, smaller_fors = fors.audit(1 << logq, size, extra_grind=True, layers=1)
+        assert not smaller_fors, (logq, "single-tree FORS+C", smaller_fors)
+        print(f"Exact single-tree full-word minimum at 2^{logq} queries | {size} bytes", flush=True)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Use Python without -O so that all assertions run.")
     verify_fors()
     verify_pors()
+    verify_single_tree()
     print("Verified all FORS+C and PORS+FP models, query budgets, and layer ranges.")
