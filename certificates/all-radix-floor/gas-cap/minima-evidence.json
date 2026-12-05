@@ -1,0 +1,297 @@
+{
+  "result": "pass",
+  "scope": "Standalone Ubuntu WSL serialized proof replay and fresh candidate-specific baseline audit",
+  "theorem": "CappedBytes.results",
+  "source_sha256": "11b741fc04bc02dcb23d2322e77bae507e56db145123dde4245e1eb483aed192",
+  "candidate_sha256": "e589830c09358fcc69f2f89da681099ceac039b439f4061787814187f0aa56e9",
+  "export_sha256": "e589830c09358fcc69f2f89da681099ceac039b439f4061787814187f0aa56e9",
+  "export_bytes": 55931780,
+  "baseline_sha256": "11da10f4e90078dac65118b28aec17e2e9cd1659e198d907908194c7c26b06ab",
+  "baseline_declarations": 9838,
+  "reachable_declarations": 11660,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lean_release_archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+  "nanoda_config_sha256": "6441c6714317305df81f7ccc166009f3ccdc3a24b3c674ca5fc9cecbda248023",
+  "baseline_audit_receipt_sha256": "8e2f03b0f0eb01e092a91ed9b7d8d09c0d5e1109fdc8fedba6272def1c1763b2",
+  "primary_kernel_receipt_sha256": "53cf68e403181cce99964f881c9b6d6037e75af6181c5c6f687746c67b6251e2",
+  "con_leche_retry_receipt_sha256": "182cf9b9ccc883e09183b3c6b72f53e0746188f24f2c70f2636d42f8b670b7f4",
+  "con_ron_retry_receipt_sha256": "b46e4fdd4c730b1837cb0e0bccb20d4a2d68b3ed1083d148cefd80d2bacb2ee4",
+  "kernels": {
+    "leanchecker": {
+      "command": [
+        "/opt/lean/bin/leanchecker",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 138.135,
+      "stdout": {
+        "file": "leanchecker.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": ""
+      },
+      "stderr": {
+        "file": "leanchecker.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": ""
+      },
+      "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 12884901888,
+        "cpu_affinity": [
+          0,
+          1
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      }
+    },
+    "leanchecker-paranoid": {
+      "command": [
+        "/opt/lean/bin/leanchecker-paranoid",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 224.062,
+      "stdout": {
+        "file": "leanchecker-paranoid.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": ""
+      },
+      "stderr": {
+        "file": "leanchecker-paranoid.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": ""
+      },
+      "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 12884901888,
+        "cpu_affinity": [
+          0,
+          1
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      }
+    },
+    "lean4lean": {
+      "command": [
+        "/opt/lean/bin/lean4lean",
+        "--import",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 175.688,
+      "stdout": {
+        "file": "lean4lean.stdout",
+        "bytes": 3355,
+        "sha256": "fb73e641b6dfdceacc10708ea2dafc8628b8526d4aaf6585a980366ab86888ff",
+        "text": "[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa16f_1._proof_1_1: lean4lean took 3561\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.costMulti_3._proof_1_1: lean4lean took 1275\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.costMulti_2._proof_1_1: lean4lean took 1834\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.partMulti._proof_1_1: lean4lean took 1676\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost16_3._proof_1_1: lean4lean took 1215\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost16_1._proof_1_1: lean4lean took 2918\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost16_2._proof_1_1: lean4lean took 1951\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost20_3._proof_1_1: lean4lean took 2056\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost20_1._proof_1_1: lean4lean took 3783\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost20_4._proof_1_1: lean4lean took 1551\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost20_2._proof_1_1: lean4lean took 3058\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.cost20_5._proof_1_1: lean4lean took 1289\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.part16._proof_1_1: lean4lean took 3006\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.part20._proof_1_1: lean4lean took 5694\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.costSingle_1._proof_1_1: lean4lean took 5020\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costs20f_1._proof_1_1: lean4lean took 2249\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.parta20e._proof_1_1: lean4lean took 3497\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.parta20f._proof_1_1: lean4lean took 15964\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.parta16e._proof_1_1: lean4lean took 2497\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.parts20f._proof_1_1: lean4lean took 3769\n[anonymous]:thmDecl _private.CappedMinima.0.HeadContour.partSingle._proof_1_1: lean4lean took 7389\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa20f_3._proof_1_1: lean4lean took 1153\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costs20e_1._proof_1_1: lean4lean took 1552\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa20e_2._proof_1_1: lean4lean took 1371\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa20f_1._proof_1_1: lean4lean took 2943\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa20f_2._proof_1_1: lean4lean took 1581\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.parta16f._proof_1_1: lean4lean took 45411\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa16f_2._proof_1_1: lean4lean took 1864\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa16e_3._proof_1_1: lean4lean took 1031\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa16e_1._proof_1_1: lean4lean took 2862\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa20e_1._proof_1_1: lean4lean took 2226\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa16e_2._proof_1_1: lean4lean took 1566\n[anonymous]:thmDecl _private.CappedMinima.0.FS.GasCappedFors.costa16f_3._proof_1_1: lean4lean took 1181\nchecked 11153 declarations\n"
+      },
+      "stderr": {
+        "file": "lean4lean.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": ""
+      },
+      "binary_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 12884901888,
+        "cpu_affinity": [
+          0,
+          1
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      }
+    },
+    "nanoda": {
+      "command": [
+        "/opt/lean/bin/nanoda_bin",
+        "/input/nanoda.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 104.993,
+      "stdout": {
+        "file": "nanoda.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": ""
+      },
+      "stderr": {
+        "file": "nanoda.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": ""
+      },
+      "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 12884901888,
+        "cpu_affinity": [
+          0,
+          1
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      }
+    },
+    "con-leche": {
+      "command": [
+        "/opt/lean/bin/con-leche",
+        "--verified",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 292.486,
+      "stdout": {
+        "file": "con-leche.stdout",
+        "bytes": 52,
+        "sha256": "68688669d58fbee5ad1798c67b7c1b6365c6cbd5d92735b28c5a28bfd7ad15e0",
+        "text": "con-leche: accepted 11152 declarations (--verified)\n"
+      },
+      "stderr": {
+        "file": "con-leche.stderr",
+        "bytes": 264,
+        "sha256": "b5d0b27500d6e0193935b71cb14b3580e5790ee6029c35fc2da4b89d81fc9229",
+        "text": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"
+      },
+      "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          6
+        ],
+        "log_bytes_per_stream": 32768,
+        "network": "private network namespace",
+        "filesystem": "read-only toolchain, export and system libraries, private tmpfs"
+      },
+      "initial_attempt": {
+        "command": [
+          "/opt/lean/bin/con-leche",
+          "--verified",
+          "--jobs=2",
+          "/input/proof.ndjson"
+        ],
+        "exit_code": 134,
+        "elapsed_seconds": 147.988,
+        "stdout": {
+          "file": "con-leche.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "text": ""
+        },
+        "stderr": {
+          "file": "con-leche.stderr",
+          "bytes": 294,
+          "sha256": "8543026f6fb5218acfb04d3712ce9a232c42c428fa05ba2fe44ddb328261a87c",
+          "text": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\nINTERNAL PANIC: out of memory\n"
+        },
+        "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+        "limits": {
+          "wall_seconds": 7200,
+          "virtual_address_space_bytes": 12884901888,
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "log_bytes_per_stream": 32768,
+          "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+          "network": "private network namespace"
+        }
+      }
+    },
+    "con-ron": {
+      "command": [
+        "/opt/lean/bin/con-ron",
+        "--verified",
+        "--jobs=2",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 943.679,
+      "stdout": {
+        "file": "con-ron.stdout",
+        "bytes": 50,
+        "sha256": "2a40e5b1aabfdffe56215f38e65e35d2be882575d1749855d0f5a55610687ab5",
+        "text": "con-ron: accepted 11152 declarations (--verified)\n"
+      },
+      "stderr": {
+        "file": "con-ron.stderr",
+        "bytes": 260,
+        "sha256": "7811542c3d3dfed1e8bd40aef3c597da354b5ab85989895926b7aa9d59f2108e",
+        "text": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"
+      },
+      "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          0,
+          1
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "initial_attempt": {
+        "command": [
+          "/opt/lean/bin/con-ron",
+          "--verified",
+          "--jobs=2",
+          "/input/proof.ndjson"
+        ],
+        "exit_code": 134,
+        "elapsed_seconds": 911.9,
+        "stdout": {
+          "file": "con-ron.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "text": ""
+        },
+        "stderr": {
+          "file": "con-ron.stderr",
+          "bytes": 377,
+          "sha256": "b02fca248242b79c05a4aa86081f2d1064d89779a8339f5b5eaacfde9d16c43f",
+          "text": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\nmemory allocation of 2560 bytes failed\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+        "limits": {
+          "wall_seconds": 7200,
+          "virtual_address_space_bytes": 12884901888,
+          "cpu_affinity": [
+            0,
+            1
+          ],
+          "log_bytes_per_stream": 32768,
+          "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+          "network": "private network namespace"
+        }
+      }
+    }
+  }
+}

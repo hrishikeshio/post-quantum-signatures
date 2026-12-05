@@ -1,0 +1,7 @@
+{
+  "logq": 16,
+  "mode": "hypertree",
+  "strict_limit": 3016,
+  "gas_ceiling": 189168,
+  "witness": null
+}

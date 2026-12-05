@@ -1,0 +1,3 @@
+{"queries": 65536, "layers": 1, "bytes": 2980, "signing": 9997696, "hashes": 239, "cutoff": 118, "execution": 130889, "gas": 178569}
+{"queries": 65536, "layers": 2, "bytes": 3016, "signing": 9509477, "hashes": 341, "cutoff": 83, "execution": 140017, "gas": 188273}
+{"queries": 1048576, "layers": 2, "bytes": 3544, "signing": 9779851, "hashes": 284, "cutoff": 92, "execution": 131666, "gas": 188370}

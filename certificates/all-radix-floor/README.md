@@ -24,6 +24,10 @@ With both hash caps enforced and d fixed to one, the full-word minima across the
 
 The standalone Lean theorem proves both exact one-tree minima under the two hash caps. Its six-kernel replay checks the attaining signatures and excludes every smaller one. The earlier theorem in `single.json` proves 2,804 and 3,012-byte lower bounds even with unlimited verifier work. [Exact single-tree theorem, modeled gas and replay](single-tree/README.md)
 
+## Adding the calibrated gas budget
+
+Keeping both hash limits and adding a 189,168-gas ceiling changes the all-layer minimum to 2,980 and 3,256 bytes with extended FORS+C grinding. Under the source's fixed FORS+C grinding rule the larger-query floor is 3,272 bytes. [Gas-constrained one-tree and hypertree results](gas-cap/README.md)
+
 ## Signer budget with unrestricted verification
 
 Removing the 450-hash verifier cap gives full-word minima of 2,536 and 2,732 bytes. The two attaining signatures use 4,335 and 4,297 verification hashes. The Lean theorem covers the two families and every positive layer count. [Exact signer-only minima, Sage costs and replay](signer-only/README.md) Restricting to exactly one tree gives 2,932 and 3,764 bytes at the same query budgets. [Exact single-tree signer-only proof](signer-only-single/README.md)

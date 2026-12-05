@@ -1,0 +1,20 @@
+{
+  "logq": 20,
+  "mode": "all",
+  "strict_limit": 4009,
+  "gas_ceiling": 189168,
+  "witness": {
+    "bytes": 3544,
+    "signing_hashes": 9779851,
+    "verifier_hashes": 284,
+    "gas": 188370,
+    "h": 26,
+    "d": 2,
+    "k": 9,
+    "a": 14,
+    "w": 7,
+    "l": 46,
+    "target": 200,
+    "m": 92
+  }
+}

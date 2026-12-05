@@ -1,0 +1,7 @@
+{
+  "logq": 20,
+  "mode": "single",
+  "strict_limit": 4730,
+  "gas_ceiling": 189168,
+  "witness": null
+}
