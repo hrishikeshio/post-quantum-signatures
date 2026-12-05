@@ -22,7 +22,7 @@ With both hash caps enforced and d fixed to one, the full-word minima across the
 | 65,536 | 2,980 | 9 | 17 | 8 | 43 | 206 | 118 | 9,997,696 | 239 |
 | 1,048,576 | 3,764 | 13 | 16 | 12 | 36 | 281 | 170 | 9,967,629 | 315 |
 
-The checker repeats the strict-improvement search with d=1 and verifies both witnesses. The Lean single-tree theorem below also applies when the verifier has unlimited work. It supplies the weaker but more widely applicable lower bounds of 2,804 and 3,012 bytes.
+The standalone Lean theorem proves both exact one-tree minima under the two hash caps. Its six-kernel replay checks the attaining signatures and excludes every smaller one. The earlier theorem in `single.json` proves 2,804 and 3,012-byte lower bounds even with unlimited verifier work. [Exact single-tree theorem, modeled gas and replay](single-tree/README.md)
 
 ## Signer budget with unrestricted verification
 

@@ -1,0 +1,115 @@
+{
+  "result": "pass",
+  "scope": "composite local standalone mathematical proof replay",
+  "theorem": "SingleBytes.minima",
+  "source_sha256": "5d413d93d333df3c0b9410d99f9b5e8b457c7a7b5301e7e589ab02afe8352720",
+  "export_sha256": "6defcc8b0b7184bf0321ff29b501d0dea1fa12a8a9f5db2f6a9bff29b3b2bfdb",
+  "export_bytes": 47281979,
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "kernels": {
+    "leanchecker": {
+      "source": "fresh isolated replay",
+      "command": [
+        "/opt/lean/bin/leanchecker",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "memory_gib": 4,
+      "elapsed_seconds": 15.3,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 0
+    },
+    "leanchecker-paranoid": {
+      "source": "fresh isolated replay",
+      "command": [
+        "/opt/lean/bin/leanchecker-paranoid",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "memory_gib": 4,
+      "elapsed_seconds": 20.6,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 0
+    },
+    "lean4lean": {
+      "source": "fresh isolated replay",
+      "command": [
+        "/opt/lean/bin/lean4lean",
+        "--import",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "memory_gib": 4,
+      "elapsed_seconds": 20.8,
+      "stdout_sha256": "f93ac827e550e6240b5bb51c54be609d204d88f44f4eb1b616a789e66b19ba3b",
+      "stdout_bytes": 406
+    },
+    "nanoda": {
+      "source": "fresh isolated replay",
+      "command": [
+        "/opt/lean/bin/nanoda_bin",
+        "/input/nanoda.json"
+      ],
+      "exit_code": 0,
+      "memory_gib": 4,
+      "elapsed_seconds": 10.5,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 0
+    },
+    "con-leche": {
+      "source": "fresh isolated replay",
+      "command": [
+        "/opt/lean/bin/con-leche",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "memory_gib": 12,
+      "elapsed_seconds": 32.6,
+      "stdout_sha256": "88247a394fcbb2aa11e5386a91e4711103b1cbcd4aaf481fec66c6dcd548503d",
+      "stdout_bytes": 51
+    },
+    "con-ron": {
+      "source": "earlier independently observed isolated replay; exit status recovered from docker wait receipt",
+      "receipt": "../duplicate-conron-exit.txt",
+      "receipt_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "container_id": "92f26a402e30ba96bfe1462fabad6bc601362413d9cbf44fa2a3275ac68e3e21",
+      "command": [
+        "/opt/lean/bin/con-ron",
+        "/input/proof.ndjson"
+      ],
+      "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+      "exit_code": 0,
+      "input_digest_rechecked": true,
+      "earlier_mount": "/tmp/sphincs-math-replay-cl7u33z5/kernel-input",
+      "metadata_scope": "Container image, command, identity and mount were recorded by the earlier observer. The removed container cannot be inspected again. This recovery did not rerun con-ron."
+    }
+  },
+  "trusted_audit": {
+    "baseline_sha256": "32e8d889c29d6270c949e2ed98f3421c4ae5210001c2c0abf06814eb1cd52ea7",
+    "baseline_bytes": 36463073,
+    "baseline_imports": [
+      "Init",
+      "Mathlib.Algebra.Order.Floor.Div",
+      "Mathlib.Combinatorics.Enumerative.Stirling",
+      "Mathlib.Data.Nat.Choose.Bounds",
+      "Mathlib.Data.Sym.Card",
+      "Mathlib.Tactic"
+    ],
+    "reachable_declarations": 10171,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "elapsed_seconds_recovery": 35.5,
+  "production_native_submission": false
+}

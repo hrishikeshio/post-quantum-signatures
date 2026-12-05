@@ -1,0 +1,2 @@
+{"bytes": 2980, "verifier_hashes": 239, "calibrated_gas": 178569, "signer_hashes": 9997696, "signing_queries": 65536, "operations": 488, "execution_gas": 130889, "cutoff": 118}
+{"bytes": 3764, "verifier_hashes": 315, "calibrated_gas": 215000, "signer_hashes": 9967629, "signing_queries": 1048576, "operations": 611, "execution_gas": 154776, "cutoff": 170}
