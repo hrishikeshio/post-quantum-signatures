@@ -23,6 +23,8 @@ The upstream submission is a research note linked to this standalone proof. With
 
 The aggregate theorem compiled at trust level zero. The dependency audit traced 11,947 declarations, of which 2,518 lie outside the trusted library baseline, and found only `propext`, `Classical.choice` and `Quot.sound`. The original export used the compiled modules from the individual proof builds. The commands below rebuild those modules from the archived source. [Dependency audit](dependency-audit.json)
 
+**All six pinned release checkers accepted this exact proof.** leanchecker, leanchecker-paranoid, lean4lean, nanoda, con-leche and con-ron each exited successfully on the same serialized theorem. The archive contains their individual receipts, command lines, stdout and stderr. Its manifest binds each file to the proof digest. [Six-checker results](minima-evidence.json) · [Raw receipts and audit](kernel-receipts.zip)
+
 From this directory, use a Linux environment with the Lean release, Mathlib checkout and verifier revision pinned in the archive. Set the path variables and CPU selections to those available locally.
 
 ```sh
