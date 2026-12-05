@@ -1,0 +1,70 @@
+{
+  "result": "pass",
+  "scope": "local sequential source compilation at trust=0",
+  "theorem": "SplitWitness.attained",
+  "lean_version": "4.36.0",
+  "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "cpu_affinity": [
+    2
+  ],
+  "address_space_bytes": 12884901888,
+  "compile_order": [
+    "Core",
+    "Cdf16",
+    "Cdf20",
+    "Words",
+    "Point16",
+    "Point20",
+    "Attained"
+  ],
+  "stages": {
+    "Core": {
+      "source_sha256": "eeb14c38e3bdac06f7a5d9a0541f6e513351d80d8c3c33e83abc0028299bd22f",
+      "elapsed_seconds": 43.32,
+      "peak_rss_kib": 3322656,
+      "exit_code": 0
+    },
+    "Cdf16": {
+      "source_sha256": "11ee96fa5a8ec2487291c11031c9fe5b9a46bd0dba84b8580d885a59d0f96991",
+      "elapsed_seconds": 63.33,
+      "peak_rss_kib": 3130428,
+      "exit_code": 0
+    },
+    "Cdf20": {
+      "source_sha256": "a4d4e8e9dd0dcaf8481ff2a54d9b7830fa3127072c71c3e31b24224dc3db96df",
+      "elapsed_seconds": 63.01,
+      "peak_rss_kib": 3131504,
+      "exit_code": 0
+    },
+    "Words": {
+      "source_sha256": "5b74d06d133f3649ab2537276904aff0d6af671ff1baa7a7b1cc0ce6560d765b",
+      "elapsed_seconds": 68.27,
+      "peak_rss_kib": 3167368,
+      "exit_code": 0
+    },
+    "Point16": {
+      "source_sha256": "4b797eab2e4460f208d8c6b15e23f6a1f14f56b25d7396baf983460b1d5fdceb",
+      "elapsed_seconds": 63.75,
+      "peak_rss_kib": 3134220,
+      "exit_code": 0
+    },
+    "Point20": {
+      "source_sha256": "de59d319f2709bfc28c7653c573efbdae65d2c1934c45b6f5a1597bd15f4599c",
+      "elapsed_seconds": 27.15,
+      "peak_rss_kib": 3195160,
+      "exit_code": 0
+    },
+    "Attained": {
+      "source_sha256": "63b8bf3450eaad72c15e4ff5b43620e25fc2d4a1188a8074a726a6a4e8b0e68b",
+      "elapsed_seconds": 69.39,
+      "peak_rss_kib": 3126388,
+      "exit_code": 0
+    }
+  }
+}

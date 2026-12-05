@@ -1,0 +1,35 @@
+=== Core.lean ===
+Core.lean:568:12: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed=43.32 peak_rss=3322656 exit=0
+
+=== Cdf16.lean ===
+elapsed=63.33 peak_rss=3130428 exit=0
+
+=== Cdf20.lean ===
+Cdf20.lean:29:31: warning: This simp argument is unused:
+  leaves
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [g8_16, full_leaves]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed=63.01 peak_rss=3131504 exit=0
+
+=== Words.lean ===
+elapsed=68.27 peak_rss=3167368 exit=0
+
+=== Point16.lean ===
+elapsed=63.75 peak_rss=3134220 exit=0
+
+=== Point20.lean ===
+elapsed=27.15 peak_rss=3195160 exit=0
+
+=== Attained.lean ===
+'SplitWitness.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=69.39 peak_rss=3126388 exit=0
