@@ -1,0 +1,59 @@
+{
+  "p": 20,
+  "queries": 1048576,
+  "gas_ceiling": 189168,
+  "hash_ceiling": null,
+  "signer_ceiling": 10000000,
+  "threshold": 4729,
+  "layer_scope": "one",
+  "minima": {
+    "fixed": {
+      "h": 14,
+      "d": 1,
+      "k": 13,
+      "a": 16,
+      "z": 16,
+      "l": 35,
+      "w": 13,
+      "size": 4084,
+      "max_deficit": 228,
+      "max_wots_trials": 22156,
+      "s": 285,
+      "deficit": 135,
+      "word_count": 50896086679719689862602722067450320,
+      "wots_trials": 19114,
+      "signer": 9996958,
+      "verifier": 357,
+      "gas": 170987,
+      "operations": 358
+    },
+    "extended": {
+      "h": 13,
+      "d": 1,
+      "k": 12,
+      "a": 17,
+      "z": 19,
+      "l": 31,
+      "w": 18,
+      "size": 3908,
+      "max_deficit": 250,
+      "max_wots_trials": 38539,
+      "s": 364,
+      "deficit": 163,
+      "word_count": 23240211075996384203277903133398477,
+      "wots_trials": 35254,
+      "signer": 9996715,
+      "verifier": 378,
+      "gas": 172249,
+      "operations": 379
+    }
+  },
+  "diagnostics": {
+    "relaxed_shapes": 9702,
+    "secure_shapes": 46,
+    "radix_terminals": 2448,
+    "exact_digit_counts": 18990
+  },
+  "passing_rows": 2338,
+  "terminals": []
+}

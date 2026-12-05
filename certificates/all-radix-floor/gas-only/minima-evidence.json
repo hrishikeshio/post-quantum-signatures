@@ -1,0 +1,230 @@
+{
+  "result": "pass",
+  "scope": "composite standalone local replay of one exact serialized proof",
+  "theorem": "GasOnlyBytes.results",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean_release_archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+  "toolchain_id": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "source_sha256": "be17111faf6715ab4840481e371d446a0e56dd9151b0bf88263709bca68227da",
+  "export_sha256": "3638646819a4b0c35ff5e82e40c9aa83ddb8b8ca29ba845f2091f6dc2a172e84",
+  "export_bytes": 57467801,
+  "baseline_sha256": "448e57386f4a51c087a50465ebe5c9d6bcbaf0dd19c15a0b43d58d8bda349613",
+  "baseline_audit_sha256": "e612951e7ab4a46f8ed586102fbea92ecf86856f332979895717797a53dc1732",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable_declarations": 11959,
+  "baseline_declarations": 9838,
+  "kernels": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "successful_kernel_checks": {
+    "leanchecker": {
+      "receipt": "gas-only-kernels\\report.json",
+      "receipt_sha256": "5c78bf6c14d3197991ea258b9fe152738f1397f8e7dce71eadd299f65756b5bb",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 12884901888,
+        "cpu_affinity": [
+          4,
+          5
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+      "command": [
+        "/opt/lean/bin/leanchecker",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 187.558,
+      "stdout": {
+        "file": "leanchecker.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "leanchecker.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "leanchecker-paranoid": {
+      "receipt": "gas-only-recovery-leanchecker-paranoid\\report.json",
+      "receipt_sha256": "1d2597dc335f111f02baaf6d01d5ed4e86af03fdb130c23520b5086f6eb17a7c",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          7
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+      "command": [
+        "/opt/lean/bin/leanchecker-paranoid",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 294.69,
+      "stdout": {
+        "file": "leanchecker-paranoid.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "leanchecker-paranoid.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "lean4lean": {
+      "receipt": "gas-only-recovery-lean4lean\\report.json",
+      "receipt_sha256": "75dee02f9c703d048749e868c4186d20eec9b6662d6d321e618d280ce2a20699",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          7
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "command": [
+        "/opt/lean/bin/lean4lean",
+        "--import",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 229.346,
+      "stdout": {
+        "file": "lean4lean.stdout",
+        "bytes": 4917,
+        "sha256": "709e14c5aeb83fdcbd55b6fa4cdcb422e6afe7cfe1752ea0754044b17863d695"
+      },
+      "stderr": {
+        "file": "lean4lean.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "nanoda": {
+      "receipt": "gas-only-recovery-nanoda\\report.json",
+      "receipt_sha256": "c02f66c9fde653fe70c98d2b7d800c594ef77612b2b18be13b523ef87f500f51",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          7
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+      "command": [
+        "/opt/lean/bin/nanoda_bin",
+        "/input/nanoda.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 303.377,
+      "stdout": {
+        "file": "nanoda.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "nanoda.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "con-leche": {
+      "receipt": "gas-only-recovery-con-leche\\report.json",
+      "receipt_sha256": "64fbcba7efe6b20a32a062aec93c7a0228d15df1eee80d70c8408d7d249c9957",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          7
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+      "command": [
+        "/opt/lean/bin/con-leche",
+        "--verified",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 469.253,
+      "stdout": {
+        "file": "con-leche.stdout",
+        "bytes": 52,
+        "sha256": "bb46c844037ec145e912b589fe2f7e2da01bbc6ac83af08ce20b927028aedf68"
+      },
+      "stderr": {
+        "file": "con-leche.stderr",
+        "bytes": 264,
+        "sha256": "b5d0b27500d6e0193935b71cb14b3580e5790ee6029c35fc2da4b89d81fc9229"
+      }
+    },
+    "con-ron": {
+      "receipt": "gas-only-recovery-con-ron\\report.json",
+      "receipt_sha256": "ab3bf1d25f77a187549254cd317aa05e85d761cd7df160623c3214225d252404",
+      "limits": {
+        "wall_seconds": 7200,
+        "virtual_address_space_bytes": 25769803776,
+        "cpu_affinity": [
+          4
+        ],
+        "log_bytes_per_stream": 32768,
+        "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+        "network": "private network namespace"
+      },
+      "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+      "command": [
+        "/opt/lean/bin/con-ron",
+        "--verified",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1802.2,
+      "stdout": {
+        "file": "con-ron.stdout",
+        "bytes": 50,
+        "sha256": "87d2d2595566f15e940b773af43502c1479a4bfb1823a56550d9c2048c2bc4c8"
+      },
+      "stderr": {
+        "file": "con-ron.stderr",
+        "bytes": 260,
+        "sha256": "7811542c3d3dfed1e8bd40aef3c597da354b5ab85989895926b7aa9d59f2108e"
+      }
+    }
+  },
+  "initial_kernel_report": "gas-only-kernels\\report.json",
+  "initial_kernel_report_sha256": "5c78bf6c14d3197991ea258b9fe152738f1397f8e7dce71eadd299f65756b5bb"
+}

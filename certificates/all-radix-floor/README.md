@@ -28,6 +28,10 @@ The standalone Lean theorem proves both exact one-tree minima under the two hash
 
 Keeping both hash limits and adding a 189,168-gas ceiling changes the all-layer minimum to 2,980 and 3,256 bytes with extended FORS+C grinding. Under the source's fixed FORS+C grinding rule the larger-query floor is 3,272 bytes. [Gas-constrained one-tree and hypertree results](gas-cap/README.md)
 
+## Verifier gas as the sole verification limit
+
+With a 189,168-gas verification ceiling and a 10,000,000-hash signer ceiling, the all-layer minima are 2,980 and 3,160 bytes with extended FORS+C grinding. The latter signature uses 501 verifier hashes. [Complete gas-only results and proof](gas-only/README.md)
+
 ## Signer budget with unrestricted verification
 
 Removing the 450-hash verifier cap gives full-word minima of 2,536 and 2,732 bytes. The two attaining signatures use 4,335 and 4,297 verification hashes. The Lean theorem covers the two families and every positive layer count. [Exact signer-only minima, Sage costs and replay](signer-only/README.md) Restricting to exactly one tree gives 2,932 and 3,764 bytes at the same query budgets. [Exact single-tree signer-only proof](signer-only-single/README.md)
