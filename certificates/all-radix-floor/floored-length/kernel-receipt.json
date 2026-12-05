@@ -1,0 +1,61 @@
+{
+  "scope": "Standalone six-kernel stage",
+  "theorem": "FloorSizes.minima",
+  "source_sha256": "8cd56d5333522ca7367ee9bc3e55721aec8899dceb4249a672fc5649280f7468",
+  "export_sha256": "6036a7508f8d504e4d9f59c3f811cb1b89406a7d43b59930b47601161a35b790",
+  "export_bytes": 53179505,
+  "verifier_revision": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "kernels": {
+    "leanchecker": {
+      "log_bytes": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output": []
+    },
+    "leanchecker-paranoid": {
+      "log_bytes": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output": []
+    },
+    "lean4lean": {
+      "log_bytes": 1159,
+      "log_sha256": "cdf1d28bb21a3c7fd7e976cd0c2062732b070b4649522d383cded1a5b60b51f3",
+      "output": [
+        "[anonymous]:thmDecl _private.Candidate.0.SingleContour.part16._proof_1_1: lean4lean took 2139",
+        "[anonymous]:thmDecl _private.Candidate.0.SingleContour.part20._proof_1_1: lean4lean took 9705",
+        "[anonymous]:thmDecl _private.Candidate.0.SingleContour.cost20_1._proof_1_1: lean4lean took 3305",
+        "[anonymous]:thmDecl _private.Candidate.0.SingleContour.cost16_1._proof_1_1: lean4lean took 1747",
+        "[anonymous]:thmDecl _private.Candidate.0.FS.FloorFors.costa20_0._proof_1_1: lean4lean took 3821",
+        "[anonymous]:thmDecl _private.Candidate.0.FS.FloorFors.costa16_0._proof_1_1: lean4lean took 3641",
+        "[anonymous]:thmDecl _private.Candidate.0.HeadContour.cost20_1._proof_1_1: lean4lean took 2249",
+        "[anonymous]:thmDecl _private.Candidate.0.HeadContour.cost20_2._proof_1_1: lean4lean took 1195",
+        "[anonymous]:thmDecl _private.Candidate.0.HeadContour.part20._proof_1_1: lean4lean took 7074",
+        "[anonymous]:thmDecl _private.Candidate.0.HeadContour.part16._proof_1_1: lean4lean took 1978",
+        "[anonymous]:thmDecl _private.Candidate.0.HeadContour.cost16_1._proof_1_1: lean4lean took 2171",
+        "[anonymous]:thmDecl _private.Candidate.0.HeadContour.cost16_2._proof_1_1: lean4lean took 1243",
+        "checked 10484 declarations"
+      ]
+    },
+    "nanoda": {
+      "log_bytes": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output": []
+    },
+    "con-leche": {
+      "log_bytes": 52,
+      "log_sha256": "bc03eaa471dc560ab6c7e123a3f7e0202ab6d06bbc7aff14869a05e2eb171f35",
+      "output": [
+        "con-leche: accepted 10483 declarations (--verified)"
+      ]
+    },
+    "con-ron": {
+      "log_bytes": 50,
+      "log_sha256": "191f66140cfdeec0425f228ab5c11135feccb08d33821154bd34d55f17b8e962",
+      "output": [
+        "con-ron: accepted 10483 declarations (--verified)"
+      ]
+    }
+  },
+  "kernel_stage": "passed",
+  "observation": "The sequential checker returned from verify_kernels and entered the separate baseline stage.",
+  "fresh_baseline_audit_at_capture": "pending"
+}

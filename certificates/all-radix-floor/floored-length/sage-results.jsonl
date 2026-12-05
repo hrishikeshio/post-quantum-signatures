@@ -1,0 +1,4 @@
+{"signing_queries": 65536, "layers": 2, "bytes": 2760, "signer_hashes": 9675993, "verifier_hashes": 431, "cutoff": 83, "execution_gas": 157495, "calibrated_gas": 201655}
+{"signing_queries": 1048576, "layers": 2, "bytes": 2936, "signer_hashes": 9981219, "verifier_hashes": 448, "cutoff": 95, "execution_gas": 165069, "calibrated_gas": 212045}
+{"signing_queries": 65536, "layers": 1, "bytes": 2948, "signer_hashes": 9765487, "verifier_hashes": 278, "cutoff": 124, "execution_gas": 138657, "calibrated_gas": 185825}
+{"signing_queries": 1048576, "layers": 1, "bytes": 3732, "signer_hashes": 9990057, "verifier_hashes": 323, "cutoff": 170, "execution_gas": 156330, "calibrated_gas": 216042}
