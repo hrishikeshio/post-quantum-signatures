@@ -21,7 +21,7 @@ The exact floor formula resolves the integer-length question independently of Sa
 
 ## Replay
 
-All six pinned kernels accepted the 53,179,505-byte export of `FloorSizes.minima`. The separate fresh Mathlib baseline audit was still pending when the kernel receipt was captured. The hosted preflight on PR 147 checks the smaller one-tree theorem named in that PR. [Standalone kernel receipt](kernel-receipt.json) · [Hosted one-tree preflight](https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47536825241)
+All six pinned kernels accepted the 53,179,505-byte export of `FloorSizes.minima`. A fresh export from the pinned Mathlib revision then passed the dependency and axiom audit on exactly the same proof bytes. The audit followed 10,983 declarations and found only the three allowed axioms. The kernels ran in the pinned Docker image, and the baseline used the official pinned Linux Lean release in Ubuntu WSL. The hosted preflight on PR 147 checks the smaller one-tree theorem named in that PR. [Completed standalone verification](minima-evidence.json) · [Kernel-stage receipt](kernel-receipt.json) · [Hosted one-tree preflight](https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47536825241)
 
 Use the verifier checkout at `5c34c5d6d50e8e4da0932cbbf3d692315ea662f7`, Linux with Docker, and the pinned `open-math-full-lean` image.
 
