@@ -1,0 +1,29 @@
+{
+  "result": "pass",
+  "scope": "standalone mathematical proof replay",
+  "theorem": "HeadProblem.headline_minima",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "source_sha256": "8d5757bcce0d6556af7b05b92d5bf8011e44d631a550dd251f67bdac0ff7c088",
+  "export_sha256": "18edd110eb17111878f5a146f49632070c41d6f8ee84ba21d389b3f2e51686f1",
+  "export_bytes": 51789202,
+  "baseline_sha256": "74347b6097da1d64417e44654eabf540b8763aecfe2a3e6fb0427ba835404a1a",
+  "con_leche_and_con_ron_memory_gib": 12,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable_declarations": 10908,
+  "kernels": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "elapsed_seconds": 1293.8
+}
