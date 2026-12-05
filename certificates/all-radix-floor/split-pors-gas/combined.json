@@ -1,0 +1,134 @@
+[
+  {
+    "mode": "stock",
+    "q": 65536,
+    "cap": "Gas and 450 raw hashes",
+    "scope": "at least two",
+    "family": "PORS+FP",
+    "bytes": 2984,
+    "calibrated_gas": 189120,
+    "verifier_hashes": 348,
+    "signer_hashes": 9854811
+  },
+  {
+    "mode": "stock",
+    "q": 1048576,
+    "cap": "Gas and 450 raw hashes",
+    "scope": "at least two",
+    "family": "FORS+C",
+    "bytes": 3272,
+    "calibrated_gas": 176056,
+    "verifier_hashes": 450,
+    "signer_hashes": 9893659
+  },
+  {
+    "mode": "stock",
+    "q": 65536,
+    "cap": "Gas only",
+    "scope": "at least two",
+    "family": "PORS+FP",
+    "bytes": 2984,
+    "calibrated_gas": 189120,
+    "verifier_hashes": 348,
+    "signer_hashes": 9854811
+  },
+  {
+    "mode": "stock",
+    "q": 1048576,
+    "cap": "Gas only",
+    "scope": "at least two",
+    "family": "FORS+C",
+    "bytes": 3192,
+    "calibrated_gas": 186234,
+    "verifier_hashes": 509,
+    "signer_hashes": 9922654
+  },
+  {
+    "mode": "fixed",
+    "q": 65536,
+    "cap": "Gas and 450 raw hashes",
+    "scope": "at least two",
+    "family": "PORS+FP",
+    "bytes": 2984,
+    "calibrated_gas": 189120,
+    "verifier_hashes": 348,
+    "signer_hashes": 9854811
+  },
+  {
+    "mode": "fixed",
+    "q": 1048576,
+    "cap": "Gas and 450 raw hashes",
+    "scope": "at least two",
+    "family": "FORS+C",
+    "bytes": 3256,
+    "calibrated_gas": 172692,
+    "verifier_hashes": 434,
+    "signer_hashes": 9976582
+  },
+  {
+    "mode": "fixed",
+    "q": 65536,
+    "cap": "Gas only",
+    "scope": "at least two",
+    "family": "PORS+FP",
+    "bytes": 2984,
+    "calibrated_gas": 189120,
+    "verifier_hashes": 348,
+    "signer_hashes": 9854811
+  },
+  {
+    "mode": "fixed",
+    "q": 1048576,
+    "cap": "Gas only",
+    "scope": "at least two",
+    "family": "FORS+C",
+    "bytes": 3192,
+    "calibrated_gas": 186234,
+    "verifier_hashes": 509,
+    "signer_hashes": 9922654
+  },
+  {
+    "mode": "effective",
+    "q": 65536,
+    "cap": "Gas and 450 raw hashes",
+    "scope": "at least two",
+    "family": "PORS+FP",
+    "bytes": 2984,
+    "calibrated_gas": 189120,
+    "verifier_hashes": 348,
+    "signer_hashes": 9854811
+  },
+  {
+    "mode": "effective",
+    "q": 1048576,
+    "cap": "Gas and 450 raw hashes",
+    "scope": "at least two",
+    "family": "FORS+C",
+    "bytes": 3224,
+    "calibrated_gas": 173151,
+    "verifier_hashes": 439,
+    "signer_hashes": 9975098
+  },
+  {
+    "mode": "effective",
+    "q": 65536,
+    "cap": "Gas only",
+    "scope": "at least two",
+    "family": "FORS+C",
+    "bytes": 2984,
+    "calibrated_gas": 186401,
+    "verifier_hashes": 527,
+    "signer_hashes": 9978308
+  },
+  {
+    "mode": "effective",
+    "q": 1048576,
+    "cap": "Gas only",
+    "scope": "at least two",
+    "family": "FORS+C",
+    "bytes": 3144,
+    "calibrated_gas": 187602,
+    "verifier_hashes": 520,
+    "signer_hashes": 9952802
+  }
+]

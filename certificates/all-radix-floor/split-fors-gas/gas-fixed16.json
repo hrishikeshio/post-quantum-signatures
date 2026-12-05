@@ -1,0 +1,25 @@
+{
+  "power": 16,
+  "mode": "fixed",
+  "ceiling": 2980,
+  "absolute_raw_envelope": 784,
+  "minimum_layer_length": 17,
+  "counts": {
+    "signer_geometry": 61656,
+    "secure_geometry": 19,
+    "grid_excluded": 132
+  },
+  "gas_residual": [
+    {
+      "h": 20,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "total_length": 49,
+      "byte_size": 2968,
+      "gas_raw_deficit_limit": 402,
+      "budget": 4757125
+    }
+  ]
+}

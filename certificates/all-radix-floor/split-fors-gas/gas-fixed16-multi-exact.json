@@ -1,0 +1,85 @@
+{
+  "power": 16,
+  "mode": "fixed",
+  "ceiling": 2984,
+  "absolute_raw_envelope": 784,
+  "minimum_layer_length": 17,
+  "counts": {
+    "signer_geometry": 61896,
+    "secure_geometry": 24,
+    "grid_excluded": 165
+  },
+  "gas_residual": [
+    {
+      "h": 20,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "total_length": 49,
+      "byte_size": 2968,
+      "gas_raw_deficit_limit": 402,
+      "budget": 4757125
+    },
+    {
+      "h": 20,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "total_length": 50,
+      "byte_size": 2984,
+      "gas_raw_deficit_limit": 401,
+      "budget": 4757125
+    },
+    {
+      "h": 21,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "total_length": 49,
+      "byte_size": 2984,
+      "gas_raw_deficit_limit": 400,
+      "budget": 4757125
+    }
+  ],
+  "exact_results": [
+    {
+      "h": 20,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "total_length": 49,
+      "byte_size": 2968,
+      "gas_raw_deficit_limit": 402,
+      "budget": 4757125,
+      "allocations_tested": 41
+    },
+    {
+      "h": 20,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "total_length": 50,
+      "byte_size": 2984,
+      "gas_raw_deficit_limit": 401,
+      "budget": 4757125,
+      "allocations_tested": 46
+    },
+    {
+      "h": 21,
+      "d": 2,
+      "k": 7,
+      "a": 18,
+      "z": 18,
+      "total_length": 49,
+      "byte_size": 2984,
+      "gas_raw_deficit_limit": 400,
+      "budget": 4757125,
+      "allocations_tested": 23
+    }
+  ]
+}

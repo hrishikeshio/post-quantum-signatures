@@ -1,0 +1,14 @@
+{
+  "power": 16,
+  "mode": "stock",
+  "ceiling": 2980,
+  "absolute_raw_envelope": 784,
+  "minimum_layer_length": 17,
+  "counts": {
+    "signer_geometry": 61656,
+    "secure_geometry": 14,
+    "grid_excluded": 95
+  },
+  "gas_residual": [],
+  "exact_results": []
+}
