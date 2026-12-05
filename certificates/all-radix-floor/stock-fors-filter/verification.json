@@ -1,0 +1,197 @@
+[
+  {
+    "signing_queries": 65536,
+    "mode": "raw",
+    "layers": "all",
+    "strict_exclusion_ceiling": 3175,
+    "strict_counts": {
+      "shapes_security_checked": 13734,
+      "prefix-reject": 13727,
+      "interval-accept": 7
+    },
+    "direct_witness_risk": {
+      "lower": 5070966142026172549849073558163348948826427113451525395008318952305885389569308995876230501074265134054392879779871,
+      "upper": 5070966148370072213725950368827109834735017668420670027569436960116675525390039023939422920341462379685334891287145,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 65536,
+    "mode": "raw",
+    "layers": "one",
+    "strict_exclusion_ceiling": 3187,
+    "strict_counts": {
+      "shapes_security_checked": 6304,
+      "prefix-reject": 6299,
+      "interval-accept": 5
+    },
+    "direct_witness_risk": {
+      "lower": 35600079448038621025971911262022112660891766505594607300602378436570650799422470663969879271213621222070550410202762,
+      "upper": 35600079450725182343405534968436337864149506044982471918052997167869734094895003831099604278072520840760553922590046,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 65536,
+    "mode": "both",
+    "layers": "all",
+    "strict_exclusion_ceiling": 3175,
+    "strict_counts": {
+      "shapes_security_checked": 13734,
+      "prefix-reject": 13727,
+      "interval-accept": 7
+    },
+    "direct_witness_risk": {
+      "lower": 5070966142026172549849073558163348948826427113451525395008318952305885389569308995876230501074265134054392879779871,
+      "upper": 5070966148370072213725950368827109834735017668420670027569436960116675525390039023939422920341462379685334891287145,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 65536,
+    "mode": "both",
+    "layers": "one",
+    "strict_exclusion_ceiling": 3187,
+    "strict_counts": {
+      "shapes_security_checked": 6304,
+      "prefix-reject": 6299,
+      "interval-accept": 5
+    },
+    "direct_witness_risk": {
+      "lower": 35600079448038621025971911262022112660891766505594607300602378436570650799422470663969879271213621222070550410202762,
+      "upper": 35600079450725182343405534968436337864149506044982471918052997167869734094895003831099604278072520840760553922590046,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 65536,
+    "mode": "gas",
+    "layers": "all",
+    "strict_exclusion_ceiling": 3079,
+    "strict_counts": {
+      "shapes_security_checked": 14494,
+      "prefix-reject": 14485,
+      "interval-accept": 9
+    },
+    "direct_witness_risk": {
+      "lower": 5070966142026172549849073558163348948826427113451525395008318952305885389569308995876230501074265134054392879779871,
+      "upper": 5070966148370072213725950368827109834735017668420670027569436960116675525390039023939422920341462379685334891287145,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 65536,
+    "mode": "gas",
+    "layers": "one",
+    "strict_exclusion_ceiling": 3187,
+    "strict_counts": {
+      "shapes_security_checked": 6348,
+      "prefix-reject": 6340,
+      "interval-accept": 8
+    },
+    "direct_witness_risk": {
+      "lower": 35600079448038621025971911262022112660891766505594607300602378436570650799422470663969879271213621222070550410202762,
+      "upper": 35600079450725182343405534968436337864149506044982471918052997167869734094895003831099604278072520840760553922590046,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 1048576,
+    "mode": "raw",
+    "layers": "all",
+    "strict_exclusion_ceiling": 3287,
+    "strict_counts": {
+      "shapes_security_checked": 14585,
+      "prefix-reject": 14583,
+      "interval-accept": 2
+    },
+    "direct_witness_risk": {
+      "lower": 32362349407319053675743845539070632580224560303955062511979483633467010103425025354648854453707106156394542344143781,
+      "upper": 32362349407417690227743143544780911643521398777508583219941160559917396774533070542806614180095964889566778822203048,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 1048576,
+    "mode": "raw",
+    "layers": "one",
+    "strict_exclusion_ceiling": 4083,
+    "strict_counts": {
+      "shapes_security_checked": 8351,
+      "prefix-reject": 8276,
+      "interval-reject": 71,
+      "interval-accept": 4
+    },
+    "direct_witness_risk": {
+      "lower": 29189369719287536815618593586514913435002525485344494406453150473052390773685217891801406812531208273580441806619155,
+      "upper": 29189369723972558292272712067417740413323009571803918144454315332235982791285753874441201274734818147695366961235626,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 1048576,
+    "mode": "both",
+    "layers": "all",
+    "strict_exclusion_ceiling": 3287,
+    "strict_counts": {
+      "shapes_security_checked": 14585,
+      "prefix-reject": 14583,
+      "interval-accept": 2
+    },
+    "direct_witness_risk": {
+      "lower": 32362349407319053675743845539070632580224560303955062511979483633467010103425025354648854453707106156394542344143781,
+      "upper": 32362349407417690227743143544780911643521398777508583219941160559917396774533070542806614180095964889566778822203048,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 1048576,
+    "mode": "both",
+    "layers": "one",
+    "strict_exclusion_ceiling": 4083,
+    "strict_counts": {
+      "shapes_security_checked": 8351,
+      "prefix-reject": 8276,
+      "interval-reject": 71,
+      "interval-accept": 4
+    },
+    "direct_witness_risk": {
+      "lower": 29189369719287536815618593586514913435002525485344494406453150473052390773685217891801406812531208273580441806619155,
+      "upper": 29189369723972558292272712067417740413323009571803918144454315332235982791285753874441201274734818147695366961235626,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 1048576,
+    "mode": "gas",
+    "layers": "all",
+    "strict_exclusion_ceiling": 3191,
+    "strict_counts": {
+      "shapes_security_checked": 15465,
+      "prefix-reject": 15463,
+      "interval-accept": 2
+    },
+    "direct_witness_risk": {
+      "lower": 32362349407319053675743845539070632580224560303955062511979483633467010103425025354648854453707106156394542344143781,
+      "upper": 32362349407417690227743143544780911643521398777508583219941160559917396774533070542806614180095964889566778822203048,
+      "bits": 512
+    }
+  },
+  {
+    "signing_queries": 1048576,
+    "mode": "gas",
+    "layers": "one",
+    "strict_exclusion_ceiling": 4083,
+    "strict_counts": {
+      "shapes_security_checked": 8353,
+      "prefix-reject": 8277,
+      "interval-reject": 72,
+      "interval-accept": 4
+    },
+    "direct_witness_risk": {
+      "lower": 29189369719287536815618593586514913435002525485344494406453150473052390773685217891801406812531208273580441806619155,
+      "upper": 29189369723972558292272712067417740413323009571803918144454315332235982791285753874441201274734818147695366961235626,
+      "bits": 512
+    }
+  }
+]

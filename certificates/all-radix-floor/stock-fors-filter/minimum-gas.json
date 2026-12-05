@@ -1,0 +1,302 @@
+[
+  {
+    "queries": 65536,
+    "layers": "any",
+    "minimum_gas": 135191,
+    "infeasible_at": 135190,
+    "winner": {
+      "bytes": 3364,
+      "gas": 135191,
+      "signer": 9741510,
+      "raw": 232,
+      "operations": 233,
+      "h": 14,
+      "d": 1,
+      "u": 14,
+      "k": 9,
+      "a": 17,
+      "z": 17,
+      "w": 6,
+      "l": 50,
+      "target": 180,
+      "deficit": 70,
+      "word_count": 583311340952280327232898573684065,
+      "wots_trials": 1385678,
+      "vanilla_risk_interval": {
+        "lower": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775600715240,
+        "upper": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775609433600,
+        "bits": 512
+      }
+    },
+    "also_with_450_hash_cap": true,
+    "checks": [
+      {
+        "limit": 135191,
+        "witness_gas": 135191
+      },
+      {
+        "limit": 135190,
+        "witness_gas": null
+      }
+    ]
+  },
+  {
+    "queries": 65536,
+    "layers": "one",
+    "minimum_gas": 135191,
+    "infeasible_at": 135190,
+    "winner": {
+      "bytes": 3364,
+      "gas": 135191,
+      "signer": 9741510,
+      "raw": 232,
+      "operations": 233,
+      "h": 14,
+      "d": 1,
+      "u": 14,
+      "k": 9,
+      "a": 17,
+      "z": 17,
+      "w": 6,
+      "l": 50,
+      "target": 180,
+      "deficit": 70,
+      "word_count": 583311340952280327232898573684065,
+      "wots_trials": 1385678,
+      "vanilla_risk_interval": {
+        "lower": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775600715240,
+        "upper": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775609433600,
+        "bits": 512
+      }
+    },
+    "also_with_450_hash_cap": true,
+    "checks": [
+      {
+        "limit": 135191,
+        "witness_gas": 135191
+      },
+      {
+        "limit": 135190,
+        "witness_gas": null
+      }
+    ]
+  },
+  {
+    "queries": 1048576,
+    "layers": "any",
+    "minimum_gas": 155179,
+    "infeasible_at": 155178,
+    "winner": {
+      "bytes": 3800,
+      "gas": 155179,
+      "signer": 9202786,
+      "raw": 299,
+      "operations": 300,
+      "h": 24,
+      "d": 2,
+      "u": 12,
+      "k": 8,
+      "a": 16,
+      "z": 16,
+      "w": 7,
+      "l": 46,
+      "target": 201,
+      "deficit": 75,
+      "word_count": 297167295586408633705843842752924,
+      "wots_trials": 2520629,
+      "vanilla_risk_interval": {
+        "lower": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921168014577,
+        "upper": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921232501652,
+        "bits": 512
+      }
+    },
+    "also_with_450_hash_cap": true,
+    "checks": [
+      {
+        "limit": 170987,
+        "witness_gas": 167043
+      },
+      {
+        "limit": 167042,
+        "witness_gas": 166390
+      },
+      {
+        "limit": 83195,
+        "witness_gas": null
+      },
+      {
+        "limit": 124792,
+        "witness_gas": null
+      },
+      {
+        "limit": 145591,
+        "witness_gas": null
+      },
+      {
+        "limit": 155990,
+        "witness_gas": 155973
+      },
+      {
+        "limit": 150782,
+        "witness_gas": null
+      },
+      {
+        "limit": 153377,
+        "witness_gas": null
+      },
+      {
+        "limit": 154675,
+        "witness_gas": null
+      },
+      {
+        "limit": 155324,
+        "witness_gas": 155179
+      },
+      {
+        "limit": 154927,
+        "witness_gas": null
+      },
+      {
+        "limit": 155053,
+        "witness_gas": null
+      },
+      {
+        "limit": 155116,
+        "witness_gas": null
+      },
+      {
+        "limit": 155147,
+        "witness_gas": null
+      },
+      {
+        "limit": 155163,
+        "witness_gas": null
+      },
+      {
+        "limit": 155171,
+        "witness_gas": null
+      },
+      {
+        "limit": 155175,
+        "witness_gas": null
+      },
+      {
+        "limit": 155177,
+        "witness_gas": null
+      },
+      {
+        "limit": 155178,
+        "witness_gas": null
+      }
+    ]
+  },
+  {
+    "queries": 1048576,
+    "layers": "one",
+    "minimum_gas": 165920,
+    "infeasible_at": 165919,
+    "winner": {
+      "bytes": 4148,
+      "gas": 165920,
+      "signer": 9854028,
+      "raw": 319,
+      "operations": 320,
+      "h": 14,
+      "d": 1,
+      "u": 14,
+      "k": 13,
+      "a": 16,
+      "z": 16,
+      "w": 10,
+      "l": 39,
+      "target": 254,
+      "deficit": 97,
+      "word_count": 1062537584374831791232692833609670,
+      "wots_trials": 941144,
+      "vanilla_risk_interval": {
+        "lower": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215431232598107,
+        "upper": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215433934861768,
+        "bits": 512
+      }
+    },
+    "also_with_450_hash_cap": true,
+    "checks": [
+      {
+        "limit": 170987,
+        "witness_gas": 170987
+      },
+      {
+        "limit": 170986,
+        "witness_gas": 166776
+      },
+      {
+        "limit": 83388,
+        "witness_gas": null
+      },
+      {
+        "limit": 125082,
+        "witness_gas": null
+      },
+      {
+        "limit": 145929,
+        "witness_gas": null
+      },
+      {
+        "limit": 156352,
+        "witness_gas": null
+      },
+      {
+        "limit": 161564,
+        "witness_gas": null
+      },
+      {
+        "limit": 164170,
+        "witness_gas": null
+      },
+      {
+        "limit": 165473,
+        "witness_gas": null
+      },
+      {
+        "limit": 166124,
+        "witness_gas": 165920
+      },
+      {
+        "limit": 165696,
+        "witness_gas": null
+      },
+      {
+        "limit": 165808,
+        "witness_gas": null
+      },
+      {
+        "limit": 165864,
+        "witness_gas": null
+      },
+      {
+        "limit": 165892,
+        "witness_gas": null
+      },
+      {
+        "limit": 165906,
+        "witness_gas": null
+      },
+      {
+        "limit": 165913,
+        "witness_gas": null
+      },
+      {
+        "limit": 165916,
+        "witness_gas": null
+      },
+      {
+        "limit": 165918,
+        "witness_gas": null
+      },
+      {
+        "limit": 165919,
+        "witness_gas": null
+      }
+    ]
+  }
+]

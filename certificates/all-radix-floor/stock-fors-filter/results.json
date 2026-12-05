@@ -1,0 +1,608 @@
+{
+  "source_sha256": {
+    "security.sage": "1f547a3060c63a0fdcbde4aa4a136a20f8d911c563ab0d852cec202850e38852",
+    "costs.sage": "07c94043028d46c9f08f014fed51f01b9cc6c44c7ce547d75e5b64b5dab40f27"
+  },
+  "results": [
+    {
+      "signing_queries": 65536,
+      "mode": "raw",
+      "layers": "all",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": null,
+      "byte_ceiling": 5000,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3176,
+        "gas": 172966,
+        "signer": 9983115,
+        "raw": 442,
+        "operations": 443,
+        "h": 22,
+        "d": 2,
+        "u": 11,
+        "k": 7,
+        "a": 18,
+        "z": 18,
+        "w": 20,
+        "l": 30,
+        "target": 420,
+        "deficit": 150,
+        "word_count": 944177510669571351051502766093234,
+        "wots_trials": 1137225,
+        "vanilla_risk_interval": {
+          "lower": 5070966142026172549849073558163348948872086527480322090117392493576657230436910492575751304841340943522987162837860,
+          "upper": 5070966142026172549849073558163348948872086527480322090117392493576657230436910492575751304841340943522987164820197,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 28885,
+        "prefix-reject": 27288,
+        "interval-reject": 224,
+        "interval-accept": 1373,
+        "radix_terminals": 21,
+        "exact_digit_counts": 111,
+        "feasible_radix_length_pairs_at_current_ceiling": 15
+      },
+      "closest_certified_threshold_gap": {
+        "h": 48,
+        "k": 6,
+        "a": 16,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 284376050802967129445104032526769152533343122271381444594156396889442309527951063321362111465027444557363254
+      }
+    },
+    {
+      "signing_queries": 65536,
+      "mode": "raw",
+      "layers": "one",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": null,
+      "byte_ceiling": 5000,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3188,
+        "gas": 138978,
+        "signer": 9989862,
+        "raw": 266,
+        "operations": 267,
+        "h": 14,
+        "d": 1,
+        "u": 14,
+        "k": 9,
+        "a": 17,
+        "z": 17,
+        "w": 10,
+        "l": 39,
+        "target": 247,
+        "deficit": 104,
+        "word_count": 6270783212251085685649286617632075,
+        "wots_trials": 159470,
+        "vanilla_risk_interval": {
+          "lower": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775600715240,
+          "upper": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775609433600,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 10414,
+        "prefix-reject": 9933,
+        "interval-reject": 191,
+        "interval-accept": 290,
+        "radix_terminals": 19,
+        "exact_digit_counts": 105,
+        "feasible_radix_length_pairs_at_current_ceiling": 14
+      },
+      "closest_certified_threshold_gap": {
+        "h": 7,
+        "k": 22,
+        "a": 12,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 20761853321511130563677409507209227902025526974213863042276404756153914962552853052817894511185709069504332515706
+      }
+    },
+    {
+      "signing_queries": 65536,
+      "mode": "both",
+      "layers": "all",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3176,
+        "gas": 172966,
+        "signer": 9983115,
+        "raw": 442,
+        "operations": 443,
+        "h": 22,
+        "d": 2,
+        "u": 11,
+        "k": 7,
+        "a": 18,
+        "z": 18,
+        "w": 20,
+        "l": 30,
+        "target": 420,
+        "deficit": 150,
+        "word_count": 944177510669571351051502766093234,
+        "wots_trials": 1137225,
+        "vanilla_risk_interval": {
+          "lower": 5070966142026172549849073558163348948872086527480322090117392493576657230436910492575751304841340943522987162837860,
+          "upper": 5070966142026172549849073558163348948872086527480322090117392493576657230436910492575751304841340943522987164820197,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 26297,
+        "prefix-reject": 25145,
+        "interval-reject": 163,
+        "interval-accept": 989,
+        "radix_terminals": 18,
+        "exact_digit_counts": 99,
+        "feasible_radix_length_pairs_at_current_ceiling": 13
+      },
+      "closest_certified_threshold_gap": {
+        "h": 39,
+        "k": 7,
+        "a": 15,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 295879707532705024447250929719924178525495194899614481971853880750366814909961047000912306067900744720559638056
+      }
+    },
+    {
+      "signing_queries": 65536,
+      "mode": "both",
+      "layers": "one",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3188,
+        "gas": 138978,
+        "signer": 9989862,
+        "raw": 266,
+        "operations": 267,
+        "h": 14,
+        "d": 1,
+        "u": 14,
+        "k": 9,
+        "a": 17,
+        "z": 17,
+        "w": 10,
+        "l": 39,
+        "target": 247,
+        "deficit": 104,
+        "word_count": 6270783212251085685649286617632075,
+        "wots_trials": 159470,
+        "vanilla_risk_interval": {
+          "lower": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775600715240,
+          "upper": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775609433600,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 9702,
+        "prefix-reject": 9347,
+        "interval-reject": 143,
+        "interval-accept": 212,
+        "radix_terminals": 16,
+        "exact_digit_counts": 93,
+        "feasible_radix_length_pairs_at_current_ceiling": 12
+      },
+      "closest_certified_threshold_gap": {
+        "h": 11,
+        "k": 16,
+        "a": 13,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 28249508725203549920140608278233416633986538376800800430015548828499644004116605022068216898166958369769719268306
+      }
+    },
+    {
+      "signing_queries": 65536,
+      "mode": "gas",
+      "layers": "all",
+      "signer_cap": 10000000,
+      "raw_cap": null,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3080,
+        "gas": 184248,
+        "signer": 9943841,
+        "raw": 508,
+        "operations": 509,
+        "h": 22,
+        "d": 2,
+        "u": 11,
+        "k": 7,
+        "a": 18,
+        "z": 18,
+        "w": 27,
+        "l": 27,
+        "target": 519,
+        "deficit": 183,
+        "word_count": 519602319726852704250863603568429,
+        "wots_trials": 853396,
+        "vanilla_risk_interval": {
+          "lower": 5070966142026172549849073558163348948872086527480322090117392493576657230436910492575751304841340943522987162837860,
+          "upper": 5070966142026172549849073558163348948872086527480322090117392493576657230436910492575751304841340943522987164820197,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 28306,
+        "prefix-reject": 27078,
+        "interval-reject": 163,
+        "interval-accept": 1065,
+        "radix_terminals": 25,
+        "exact_digit_counts": 146,
+        "feasible_radix_length_pairs_at_current_ceiling": 18
+      },
+      "closest_certified_threshold_gap": {
+        "h": 48,
+        "k": 6,
+        "a": 16,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 284376050802967129445104032526769152533343122271381444594156396889442309527951063321362111465027444557363254
+      }
+    },
+    {
+      "signing_queries": 65536,
+      "mode": "gas",
+      "layers": "one",
+      "signer_cap": 10000000,
+      "raw_cap": null,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3188,
+        "gas": 138978,
+        "signer": 9989862,
+        "raw": 266,
+        "operations": 267,
+        "h": 14,
+        "d": 1,
+        "u": 14,
+        "k": 9,
+        "a": 17,
+        "z": 17,
+        "w": 10,
+        "l": 39,
+        "target": 247,
+        "deficit": 104,
+        "word_count": 6270783212251085685649286617632075,
+        "wots_trials": 159470,
+        "vanilla_risk_interval": {
+          "lower": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775600715240,
+          "upper": 35600079448038621025971911262022112660894539055602902871599827835776855973514770742571979834429071943004775609433600,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 9702,
+        "prefix-reject": 9347,
+        "interval-reject": 143,
+        "interval-accept": 212,
+        "radix_terminals": 19,
+        "exact_digit_counts": 125,
+        "feasible_radix_length_pairs_at_current_ceiling": 15
+      },
+      "closest_certified_threshold_gap": {
+        "h": 11,
+        "k": 16,
+        "a": 13,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 28249508725203549920140608278233416633986538376800800430015548828499644004116605022068216898166958369769719268306
+      }
+    },
+    {
+      "signing_queries": 1048576,
+      "mode": "raw",
+      "layers": "all",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": null,
+      "byte_ceiling": 5000,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3288,
+        "gas": 175341,
+        "signer": 9532368,
+        "raw": 445,
+        "operations": 446,
+        "h": 24,
+        "d": 2,
+        "u": 12,
+        "k": 8,
+        "a": 16,
+        "z": 16,
+        "w": 20,
+        "l": 30,
+        "target": 422,
+        "deficit": 148,
+        "word_count": 694200346091562779220213151609650,
+        "wots_trials": 1546732,
+        "vanilla_risk_interval": {
+          "lower": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921168014577,
+          "upper": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921232501652,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 28885,
+        "prefix-reject": 27825,
+        "interval-reject": 319,
+        "interval-accept": 741,
+        "radix_terminals": 16,
+        "exact_digit_counts": 77,
+        "feasible_radix_length_pairs_at_current_ceiling": 10
+      },
+      "closest_certified_threshold_gap": {
+        "h": 7,
+        "k": 22,
+        "a": 12,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 20761853321511130563677409507209227902025526974213863042276404756153914962552853052817894511185709069504332515706
+      }
+    },
+    {
+      "signing_queries": 1048576,
+      "mode": "raw",
+      "layers": "one",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": null,
+      "byte_ceiling": 5000,
+      "status": "minimum",
+      "winner": {
+        "bytes": 4084,
+        "gas": 170987,
+        "signer": 9996958,
+        "raw": 357,
+        "operations": 358,
+        "h": 14,
+        "d": 1,
+        "u": 14,
+        "k": 13,
+        "a": 16,
+        "z": 16,
+        "w": 13,
+        "l": 35,
+        "target": 285,
+        "deficit": 135,
+        "word_count": 50896086679719689862602722067450320,
+        "wots_trials": 19114,
+        "vanilla_risk_interval": {
+          "lower": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215431232598107,
+          "upper": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215433934861768,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 10414,
+        "prefix-reject": 10103,
+        "interval-reject": 272,
+        "interval-accept": 39,
+        "radix_terminals": 4,
+        "exact_digit_counts": 33,
+        "feasible_radix_length_pairs_at_current_ceiling": 4
+      },
+      "closest_certified_threshold_gap": {
+        "h": 7,
+        "k": 22,
+        "a": 12,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 20761853321511130563677409507209227902025526974213863042276404756153914962552853052817894511185709069504332515706
+      }
+    },
+    {
+      "signing_queries": 1048576,
+      "mode": "both",
+      "layers": "all",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3288,
+        "gas": 175341,
+        "signer": 9532368,
+        "raw": 445,
+        "operations": 446,
+        "h": 24,
+        "d": 2,
+        "u": 12,
+        "k": 8,
+        "a": 16,
+        "z": 16,
+        "w": 20,
+        "l": 30,
+        "target": 422,
+        "deficit": 148,
+        "word_count": 694200346091562779220213151609650,
+        "wots_trials": 1546732,
+        "vanilla_risk_interval": {
+          "lower": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921168014577,
+          "upper": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921232501652,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 26297,
+        "prefix-reject": 25573,
+        "interval-reject": 221,
+        "interval-accept": 503,
+        "radix_terminals": 15,
+        "exact_digit_counts": 72,
+        "feasible_radix_length_pairs_at_current_ceiling": 9
+      },
+      "closest_certified_threshold_gap": {
+        "h": 15,
+        "k": 16,
+        "a": 13,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 21051438290205442678420494317572462695632422794880109786916066928722506495432766013659623267163123878217483342853
+      }
+    },
+    {
+      "signing_queries": 1048576,
+      "mode": "both",
+      "layers": "one",
+      "signer_cap": 10000000,
+      "raw_cap": 450,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 4084,
+        "gas": 170987,
+        "signer": 9996958,
+        "raw": 357,
+        "operations": 358,
+        "h": 14,
+        "d": 1,
+        "u": 14,
+        "k": 13,
+        "a": 16,
+        "z": 16,
+        "w": 13,
+        "l": 35,
+        "target": 285,
+        "deficit": 135,
+        "word_count": 50896086679719689862602722067450320,
+        "wots_trials": 19114,
+        "vanilla_risk_interval": {
+          "lower": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215431232598107,
+          "upper": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215433934861768,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 9702,
+        "prefix-reject": 9487,
+        "interval-reject": 193,
+        "interval-accept": 22,
+        "radix_terminals": 3,
+        "exact_digit_counts": 28,
+        "feasible_radix_length_pairs_at_current_ceiling": 3
+      },
+      "closest_certified_threshold_gap": {
+        "h": 15,
+        "k": 16,
+        "a": 13,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 21051438290205442678420494317572462695632422794880109786916066928722506495432766013659623267163123878217483342853
+      }
+    },
+    {
+      "signing_queries": 1048576,
+      "mode": "gas",
+      "layers": "all",
+      "signer_cap": 10000000,
+      "raw_cap": null,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 3192,
+        "gas": 186234,
+        "signer": 9922654,
+        "raw": 509,
+        "operations": 510,
+        "h": 24,
+        "d": 2,
+        "u": 12,
+        "k": 8,
+        "a": 16,
+        "z": 16,
+        "w": 27,
+        "l": 27,
+        "target": 522,
+        "deficit": 180,
+        "word_count": 365414063542823392796828302975374,
+        "wots_trials": 1213491,
+        "vanilla_risk_interval": {
+          "lower": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921168014577,
+          "upper": 32362349407319053675743845539070632580247251032565335139298159074422072117408387831895877729969389114205921232501652,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 28306,
+        "prefix-reject": 27530,
+        "interval-reject": 221,
+        "interval-accept": 555,
+        "radix_terminals": 15,
+        "exact_digit_counts": 77,
+        "feasible_radix_length_pairs_at_current_ceiling": 11
+      },
+      "closest_certified_threshold_gap": {
+        "h": 40,
+        "k": 6,
+        "a": 18,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 1164861120415018081199707148343640237678117184355052787167919733403531125478175126215609647850933918056980467938
+      }
+    },
+    {
+      "signing_queries": 1048576,
+      "mode": "gas",
+      "layers": "one",
+      "signer_cap": 10000000,
+      "raw_cap": null,
+      "gas_cap": 189168,
+      "byte_ceiling": 4729,
+      "status": "minimum",
+      "winner": {
+        "bytes": 4084,
+        "gas": 170987,
+        "signer": 9996958,
+        "raw": 357,
+        "operations": 358,
+        "h": 14,
+        "d": 1,
+        "u": 14,
+        "k": 13,
+        "a": 16,
+        "z": 16,
+        "w": 13,
+        "l": 35,
+        "target": 285,
+        "deficit": 135,
+        "word_count": 50896086679719689862602722067450320,
+        "wots_trials": 19114,
+        "vanilla_risk_interval": {
+          "lower": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215431232598107,
+          "upper": 29189369719287536815618593586514913435002548027786522664699371367848106598967722873103150674828185560215433934861768,
+          "bits": 512
+        }
+      },
+      "counts": {
+        "shapes_security_checked": 9702,
+        "prefix-reject": 9487,
+        "interval-reject": 193,
+        "interval-accept": 22,
+        "radix_terminals": 3,
+        "exact_digit_counts": 28,
+        "feasible_radix_length_pairs_at_current_ceiling": 3
+      },
+      "closest_certified_threshold_gap": {
+        "h": 15,
+        "k": 16,
+        "a": 13,
+        "classification": "prefix-reject",
+        "gap_at_512_bits": 21051438290205442678420494317572462695632422794880109786916066928722506495432766013659623267163123878217483342853
+      }
+    }
+  ]
+}
