@@ -2,7 +2,7 @@
 
 **Hrishikesh Huilgolkar (@hrishikeshio)**
 
-Under a cap of 10,000,000 expected signing hashes and 450 verification hashes, the smallest full-word signatures across FORS+C and PORS+FP are **2,792 bytes at 65,536 signing queries** and **3,000 bytes at 1,048,576 queries**. Both are two-layer PORS+FP signatures. An exhaustive integer calculation proves the lower bounds across all integer radices, positive layer counts dividing the height, positive chain lengths with 128-bit capacity, and attainable WOTS+C target sums. The proof and checker for each family are in [pors](pors/RESULTS.md) and [fors](fors/RESULTS.md).
+Under a cap of 10,000,000 expected signing hashes and 450 verification hashes, the smallest full-word signatures across FORS+C and PORS+FP are **2,792 bytes at 65,536 signing queries** and **3,000 bytes at 1,048,576 queries**. Both are two-layer PORS+FP signatures. A standalone Lean theorem, replayed in all six pinned kernels, proves these minima across all integer radices, positive layer counts dividing the height, positive word lengths with 128-bit capacity, and attainable WOTS+C target sums. The [formal global theorem and six-kernel replay](global/README.md) cover the combined minima. Independent exhaustive calculations for each family are in [pors](pors/RESULTS.md) and [fors](fors/RESULTS.md).
 
 | Signature family | Queries | Bytes | Layers | Radix | Chains | Target sum | Signing hashes | Verification hashes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -26,7 +26,7 @@ The checker repeats the strict-improvement search with d=1 and verifies both wit
 
 ## Reproduce the exhaustive calculation
 
-Run `python3 verify.py` here with Python 3.12 or newer and normal assertions enabled. The calculations use the standard library. They bound the search using the cost and capacity inequalities, check the two attaining PORS tuples against the full clipped risk, and count every feasible strict improvement. The FORS audit uses outward-rounded probability intervals. The PORS audit uses downward-rounded positive terms for exclusions and integer Octopus subtree counts for the final candidates. No numerical tolerance decides an inequality.
+Run `python3 verify.py` here with Python 3.12 or newer and normal assertions enabled. The calculations use the standard library. They bound the search using the cost and capacity inequalities, certify the clipped-risk inequality at both attaining PORS tuples using an upper bound from factorial moments, and count every feasible strict improvement. The FORS audit uses outward-rounded probability intervals. The PORS audit uses downward-rounded positive terms for exclusions and integer Octopus subtree counts for the final candidates. No numerical tolerance decides an inequality.
 
 The article rounds the chain count up so a radix-w word can contain the whole digest. The primary calculation permits any positive l with w^l ≥ 2^128. Each minimum is attained at the article's ceiling length. The pinned Sage source instead expresses the chain count using floor division and Sage 10.6 raises a TypeError at radices 22 and 24. Interpreting its floor formula mathematically gives 2,760 and 2,936 bytes across the two families. Those two encodings have capacity below 128 bits. The costs at all four PORS witnesses reproduce with the pinned Sage routines after supplying the respective integer chain lengths. [Article, §3.5](https://ethresear.ch/t/sphincs-minus-efficient-stateless-post-quantum-signature-verification-on-the-evm/25165) · [Pinned cost model](https://github.com/nconsigny/EVM-SPHINCs-Parameters/blob/00d4244949b27dd5e419d988037f55918b8aa7a6/costs.sage)
 
@@ -36,11 +36,12 @@ The article rounds the chain count up so a radix-w word can contain the whole di
 |---|---|---|
 | `single.json` | `SingleTree.result` | All full-word single-tree PORS+FP signatures require at least 2,804 bytes at 65,536 queries and 3,012 bytes at 1,048,576 queries, even with unlimited verifier work. Uses the full clipped binomial predicate. |
 | `fors.json` | `ForsRisk.fors_floor` | All full-word FORS+C cases with z≥a and both hash caps require at least 2,796 and 3,016 bytes. This rules out the entire family below both combined floors, including single trees. |
+| `cdf.json` | `PorsCdf.both` | Exact Octopus favorable subset counts at thresholds 82 and 83 for the smaller query budget and 94 and 95 for the larger. The proof decodes leaf subsets in the respective left-filled trees. |
 | `radix.json` | `PorsRadix.result` | Every PORS candidate of at most 3,096 bytes falls in one of four finite layer/radix bands. All full-word radices above 113 and all layer counts above four are excluded. |
 | `witness.json` | `RadixWitness.result` | The two PORS witnesses satisfy their exact risk inequalities and their cost identities at the given Octopus thresholds and favorable subset counts. The risk proof imports the exact credited artifact from PR 134. |
 | `lower.json` | `PorsLower.result` | A strict lower bound from downward-rounded partial binomial sums excludes a parameter set for the full clipped risk. |
 
-Each bundle has a matching six-kernel report in `lean/reports/`. Run `bash lean/recheck.sh PROTOCOL_CHECKOUT TRACK_MAIN_CHECKOUT RESEARCH_CHECKOUT` with the pinned verifier Docker image available. The exhaustive exclusion across both families, the Octopus chooser and its subtree counts remain computational parts of the proof. The selected theorem in the upstream submission is the first row.
+Each bundle has a matching six-kernel report in `lean/reports/`. Run `bash lean/recheck.sh PROTOCOL_CHECKOUT TRACK_MAIN_CHECKOUT RESEARCH_CHECKOUT` with the pinned verifier Docker image available. The [complete proof](global/README.md) joins the quantified lower bounds and concrete witnesses under the same chooser, WOTS layer counts, signer and verifier definitions. The separate FORS-only and single-tree-only exact minima in the tables also have executable exhaustive checks. The selected theorem in the upstream submission is the first row.
 
 ## Model and prior results
 

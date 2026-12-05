@@ -1,0 +1,359 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "0038a2d5952d6c32b11c4bdb65edbed233c0152a",
+  "base": "0038a2d5952d6c32b11c4bdb65edbed233c0152a",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "679d17d5df55364c776b2accde0ee612a44e4ac3537ac85e48f2cd06ed204d28",
+  "artifact_hash": "679d17d5df55364c776b2accde0ee612a44e4ac3537ac85e48f2cd06ed204d28",
+  "assembly_hash": "6ce92d02764ebbfa3967157dabdc6f2dce645963339d7eb7fd9ab56a5a0542e0",
+  "proof_hash": "551fb6cd9ca367dc764f816b73e9182ebcbf1b568b8d14094d6186c8278e8a18",
+  "statement_hash": "09d4ae9cdf34cd7cb2b23fbefd55a8c6b11a7e544a7c6521d4359d286c0a1cea",
+  "proposition_hash": "e8b18402ef9e120c606fbdaf2f8585a5cd96f02106d03e4609dfe541935b6d05",
+  "formal_statement": "theorem : (app (app And (app (app (app Eq.{(succ 0)} Nat) (app (app (app SELF.PorsCdf.count (app SELF.PorsOctopus.full (app (app (app OfNat.ofNat.{0} Nat) 19) (app instOfNatNat 19)))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 94) (app instOfNatNat 94)))) (app (app (app OfNat.ofNat.{0} Nat) 205886724379025568941566210703556608) (app instOfNatNat 205886724379025568941566210703556608)))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app (app (app SELF.PorsCdf.count SELF.PorsCdf.shape16) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 82) (app instOfNatNat 82)))) (app (app (app OfNat.ofNat.{0} Nat) 303488524140323976175996603736064) (app instOfNatNat 303488524140323976175996603736064)))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app (app (app SELF.PorsCdf.count (app SELF.PorsOctopus.full (app (app (app OfNat.ofNat.{0} Nat) 19) (app instOfNatNat 19)))) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))) (app (app (app OfNat.ofNat.{0} Nat) 95) (app instOfNatNat 95)))) (app (app (app OfNat.ofNat.{0} Nat) 368856360913341826384007936050397184) (app instOfNatNat 368856360913341826384007936050397184)))) (app (app (app Eq.{(succ 0)} Nat) (app (app (app SELF.PorsCdf.count SELF.PorsCdf.shape16) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) (app (app (app OfNat.ofNat.{0} Nat) 83) (app instOfNatNat 83)))) (app (app (app OfNat.ofNat.{0} Nat) 548413957504506183422573325328384) (app instOfNatNat 548413957504506183422573325328384))))))\ndef SELF.PorsCdf.count : (forall SELF.PorsOctopus.Shape (forall Nat (forall Nat Nat))) := (lambda SELF.PorsOctopus.Shape (lambda Nat (lambda Nat (app (app List.length.{0} (app (app Prod.{0,0} Nat) Nat)) (app (app (app List.filter.{0} (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app Decidable.decide (app (app And (app (app (app Eq.{(succ 0)} Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) #2)) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) #1))) (app (app (app (app instDecidableAnd (app (app (app Eq.{(succ 0)} Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) #2)) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) #1)) (app (app instDecidableEqNat (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) #2)) (app (app Nat.decLe (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) #1))))) (app SELF.PorsOctopus.choices #2))))))\ndef SELF.PorsCdf.shape16 : SELF.PorsOctopus.Shape := (let SELF.PorsOctopus.Shape (app SELF.PorsOctopus.full (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (let SELF.PorsOctopus.Shape (app (app SELF.PorsOctopus.Shape.fork #0) #0) (let SELF.PorsOctopus.Shape (app (app SELF.PorsOctopus.Shape.fork #0) #1) (let SELF.PorsOctopus.Shape (app (app SELF.PorsOctopus.Shape.fork #1) #1) (app (app SELF.PorsOctopus.Shape.fork (app (app SELF.PorsOctopus.Shape.fork #1) #2)) #0)))))\nctor SELF.PorsOctopus.Shape.fork : (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape SELF.PorsOctopus.Shape)) [{\"cidx\":1,\"induct\":[\"SELF\",\"PorsOctopus\",\"Shape\"],\"isUnsafe\":false,\"kind\":\"ctor\",\"numFields\":2,\"numParams\":0}]\ninduct SELF.PorsOctopus.Shape : (Sort (succ 0)) [{\"all\":[[\"SELF\",\"PorsOctopus\",\"Shape\"]],\"ctors\":[[\"SELF\",\"PorsOctopus\",\"Shape\",\"leaf\"],[\"SELF\",\"PorsOctopus\",\"Shape\",\"fork\"]],\"isRec\":true,\"isReflexive\":false,\"isUnsafe\":false,\"kind\":\"induct\",\"numIndices\":0,\"numNested\":0,\"numParams\":0}]\nctor SELF.PorsOctopus.Shape.leaf : SELF.PorsOctopus.Shape [{\"cidx\":0,\"induct\":[\"SELF\",\"PorsOctopus\",\"Shape\"],\"isUnsafe\":false,\"kind\":\"ctor\",\"numFields\":0,\"numParams\":0}]\ndef SELF.PorsOctopus.choices : (forall SELF.PorsOctopus.Shape (app List.{0} (app (app Prod.{0,0} Nat) Nat))) := (lambda SELF.PorsOctopus.Shape (app (app (app SELF.PorsOctopus.Shape.brecOn.{(succ 0)} (lambda SELF.PorsOctopus.Shape (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) #0) SELF.PorsOctopus.choices._f))\ndef SELF.PorsOctopus.Shape.brecOn : (forall (forall SELF.PorsOctopus.Shape (Sort u0)) (forall SELF.PorsOctopus.Shape (forall (forall SELF.PorsOctopus.Shape (forall (app (app SELF.PorsOctopus.Shape.below.{u0} #2) #0) (app #3 #1))) (app #2 #1)))) := (lambda (forall SELF.PorsOctopus.Shape (Sort u0)) (lambda SELF.PorsOctopus.Shape (lambda (forall SELF.PorsOctopus.Shape (forall (app (app SELF.PorsOctopus.Shape.below.{u0} #2) #0) (app #3 #1))) (proj PProd 0 (app (app (app SELF.PorsOctopus.Shape.brecOn.go.{u0} #2) #1) #0)))))\ndef SELF.PorsOctopus.Shape.below : (forall (forall SELF.PorsOctopus.Shape (Sort u0)) (forall SELF.PorsOctopus.Shape (Sort (max (succ 0) u0)))) := (lambda (forall SELF.PorsOctopus.Shape (Sort u0)) (lambda SELF.PorsOctopus.Shape (app (app (app (app SELF.PorsOctopus.Shape.rec.{(succ (max (succ 0) u0))} (lambda SELF.PorsOctopus.Shape (Sort (max (succ 0) u0)))) PUnit.{(max (succ 0) u0)}) (lambda SELF.PorsOctopus.Shape (lambda SELF.PorsOctopus.Shape (lambda (Sort (max (succ 0) u0)) (lambda (Sort (max (succ 0) u0)) (app (app PProd.{(max (succ 0) u0),(max (succ 0) u0)} (app (app PProd.{u0,(max (succ 0) u0)} (app #5 #3)) #1)) (app (app PProd.{u0,(max (succ 0) u0)} (app #5 #2)) #0))))))) #0)))\ndef SELF.PorsOctopus.Shape.brecOn.go : (forall (forall SELF.PorsOctopus.Shape (Sort u0)) (forall SELF.PorsOctopus.Shape (forall (forall SELF.PorsOctopus.Shape (forall (app (app SELF.PorsOctopus.Shape.below.{u0} #2) #0) (app #3 #1))) (app (app PProd.{u0,(max (succ 0) u0)} (app #2 #1)) (app (app SELF.PorsOctopus.Shape.below.{u0} #2) #1))))) := (lambda (forall SELF.PorsOctopus.Shape (Sort u0)) (lambda SELF.PorsOctopus.Shape (lambda (forall SELF.PorsOctopus.Shape (forall (app (app SELF.PorsOctopus.Shape.below.{u0} #2) #0) (app #3 #1))) (app (app (app (app SELF.PorsOctopus.Shape.rec.{(max (succ 0) u0)} (lambda SELF.PorsOctopus.Shape (app (app PProd.{u0,(max (succ 0) u0)} (app #3 #0)) (app (app SELF.PorsOctopus.Shape.below.{u0} #3) #0)))) (app (app (app (app PProd.mk.{u0,(max (succ 0) u0)} (app #2 SELF.PorsOctopus.Shape.leaf)) PUnit.{(max (succ 0) u0)}) (app (app #0 SELF.PorsOctopus.Shape.leaf) PUnit.unit.{(max (succ 0) u0)})) PUnit.unit.{(max (succ 0) u0)})) (lambda SELF.PorsOctopus.Shape (lambda SELF.PorsOctopus.Shape (lambda (app (app PProd.{u0,(max (succ 0) u0)} (app #4 #1)) (app (app SELF.PorsOctopus.Shape.below.{u0} #4) #1)) (lambda (app (app PProd.{u0,(max (succ 0) u0)} (app #5 #1)) (app (app SELF.PorsOctopus.Shape.below.{u0} #5) #1)) (app (app (app (app PProd.mk.{u0,(max (succ 0) u0)} (app #6 (app (app SELF.PorsOctopus.Shape.fork #3) #2))) (app (app PProd.{(max (succ 0) u0),(max (succ 0) u0)} (app (app PProd.{u0,(max (succ 0) u0)} (app #6 #3)) (app (app SELF.PorsOctopus.Shape.below.{u0} #6) #3))) (app (app PProd.{u0,(max (succ 0) u0)} (app #6 #2)) (app (app SELF.PorsOctopus.Shape.below.{u0} #6) #2)))) (app (app #4 (app (app SELF.PorsOctopus.Shape.fork #3) #2)) (app (app (app (app PProd.mk.{(max (succ 0) u0),(max (succ 0) u0)} (app (app PProd.{u0,(max (succ 0) u0)} (app #6 #3)) (app (app SELF.PorsOctopus.Shape.below.{u0} #6) #3))) (app (app PProd.{u0,(max (succ 0) u0)} (app #6 #2)) (app (app SELF.PorsOctopus.Shape.below.{u0} #6) #2))) #1) #0))) (app (app (app (app PProd.mk.{(max (succ 0) u0),(max (succ 0) u0)} (app (app PProd.{u0,(max (succ 0) u0)} (app #6 #3)) (app (app SELF.PorsOctopus.Shape.below.{u0} #6) #3))) (app (app PProd.{u0,(max (succ 0) u0)} (app #6 #2)) (app (app SELF.PorsOctopus.Shape.below.{u0} #6) #2))) #1) #0))))))) #1))))\nrec SELF.PorsOctopus.Shape.rec : (forall (forall SELF.PorsOctopus.Shape (Sort u0)) (forall (app #0 SELF.PorsOctopus.Shape.leaf) (forall (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape (forall (app #3 #1) (forall (app #4 #1) (app #5 (app (app SELF.PorsOctopus.Shape.fork #3) #2)))))) (forall SELF.PorsOctopus.Shape (app #3 #0)))))\nrule SELF.PorsOctopus.Shape.leaf := (lambda (forall SELF.PorsOctopus.Shape (Sort u0)) (lambda (app #0 SELF.PorsOctopus.Shape.leaf) (lambda (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape (forall (app #3 #1) (forall (app #4 #1) (app #5 (app (app SELF.PorsOctopus.Shape.fork #3) #2)))))) #1)))\nrule SELF.PorsOctopus.Shape.fork := (lambda (forall SELF.PorsOctopus.Shape (Sort u0)) (lambda (app #0 SELF.PorsOctopus.Shape.leaf) (lambda (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape (forall (app #3 #1) (forall (app #4 #1) (app #5 (app (app SELF.PorsOctopus.Shape.fork #3) #2)))))) (lambda SELF.PorsOctopus.Shape (lambda SELF.PorsOctopus.Shape (app (app (app (app #2 #1) #0) (app (app (app (app SELF.PorsOctopus.Shape.rec.{u0} #4) #3) #2) #1)) (app (app (app (app SELF.PorsOctopus.Shape.rec.{u0} #4) #3) #2) #0))))))) [{\"all\":[[\"SELF\",\"PorsOctopus\",\"Shape\"]],\"isUnsafe\":false,\"k\":false,\"kind\":\"rec\",\"numIndices\":0,\"numMinors\":2,\"numMotives\":1,\"numParams\":0}]\ndef SELF.PorsOctopus.choices._f : (forall SELF.PorsOctopus.Shape (forall (app (app SELF.PorsOctopus.Shape.below.{(succ 0)} (lambda SELF.PorsOctopus.Shape (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) #0) (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) := (lambda SELF.PorsOctopus.Shape (lambda (app (app SELF.PorsOctopus.Shape.below.{(succ 0)} (lambda SELF.PorsOctopus.Shape (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) #0) (app (app (app (app (app SELF.PorsOctopus.choices.match_1.{(succ 0)} (lambda SELF.PorsOctopus.Shape (forall (app (app SELF.PorsOctopus.Shape.below.{(succ 0)} (lambda SELF.PorsOctopus.Shape (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) #0) (app List.{0} (app (app Prod.{0,0} Nat) Nat))))) #1) (lambda Unit (lambda (app (app SELF.PorsOctopus.Shape.below.{(succ 0)} (lambda SELF.PorsOctopus.Shape (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) SELF.PorsOctopus.Shape.leaf) (app (app (app List.cons.{0} (app (app Prod.{0,0} Nat) Nat)) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (app List.nil.{0} (app (app Prod.{0,0} Nat) Nat)))))) (lambda SELF.PorsOctopus.Shape (lambda SELF.PorsOctopus.Shape (lambda (app (app SELF.PorsOctopus.Shape.below.{(succ 0)} (lambda SELF.PorsOctopus.Shape (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) (app (app SELF.PorsOctopus.Shape.fork #1) #0)) (let (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (proj PProd 0 (proj PProd 0 #0)) (let (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (proj PProd 0 (proj PProd 1 #1)) (app (app (app (app (app (app HAppend.hAppend.{0,0,0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app (app instHAppendOfAppend.{0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.instAppend.{0} (app (app Prod.{0,0} Nat) Nat)))) (app (app (app (app (app (app HAppend.hAppend.{0,0,0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app (app instHAppendOfAppend.{0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.instAppend.{0} (app (app Prod.{0,0} Nat) Nat)))) (app (app (app (app List.map.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) #1)) (app (app (app (app List.map.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) #0))) (app (app (app (app List.flatMap.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app List.map.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.fst.{0,0} Nat) Nat) #1)) (app (app (app Prod.fst.{0,0} Nat) Nat) #0))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.snd.{0,0} Nat) Nat) #1)) (app (app (app Prod.snd.{0,0} Nat) Nat) #0))))) #1))) #1)))))))) #0)))\ndef SELF.PorsOctopus.choices.match_1 : (forall (forall SELF.PorsOctopus.Shape (Sort u0)) (forall SELF.PorsOctopus.Shape (forall (forall Unit (app #2 SELF.PorsOctopus.Shape.leaf)) (forall (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape (app #4 (app (app SELF.PorsOctopus.Shape.fork #1) #0)))) (app #3 #2))))) := (lambda (forall SELF.PorsOctopus.Shape (Sort u0)) (lambda SELF.PorsOctopus.Shape (lambda (forall Unit (app #2 SELF.PorsOctopus.Shape.leaf)) (lambda (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape (app #4 (app (app SELF.PorsOctopus.Shape.fork #1) #0)))) (app (app (app (app SELF.PorsOctopus.Shape.casesOn.{u0} (lambda SELF.PorsOctopus.Shape (app #4 #0))) #2) (app #1 Unit.unit)) (lambda SELF.PorsOctopus.Shape (lambda SELF.PorsOctopus.Shape (app (app #2 #1) #0))))))))\ndef SELF.PorsOctopus.Shape.casesOn : (forall (forall SELF.PorsOctopus.Shape (Sort u0)) (forall SELF.PorsOctopus.Shape (forall (app #1 SELF.PorsOctopus.Shape.leaf) (forall (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape (app #4 (app (app SELF.PorsOctopus.Shape.fork #1) #0)))) (app #3 #2))))) := (lambda (forall SELF.PorsOctopus.Shape (Sort u0)) (lambda SELF.PorsOctopus.Shape (lambda (app #1 SELF.PorsOctopus.Shape.leaf) (lambda (forall SELF.PorsOctopus.Shape (forall SELF.PorsOctopus.Shape (app #4 (app (app SELF.PorsOctopus.Shape.fork #1) #0)))) (app (app (app (app SELF.PorsOctopus.Shape.rec.{u0} #3) #1) (lambda SELF.PorsOctopus.Shape (lambda SELF.PorsOctopus.Shape (lambda (app #5 #1) (lambda (app #6 #1) (app (app #4 #3) #2)))))) #2)))))\ndef SELF.PorsOctopus.full : (forall Nat SELF.PorsOctopus.Shape) := (lambda Nat (app (app (app Nat.brecOn.{(succ 0)} (lambda Nat SELF.PorsOctopus.Shape)) #0) SELF.PorsOctopus.full._f))\ndef SELF.PorsOctopus.full._f : (forall Nat (forall (app (app Nat.below.{(succ 0)} (lambda Nat SELF.PorsOctopus.Shape)) #0) SELF.PorsOctopus.Shape)) := (lambda Nat (lambda (app (app Nat.below.{(succ 0)} (lambda Nat SELF.PorsOctopus.Shape)) #0) (app (app (app (app (app SELF.PorsOctopus.perfect.match_1.{(succ 0)} (lambda Nat (forall (app (app Nat.below.{(succ 0)} (lambda Nat SELF.PorsOctopus.Shape)) #0) SELF.PorsOctopus.Shape))) #1) (lambda Unit (lambda (app (app Nat.below.{(succ 0)} (lambda Nat SELF.PorsOctopus.Shape)) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) SELF.PorsOctopus.Shape.leaf))) (lambda Nat (lambda (app (app Nat.below.{(succ 0)} (lambda Nat SELF.PorsOctopus.Shape)) (app Nat.succ #0)) (app (app SELF.PorsOctopus.Shape.fork (proj PProd 0 #0)) (proj PProd 0 #0))))) #0)))\ndef SELF.PorsOctopus.perfect.match_1 : (forall (forall Nat (Sort u0)) (forall Nat (forall (forall Unit (app #2 (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (forall (forall Nat (app #3 (app Nat.succ #0))) (app #3 #2))))) := (lambda (forall Nat (Sort u0)) (lambda Nat (lambda (forall Unit (app #2 (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (lambda (forall Nat (app #3 (app Nat.succ #0))) (app (app (app (app Nat.casesOn.{u0} (lambda Nat (app #4 #0))) #2) (app #1 Unit.unit)) (lambda Nat (app #1 #0)))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsCdf",
+          "count"
+        ],
+        "type": "6de02e9dea5240312ad7999e13f3344ad9095cf98b437086a6373701e14feeb1",
+        "value": "c10df53171443f358f29fd70058afac7fd5d3e11aab217804948a16e19a98769"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsCdf",
+          "shape16"
+        ],
+        "type": "68c7e0fa662c9bdb8d69cab397282f0b9ff50b4b6bcf0a9f2f88af5c923c3944",
+        "value": "4a8b25378ff988cd60a4fa33fb721cd6c2d7f86b5d310f91a64ff02e16ae0e4b"
+      },
+      {
+        "datatype": {
+          "cidx": 1,
+          "induct": [
+            "SELF",
+            "PorsOctopus",
+            "Shape"
+          ],
+          "isUnsafe": false,
+          "kind": "ctor",
+          "numFields": 2,
+          "numParams": 0
+        },
+        "kind": "ctor",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape",
+          "fork"
+        ],
+        "type": "bbe0a2e95263466c6921931fc715d50f154c1d918ed95de33eab2b345be17ae8"
+      },
+      {
+        "datatype": {
+          "all": [
+            [
+              "SELF",
+              "PorsOctopus",
+              "Shape"
+            ]
+          ],
+          "ctors": [
+            [
+              "SELF",
+              "PorsOctopus",
+              "Shape",
+              "leaf"
+            ],
+            [
+              "SELF",
+              "PorsOctopus",
+              "Shape",
+              "fork"
+            ]
+          ],
+          "isRec": true,
+          "isReflexive": false,
+          "isUnsafe": false,
+          "kind": "induct",
+          "numIndices": 0,
+          "numNested": 0,
+          "numParams": 0
+        },
+        "kind": "induct",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape"
+        ],
+        "type": "733e2514046449c42d66e7059d7c0a5fb207a617be198f02230a265f24f85a7c"
+      },
+      {
+        "datatype": {
+          "cidx": 0,
+          "induct": [
+            "SELF",
+            "PorsOctopus",
+            "Shape"
+          ],
+          "isUnsafe": false,
+          "kind": "ctor",
+          "numFields": 0,
+          "numParams": 0
+        },
+        "kind": "ctor",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape",
+          "leaf"
+        ],
+        "type": "68c7e0fa662c9bdb8d69cab397282f0b9ff50b4b6bcf0a9f2f88af5c923c3944"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "choices"
+        ],
+        "type": "6151c743e77ca5975e832560004853a93df5827ba36372fc72b9681f1af37108",
+        "value": "02c0c1ecaba463079ca3bc4073d0954301855f99b22cc9a4be3029256ed3c4ac"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape",
+          "brecOn"
+        ],
+        "type": "fa96d164aa48a306463d77b98fd7256df677fa24a45e37d0ee3568177e54cfe4",
+        "value": "cecce87e2e7494711516549d73c2f8d46546b14f668a432068f2bc64064d6620"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape",
+          "below"
+        ],
+        "type": "ed7273965b3e2865cedc60ebe63d396ec71d8e52c1a40b0a4edd5a29ec3187ad",
+        "value": "ea2794c9e45a1ef0f14f2cd5ba69bfc297c6ce84317497f6fbbd2c8f14a4a501"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape",
+          "brecOn",
+          "go"
+        ],
+        "type": "b650021d4807b2f121904fee6beec58cbcd11a1093ed86b70ec9edbe88d6e61c",
+        "value": "ba04f9306051fc8d1ba897734234e94132cfe79db8866fe337b2911d90ee77cb"
+      },
+      {
+        "datatype": {
+          "all": [
+            [
+              "SELF",
+              "PorsOctopus",
+              "Shape"
+            ]
+          ],
+          "isUnsafe": false,
+          "k": false,
+          "kind": "rec",
+          "numIndices": 0,
+          "numMinors": 2,
+          "numMotives": 1,
+          "numParams": 0,
+          "rules": [
+            {
+              "ctor": [
+                "SELF",
+                "PorsOctopus",
+                "Shape",
+                "leaf"
+              ],
+              "nfields": 0,
+              "rhs": "041a2ef2eaa8e78504c425ceaf1f1a028f8c4efdcd3a4dbc2f6013d09cb1868a"
+            },
+            {
+              "ctor": [
+                "SELF",
+                "PorsOctopus",
+                "Shape",
+                "fork"
+              ],
+              "nfields": 2,
+              "rhs": "83d679b1b03d14d60ae043f6bc6db48763420d9211cd301b3eae69fc58da9fe5"
+            }
+          ]
+        },
+        "kind": "rec",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape",
+          "rec"
+        ],
+        "type": "84896cbff8c83be928635326a1b933ad91c0eae6b8b6fccceb2ac584b05c792b"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "choices",
+          "_f"
+        ],
+        "type": "f3b105c32dc3d2aff8cfdba46fe277b3e3e88aff244100f304450ee6d53618dc",
+        "value": "4dd7e16eb3502441e6ba9472992037068f36d6f679b537726f8107e8e448d00f"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "choices",
+          "match_1"
+        ],
+        "type": "e83a9cd807ddbd2cb89da8c90afbc83faf3e91cfb48bdb6f3f3bda7d39ae7e82",
+        "value": "1b7b84de8d1c533f405e88202b0397509b355cc8b06a8e4f1183eb0c0d4eab85"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "Shape",
+          "casesOn"
+        ],
+        "type": "c262bf53c14c9bc4cad1e4b9ecfb3a79be231d56d020b4f7297eda23d7ab602b",
+        "value": "76b9fdf5de61cd0cc2eee2888fa3fcd9c963bdbb2652fca224fce79b5882a202"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "full"
+        ],
+        "type": "3d545d7a02e292a78eaaf4a3d454e89d84713b8b56df12a59436c79f9b94903c",
+        "value": "ae17d85211fa84f1581fca765d14ead5f55cdaaab0c450877bc2bd9c2cf467f3"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "full",
+          "_f"
+        ],
+        "type": "1715d20a5c12142522eced1d5ef46e397bf9ef02e3446f0bd79b5310bd1f8b04",
+        "value": "50ec167c3fd2ae470179d86a2f92723412f9e826e2d26e726c5f31d2cb9d2a07"
+      },
+      {
+        "kind": "def",
+        "levelParams": [
+          0
+        ],
+        "name": [
+          "SELF",
+          "PorsOctopus",
+          "perfect",
+          "match_1"
+        ],
+        "type": "c1381c04d8eedb3425a1898193c8781e06ea7bd705d9b7052a807746b24eb1ed",
+        "value": "db5c93b8ea01ec86d505895c3a1e6dee8e25d0d5ad2fea9f462468993d74c1b3"
+      }
+    ],
+    "levelParams": [],
+    "type": "ed0501f7b46b9df8461e3d34fdf4efbed496b8a121dc1a59a52c900d5b679b09",
+    "version": 1
+  },
+  "theorem": "B_679d17d5df55364c776b2accde0ee612a44e4ac3537ac85e48f2cd06ed204d28.PorsCdf.both",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_679d17d5df55364c776b2accde0ee612a44e4ac3537ac85e48f2cd06ed204d28.PorsCdf.both": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "3df5754f9961a23933d6ed1d908e1c0248b022b96b5b083258d459a64de522b3",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "96f48007ce8205eb595a4677e116db83d8ff47caecb81acffe32d07437169ce9",
+    "baseline_hash": "ec76da1a4896d021b2a7f36b5e64d917c48547912d54c808afa0e2d1403d7a58",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

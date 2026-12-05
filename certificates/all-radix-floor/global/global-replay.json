@@ -1,0 +1,28 @@
+{
+  "result": "pass",
+  "scope": "standalone mathematical proof replay",
+  "theorem": "SignatureSize.full_word_minima",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "source_sha256": "029f285a94d25602a04e10039d40add292cfb5b36197faa4cf70bcd06a27a9b1",
+  "export_sha256": "19916025224512ed01608a7d3306f042ab7591b984cf4809d26cbd117408fa09",
+  "export_bytes": 52037069,
+  "baseline_sha256": "5b79e9a234b2c9a5e08392a28e16a9b65790b13074aa71795b61fd34c12b5ce8",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable_declarations": 10301,
+  "kernels": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "elapsed_seconds": 1037.5
+}
