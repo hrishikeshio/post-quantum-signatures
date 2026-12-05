@@ -1,0 +1,257 @@
+{
+  "result": "pass",
+  "theorem": "StockFors.results",
+  "scope": "standalone six-kernel release replay and fresh Mathlib-only baseline audit",
+  "source_sha256": "1ebecd7adabd665902a1ababf5a00874f94e5dd020b16fb4dd2596736b0944fe",
+  "dependency_source_sha256": "be17111faf6715ab4840481e371d446a0e56dd9151b0bf88263709bca68227da",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "kernels": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "export_sha256": "12ca284f073cf29dea58dfb4634b320b65b0a4a4965d60c0d1b2a558f66a2c84",
+  "export_bytes": 56942895,
+  "baseline_sha256": "225ae3627fba4754ef4d776d586d32674f5557660d632d4b6eeed0d882c5fdbb",
+  "baseline_audit_sha256": "b32691c81b800ffa39e97cfad5fdbd841b72007c8c7f305291dd784326afad5c",
+  "kernel_report_sha256": "348b62530cc1af8bafcfd8bc7980a81167311c7e364685f79172572c51db46a0",
+  "archives": {
+    "file": "kernel-receipts.zip",
+    "bytes": 5269,
+    "sha256": "8c88f450f36d9e8f03c4bd2c6e6b73d18721abbdbf0c5fa5da8e2fa5ae3465fb",
+    "members": {
+      "baseline/audit.json": "b32691c81b800ffa39e97cfad5fdbd841b72007c8c7f305291dd784326afad5c",
+      "kernels/con-leche.stderr": "6705e65c397918977c7d1da98d494d4c37d4cd44b9b890b467bd781ae3ed4f59",
+      "kernels/con-leche.stdout": "4e1a0596317007ea7b7b5a766346b336e10676125cf8b0c4a6912cf7aa669881",
+      "kernels/con-ron.stderr": "b765c67dc18be0dc15dcc90598f61f229ab4784e48fadf939807cea16858ae8c",
+      "kernels/con-ron.stdout": "e320aa22d62461bbf28c9150d26d515e50674004fb470d33baaadf911a76eef3",
+      "kernels/lean-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/lean-version.stdout": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+      "kernels/lean4lean.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/lean4lean.stdout": "a44c6232c17af3baa8b04e5c03e03af1c3898d0faadb8dc6f016a82470b5d610",
+      "kernels/leanchecker-paranoid.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/leanchecker-paranoid.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/leanchecker.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/leanchecker.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/nanoda.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/nanoda.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernels/report.json": "348b62530cc1af8bafcfd8bc7980a81167311c7e364685f79172572c51db46a0"
+    }
+  },
+  "audit": {
+    "result": "pass",
+    "theorem": "StockFors.results",
+    "baseline_scope": "pinned Mathlib and Lean only",
+    "protocol_revision": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+    "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "dependency_source_sha256": "be17111faf6715ab4840481e371d446a0e56dd9151b0bf88263709bca68227da",
+    "candidate_sha256": "12ca284f073cf29dea58dfb4634b320b65b0a4a4965d60c0d1b2a558f66a2c84",
+    "baseline_sha256": "225ae3627fba4754ef4d776d586d32674f5557660d632d4b6eeed0d882c5fdbb",
+    "baseline_declarations": 9844,
+    "reachable_declarations": 11958,
+    "untrusted_reachable_declarations": 2438,
+    "dependency_exports_trusted": [],
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "replay": {
+    "result": "pass",
+    "scope": "standalone six-kernel replay of an existing serialized proof",
+    "protocol_revision_for_cli": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+    "lean_release_archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+    "runner_sha256": "cb0731db19d8367b65e4bc2031dbe68e4d0d2a56cf8a387b282ef954c8b05688",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "selected_checkers": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ],
+    "binary_sha256": {
+      "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+      "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+      "leanchecker-paranoid": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+      "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "nanoda_bin": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+      "con-leche": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+      "con-ron": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+    },
+    "limits": {
+      "wall_seconds": 7200,
+      "virtual_address_space_bytes": 25769803776,
+      "cpu_affinity": [
+        4
+      ],
+      "log_bytes_per_stream": 32768,
+      "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+      "network": "private network namespace"
+    },
+    "checks": {
+      "leanchecker": {
+        "command": [
+          "/opt/lean/bin/leanchecker",
+          "--silent",
+          "--from-export",
+          "/input/proof.ndjson"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 166.711,
+        "stdout": {
+          "file": "leanchecker.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stderr": {
+          "file": "leanchecker.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "leanchecker-paranoid": {
+        "command": [
+          "/opt/lean/bin/leanchecker-paranoid",
+          "--silent",
+          "--from-export",
+          "/input/proof.ndjson"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 226.337,
+        "stdout": {
+          "file": "leanchecker-paranoid.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stderr": {
+          "file": "leanchecker-paranoid.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "lean4lean": {
+        "command": [
+          "/opt/lean/bin/lean4lean",
+          "--import",
+          "/input/proof.ndjson"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 200.147,
+        "stdout": {
+          "file": "lean4lean.stdout",
+          "bytes": 4416,
+          "sha256": "a44c6232c17af3baa8b04e5c03e03af1c3898d0faadb8dc6f016a82470b5d610"
+        },
+        "stderr": {
+          "file": "lean4lean.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "nanoda": {
+        "command": [
+          "/opt/lean/bin/nanoda_bin",
+          "/input/nanoda.json"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 195.728,
+        "stdout": {
+          "file": "nanoda.stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stderr": {
+          "file": "nanoda.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "con-leche": {
+        "command": [
+          "/opt/lean/bin/con-leche",
+          "--verified",
+          "--jobs=1",
+          "/input/proof.ndjson"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 307.255,
+        "stdout": {
+          "file": "con-leche.stdout",
+          "bytes": 52,
+          "sha256": "4e1a0596317007ea7b7b5a766346b336e10676125cf8b0c4a6912cf7aa669881"
+        },
+        "stderr": {
+          "file": "con-leche.stderr",
+          "bytes": 162,
+          "sha256": "6705e65c397918977c7d1da98d494d4c37d4cd44b9b890b467bd781ae3ed4f59"
+        }
+      },
+      "con-ron": {
+        "command": [
+          "/opt/lean/bin/con-ron",
+          "--verified",
+          "--jobs=1",
+          "/input/proof.ndjson"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 1561.942,
+        "stdout": {
+          "file": "con-ron.stdout",
+          "bytes": 50,
+          "sha256": "e320aa22d62461bbf28c9150d26d515e50674004fb470d33baaadf911a76eef3"
+        },
+        "stderr": {
+          "file": "con-ron.stderr",
+          "bytes": 160,
+          "sha256": "b765c67dc18be0dc15dcc90598f61f229ab4784e48fadf939807cea16858ae8c"
+        }
+      }
+    },
+    "source_sha256": "1ebecd7adabd665902a1ababf5a00874f94e5dd020b16fb4dd2596736b0944fe",
+    "candidate_bytes": 56942895,
+    "candidate_sha256": "12ca284f073cf29dea58dfb4634b320b65b0a4a4965d60c0d1b2a558f66a2c84",
+    "nanoda_config_sha256": "e89c73b8959bd61df06c1d3ac8093442da7e27d7233d0c198d982d63c381a206",
+    "toolchain_probe": {
+      "command": [
+        "/opt/lean/bin/lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.082,
+      "stdout": {
+        "file": "lean-version.stdout",
+        "bytes": 106,
+        "sha256": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2"
+      },
+      "stderr": {
+        "file": "lean-version.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "toolchain_id": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+  }
+}
