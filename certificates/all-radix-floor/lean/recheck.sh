@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 path, pin, output = sys.argv[1:]
 dependency = dict(id="pr-134-ce9a6d1de2a9-45c3ef4c8966", bundle_hash=pin, artifact_hash=pin, path=path)
-Path(output).write_text(json.dumps(dict(version=1, artifacts=[dependency])))
+Path(output).write_text(json.dumps(dict(version=1, artifacts=[dependency]), indent=2) + "\n")
 PY
 for name in single radix lower witness; do
   options=()
@@ -31,5 +31,5 @@ for name in single radix lower witness; do
     --policy "$track/.open-math/open-policy.json" --policy-hash "$policy" \
     --repository MuncleUscles/post-quantum-signatures --head "$(git -C "$track" rev-parse HEAD)" \
     --base "$(git -C "$research" rev-parse HEAD)" --protocol-commit "$revision" | \
-    python3 -c 'import json, sys; r=json.load(sys.stdin); print(r["result"], r.get("full_kernel", {}).get("checker_set"), flush=True); sys.exit(r["result"] != "pass")'
+    python3 -c 'import json, sys; r=json.load(sys.stdin); print(r["result"], r.get("full_kernel", {}).get("checker_set") or r, flush=True); sys.exit(r["result"] != "pass")'
 done
