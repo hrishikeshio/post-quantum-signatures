@@ -1,0 +1,157 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "base": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "8bc70f3cfa5bb33089b94b5af91b967154c10656ff0a85a1f377f34c4d03dfbe",
+  "artifact_hash": "8bc70f3cfa5bb33089b94b5af91b967154c10656ff0a85a1f377f34c4d03dfbe",
+  "assembly_hash": "4239ff69ea42cfc389f6e634a3243b4f6cde78369df1ce11d159da6a0355da72",
+  "proof_hash": "e039a8fbd003419111bfce8304ea6e588dac13b9a04b0aad4673d53735ee61f6",
+  "statement_hash": "0c3ffd36763348be8e99f1d94e34ed411207089046b385ebc67c3ef9fd66e5e9",
+  "proposition_hash": "e6624f48126fa8a7c5bf12aeae6ef6b2d56b99b3b7d88a5d3d700ede0d619c28",
+  "formal_statement": "theorem : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app Or (app (app (app Eq.{(succ 0)} Nat) #9) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16)))) (app (app (app Eq.{(succ 0)} Nat) #9) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20)))) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #9) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #9) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #9) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #9) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #10) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #11) #10)) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #12) #11) #10)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #11) (app Fin #13))) (lambda (forall (app Fin #11) (app Fin #13)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #12)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #12)) (app Fin.fintype #12))) (lambda (app Fin #12) (app (app Fin.val #14) (app #1 #0))))) #11))) (lambda (forall (app Fin #11) (app Fin #13)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #12)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #12)) (app Fin.fintype #12))) (lambda (app Fin #12) (app (app Fin.val #14) (app #1 #0))))) #11))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #11)) (lambda (app Fin #11) (app Fin #13))) (app instDecidableEqFin #11)) (app Fin.fintype #11)) (lambda (app Fin #11) (app Fin.fintype #13)))))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #15) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #14)) (app (app (app OfNat.ofNat.{0} Nat) 22) (app instOfNatNat 22)))) #10) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app (app (app SELF.PorsRadix.signer #18) #17) #16) #15) #14) #13) #12) #10)) (app (app (app OfNat.ofNat.{0} Nat) 10000000) (app instOfNatNat 10000000))) (forall (app (app (app (app LE.le.{0} Rat) Rat.instLE) (app (app (app (app SELF.PorsOrder.expectation #20) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #19) #18)) #17) #16)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) (app (app NPow.toPow.{0} Rat) (app (app Monoid.toNPow.{0} Rat) Rat.monoid)))) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Nat) #21) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16)))) (app (app instDecidableEqNat #21) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16)))) (app (app (app OfNat.ofNat.{0} Nat) 135191) (app instOfNatNat 135191))) (app (app (app OfNat.ofNat.{0} Nat) 153920) (app instOfNatNat 153920)))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app SELF.PorsRadix.bytes #20) #19) #18) #13) #15))) (app (app (app OfNat.ofNat.{0} Nat) 36117) (app instOfNatNat 36117)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 194) (app instOfNatNat 194))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app (app SELF.PorsRadix.verifier #20) #19) #18) #13) #16) #15) #14)) #13)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5))) #17))) (app (app (app OfNat.ofNat.{0} Nat) 26) (app instOfNatNat 26))))))))))))))))))))))))))))\ndef SELF.PorsOrder.expectation : (forall Nat (forall Nat (forall Nat (forall Nat Rat)))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (let Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #1) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #0)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app SELF.PorsMonotone.average (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) #3))) (lambda Nat (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose (app (app (app (app Min.min.{0} Nat) instMinNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #3)) #1)) #3))))) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose #0) #2))))))))\ndef SELF.PorsMonotone.average : (forall Nat (forall Rat (forall (forall Nat Rat) Rat))) := (lambda Nat (lambda Rat (lambda (forall Nat Rat) (app (app (app (app (app Finset.sum.{0,0} Nat) Rat) Rat.addCommMonoid) (app Finset.range (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app SELF.PorsMonotone.mass #3) #0) #2)) (app #1 #0)))))))\ndef SELF.PorsMonotone.mass : (forall Nat (forall Nat (forall Rat Rat))) := (lambda Nat (lambda Nat (lambda Rat (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose #2) #1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) #0) #1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Rat) Rat) Rat) (app (app instHSub.{0} Rat) Rat.instSub)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) #0)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) #1))))))\ndef SELF.PorsRadix.bytes : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 32) (app instOfNatNat 32))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #2) #1)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #4) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) #3)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16)))) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))))))))))\ndef SELF.PorsRadix.layer : (forall Nat (forall Nat (forall Nat (Sort (succ 0))))) := (lambda Nat (lambda Nat (lambda Nat (app (app Subtype.{(succ 0)} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))))))\ndef SELF.PorsRadix.signer : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat)))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #7) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #6)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #2) #3)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.PorsRadix.attempts #3) #2) #1)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #5) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4)))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #0))))))))))\ndef SELF.PorsRadix.attempts : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #2) #1)) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3))))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3)))))))))\ndef SELF.PorsRadix.verifier : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) #4)) #3)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #1)) #0)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2)))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) #5)))))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOrder",
+          "expectation"
+        ],
+        "type": "15def769433f366761ee6c6485f20e814dcb2492fd2ef1f2c702c14493da0157",
+        "value": "261fd924c966bf0e43f343029b1c34907d4e0f14571cb638d6a9f220f10da9d6"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsMonotone",
+          "average"
+        ],
+        "type": "bdaf8fb898f7bcb10960755c87c037a77852e439f77cd14aa5fc5edaacb419e3",
+        "value": "235cea9a6694f2f78bef1105b30a1a4513b95656d0106d60e7f78d0452f37abd"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsMonotone",
+          "mass"
+        ],
+        "type": "bcb3c6bc8efccfd10959ffd808ca0081f5d25087776d0ba5c66527c159c3d75c",
+        "value": "ced41214ea591dc101d4c6f3246756500061043fabbb93676b6fb04cc6901545"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "bytes"
+        ],
+        "type": "f70d385ac8ff021afb7c6962be2c99612eb7013a46d3ae0155b3392f8d335107",
+        "value": "8ce2b6d911645ceab9208909a59a4a319c4fb15687d398008a872130cb475b71"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "layer"
+        ],
+        "type": "858d1f2697d1644a4fc7540dff7d5a6b2a290b6e6c1145ed722ac384b1975f1d",
+        "value": "9c8fa75a15b8004962bfc94cc9c613836932b38499a8fca0e588be90bdf3de2a"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "signer"
+        ],
+        "type": "d42e2af479b37d9ca13288cdafe4077c3f4019f51097b5e7d51951e49914e9f4",
+        "value": "55177f9c39d33a9373caf9c7a8698757fd0de80ce86a488f482a1fa92dd30b00"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "attempts"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "17fda071d6366ccb7574ec7ab037cbd0a9f3b79e062859633f775971808f342c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "verifier"
+        ],
+        "type": "efce97b5c9eca82f9f16d00b4d3e89fe9277af5394523fe6e422c10d7f0fd8fa",
+        "value": "5ca4a372157172d5a288f4510529ece25585fc90ba9c56717057228e2868a1af"
+      }
+    ],
+    "levelParams": [],
+    "type": "d873d00cfd773b2857f6fe79be415579a497e116c1baf8fc14edd95c1a498740",
+    "version": 1
+  },
+  "theorem": "B_8bc70f3cfa5bb33089b94b5af91b967154c10656ff0a85a1f377f34c4d03dfbe.PorsGas.lower",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_8bc70f3cfa5bb33089b94b5af91b967154c10656ff0a85a1f377f34c4d03dfbe.PorsGas.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "b104d6bfb547c55009a4bf77bda29c7c1e397df1de04c2a4822121e7c4895d78",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "5112dc3187ee188d8a49a7d6d9ce1caf65201c750bfe80cad376a8bdf9e977f0",
+    "baseline_hash": "52ca168c88daf97596b13d244f03f8f54b826af44f649fbd9e02ac071762c6bb",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

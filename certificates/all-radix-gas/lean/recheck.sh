@@ -9,8 +9,9 @@ policy=735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6
 test "$(git -C "$protocol" rev-parse HEAD)" = "$revision"
 export TRUSTED_LEAN_IMAGE
 TRUSTED_LEAN_IMAGE=${TRUSTED_LEAN_IMAGE:-$(docker image inspect open-math-full-lean --format '{{.Id}}')}
-for name in fors/witness fors/risk fors/terminal; do
-  python3 -B "$protocol/scripts/verify_full_lean.py" "$directory/$name.json" \
+for artifact in "$directory"/{fors,pors,headline}/*.json; do
+  case "$artifact" in *-report.json) continue ;; esac
+  python3 -B "$protocol/scripts/verify_full_lean.py" "$artifact" \
     --policy "$config/.open-math/open-policy.json" --policy-hash "$policy" \
     --head "$(git -C "$research" rev-parse HEAD)" --base "$(git -C "$research" rev-parse HEAD)" \
     --protocol-commit "$revision" --repository MuncleUscles/post-quantum-signatures |

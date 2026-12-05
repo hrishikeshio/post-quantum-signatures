@@ -1,0 +1,29 @@
+{
+  "result": "pass",
+  "scope": "standalone mathematical proof replay",
+  "theorem": "ForsGas.lower",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "con_leche_jobs": 1,
+  "source_sha256": "34cff83942729b09c8d5f70fe4a1c34e5f2077dc1b498a10b0b4ecdf98be1d97",
+  "export_sha256": "39d01924be3cad38b7ae6016d46571956360df8904639816e470b5495d202324",
+  "export_bytes": 40085094,
+  "baseline_sha256": "a084df59ada4931e5ffaa955c9eb74c551bd31d0e82f2e05f32a26f989ef4227",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable_declarations": 9435,
+  "kernels": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "elapsed_seconds": 428.1
+}

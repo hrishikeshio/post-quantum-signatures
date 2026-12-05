@@ -1,0 +1,361 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "base": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "9348b94b07351705e50d2ccc2efa6b7a6f33b23f3bf20a1c3d3dda99ad866c5c",
+  "artifact_hash": "9348b94b07351705e50d2ccc2efa6b7a6f33b23f3bf20a1c3d3dda99ad866c5c",
+  "assembly_hash": "7aa8296f41dca3ba696a0c0eb29715b3da35e76f698028f05474662c4615d0e6",
+  "proof_hash": "6671c85acf6aa1ff8c45717776da20886aa227cf7d7f89745a92164634603b4c",
+  "statement_hash": "4b3122a33ccfdffe9719542483173ad575f4add08efdd5de37774db676ef55f4",
+  "proposition_hash": "357e491f459a7de859e5688f5856801da19cfe05936111fa38406b470bcc830b",
+  "formal_statement": "theorem : (forall Bool (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app SELF.HeadContour.start #10) #9)) #8) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #6) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #9) #8)) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #10) #9) #8)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #9) (app Fin #11))) (lambda (forall (app Fin #9) (app Fin #11)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #10)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #10)) (app Fin.fintype #10))) (lambda (app Fin #10) (app (app Fin.val #12) (app #1 #0))))) #9))) (lambda (forall (app Fin #9) (app Fin #11)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #10)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #10)) (app Fin.fintype #10))) (lambda (app Fin #10) (app (app Fin.val #12) (app #1 #0))))) #9))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #9)) (lambda (app Fin #9) (app Fin #11))) (app instDecidableEqFin #9)) (app Fin.fintype #9)) (lambda (app Fin #9) (app Fin.fintype #11)))))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app (app (app SELF.PorsRadix.signer #17) #16) #15) #14) #11) #10) #9) #12)) (app (app (app OfNat.ofNat.{0} Nat) 10000000) (app instOfNatNat 10000000))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app (app SELF.PorsRadix.verifier #18) #17) #16) #14) #12) #11) #10)) (app (app (app OfNat.ofNat.{0} Nat) 450) (app instOfNatNat 450))) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app SELF.HeadContour.lowPrice (app (app (app (app (app SELF.HeadContour.size #19) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #19) #18)) #17) #15) #12)) (app (app (app (app (app (app (app SELF.PorsRadix.verifier #19) #18) #17) #15) #13) #12) #11))) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #20) Bool.true)) (app (app instDecidableEqBool #20) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 147693) (app instOfNatNat 147693))) (app (app (app OfNat.ofNat.{0} Nat) 127520) (app instOfNatNat 127520)))) (app (app Or (app (app (app SELF.HeadContour.covers (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #21) Bool.true)) (app (app instDecidableEqBool #21) Bool.true)) SELF.HeadContour.boxes20) SELF.HeadContour.boxes16)) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #21) Bool.true)) (app (app instDecidableEqBool #21) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 47) (app instOfNatNat 47))) (app (app (app OfNat.ofNat.{0} Nat) 23) (app instOfNatNat 23)))) (app (app (app (app SELF.HeadContour.Pt.mk (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #20) #19)) #18) #17) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (app (app Exists.{(succ 0)} Nat) (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #0) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #22) Bool.true)) (app (app instDecidableEqBool #22) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 48) (app instOfNatNat 48))) (app (app (app OfNat.ofNat.{0} Nat) 17) (app instOfNatNat 17))))) (app (app (app (app (app (app (app (app (app (app SELF.HeadContour.covered (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #22) Bool.true)) (app (app instDecidableEqBool #22) Bool.true)) SELF.HeadContour.rows20) SELF.HeadContour.rows16)) #0) #21) #20) #19) #18) #17) #15) #14) #13)))))))))))))))))))))))))))\nctor SELF.HeadContour.Pt.mk : (forall Nat (forall Nat (forall Nat (forall Nat SELF.HeadContour.Pt)))) [{\"cidx\":0,\"induct\":[\"SELF\",\"HeadContour\",\"Pt\"],\"isUnsafe\":false,\"kind\":\"ctor\",\"numFields\":4,\"numParams\":0}]\ninduct SELF.HeadContour.Pt : (Sort (succ 0)) [{\"all\":[[\"SELF\",\"HeadContour\",\"Pt\"]],\"ctors\":[[\"SELF\",\"HeadContour\",\"Pt\",\"mk\"]],\"isRec\":false,\"isReflexive\":false,\"isUnsafe\":false,\"kind\":\"induct\",\"numIndices\":0,\"numNested\":0,\"numParams\":0}]\ndef SELF.HeadContour.boxes16 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 650820772323147432756839344638861187609325187630713352525277262679186742713476115445597337876633664315646473853162668276694848863718002810734541804299861724181765625199610272057101545600248220) (app instOfNatNat 650820772323147432756839344638861187609325187630713352525277262679186742713476115445597337876633664315646473853162668276694848863718002810734541804299861724181765625199610272057101545600248220))\ndef SELF.HeadContour.boxes20 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 12667246861996644744238786344704499503267187244576814566194305616011768415331531794770528507966001833152573898754765634402772011867551351681494978763439835434298216635963195553947301352562840309135946809581408193421296115175358708899994050656917807793020437934395191331610511098106177773732807022771981193931742860886643505200738788869681895646177693537666360255906057416837272004364221441700897) (app instOfNatNat 12667246861996644744238786344704499503267187244576814566194305616011768415331531794770528507966001833152573898754765634402772011867551351681494978763439835434298216635963195553947301352562840309135946809581408193421296115175358708899994050656917807793020437934395191331610511098106177773732807022771981193931742860886643505200738788869681895646177693537666360255906057416837272004364221441700897))\ndef SELF.HeadContour.covered : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (Sort 0))))))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app And (app (app (app Eq.{(succ 0)} Nat) #7) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #6) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #5) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #4) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #1) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5)))) #2)) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #1)) #0)) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 6) (app instOfNatNat 6))))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7)))) #3)) (app (app (app (app LE.le.{0} Nat) instLENat) #3) (app (app (app SELF.HeadContour.field #9) #8) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))))))))))))))))))))))\ndef SELF.HeadContour.covers : (forall Nat (forall Nat (forall SELF.HeadContour.Pt (Sort 0)))) := (lambda Nat (lambda Nat (lambda SELF.HeadContour.Pt (app (app Exists.{(succ 0)} Nat) (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #0) #2)) (app (app SELF.HeadContour.dom #1) (app (app SELF.HeadContour.point #3) #0))))))))\ndef SELF.HeadContour.dom : (forall SELF.HeadContour.Pt (forall SELF.HeadContour.Pt (Sort 0))) := (lambda SELF.HeadContour.Pt (lambda SELF.HeadContour.Pt (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.HeadContour.Pt.h #1)) (app SELF.HeadContour.Pt.h #0))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.HeadContour.Pt.k #1)) (app SELF.HeadContour.Pt.k #0))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.HeadContour.Pt.a #1)) (app SELF.HeadContour.Pt.a #0))) (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.HeadContour.Pt.z #1)) (app SELF.HeadContour.Pt.z #0)))))))\ndef SELF.HeadContour.Pt.a : (forall SELF.HeadContour.Pt Nat) := (lambda SELF.HeadContour.Pt (proj SELF.HeadContour.Pt 2 #0))\ndef SELF.HeadContour.Pt.h : (forall SELF.HeadContour.Pt Nat) := (lambda SELF.HeadContour.Pt (proj SELF.HeadContour.Pt 0 #0))\ndef SELF.HeadContour.Pt.k : (forall SELF.HeadContour.Pt Nat) := (lambda SELF.HeadContour.Pt (proj SELF.HeadContour.Pt 1 #0))\ndef SELF.HeadContour.Pt.z : (forall SELF.HeadContour.Pt Nat) := (lambda SELF.HeadContour.Pt (proj SELF.HeadContour.Pt 3 #0))\ndef SELF.HeadContour.field : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #2) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) #1)) #0)))) (app (app (app OfNat.ofNat.{0} Nat) 256) (app instOfNatNat 256))))))\ndef SELF.HeadContour.lowPrice : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app Max.max.{0} Nat) Nat.instMax) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 40) (app instOfNatNat 40))) #1)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) #1)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 36117580) (app instOfNatNat 36117580))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 194204) (app instOfNatNat 194204))) #0))) (app (app (app OfNat.ofNat.{0} Nat) 499) (app instOfNatNat 499)))) (app (app (app OfNat.ofNat.{0} Nat) 1000) (app instOfNatNat 1000)))))))\ndef SELF.HeadContour.point : (forall Nat (forall Nat SELF.HeadContour.Pt)) := (lambda Nat (lambda Nat (app (app (app (app SELF.HeadContour.Pt.mk (app (app (app SELF.HeadContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (app (app (app SELF.HeadContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.HeadContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2)))) (app (app (app SELF.HeadContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))))))\ndef SELF.HeadContour.coord : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #2) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) #1)) #0)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))))\ndef SELF.HeadContour.rows16 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 129144743271876225268340950532395554275797714192159597848882700190074947339267823502424992764961664981654337131202289195180952582121316374371367668232269767616480353612198859026812202489459529775094976711807308474146379573582752257014079145354239703342335926431123937362759962314000573097994526944413892898456103829491747340748354947253134703110685882100534609692921345) (app instOfNatNat 129144743271876225268340950532395554275797714192159597848882700190074947339267823502424992764961664981654337131202289195180952582121316374371367668232269767616480353612198859026812202489459529775094976711807308474146379573582752257014079145354239703342335926431123937362759962314000573097994526944413892898456103829491747340748354947253134703110685882100534609692921345))\ndef SELF.HeadContour.rows20 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 81685713925893704190424245944103451778431380334890791487121197528199761443697714824123737270937070009265653678254130107100894896833632619947383322822115574982024463531115918772128608219648631119139505326809247579791065553189753192214176536823032743617647334273009158325663351627563477014456044945792416605807610031673567994083639200075582291183886506400342343866654102308368084621391729357777534739846949623351594087849783254385150888298210296524928211493310683605730840021570023811326264393204684317874632796408708353275468540397378688130504564860407561411729066275757284215627611387009681658909999858458233353503361260012238565103392613889945015142999510383940839186413588065980955868458189572490007936582357282192884870375786626597250682150294147388323249381031586983878067479216556961352831841178311945948485289500119181247284495139748330019553125121956785022031630119650946342367566673057872661370066991328311024000068140180987167485124190908509508681874193379138004883292134741951711926817699558442057679992326785660501197498100484866) (app instOfNatNat 81685713925893704190424245944103451778431380334890791487121197528199761443697714824123737270937070009265653678254130107100894896833632619947383322822115574982024463531115918772128608219648631119139505326809247579791065553189753192214176536823032743617647334273009158325663351627563477014456044945792416605807610031673567994083639200075582291183886506400342343866654102308368084621391729357777534739846949623351594087849783254385150888298210296524928211493310683605730840021570023811326264393204684317874632796408708353275468540397378688130504564860407561411729066275757284215627611387009681658909999858458233353503361260012238565103392613889945015142999510383940839186413588065980955868458189572490007936582357282192884870375786626597250682150294147388323249381031586983878067479216556961352831841178311945948485289500119181247284495139748330019553125121956785022031630119650946342367566673057872661370066991328311024000068140180987167485124190908509508681874193379138004883292134741951711926817699558442057679992326785660501197498100484866))\ndef SELF.HeadContour.size : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 32) (app instOfNatNat 32))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) #4))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #3) #2)) #1)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #4) #0)))))))))\ndef SELF.HeadContour.start : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #1) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #0)) (app (app (app OfNat.ofNat.{0} Nat) 22) (app instOfNatNat 22)))))\ndef SELF.PorsRadix.layer : (forall Nat (forall Nat (forall Nat (Sort (succ 0))))) := (lambda Nat (lambda Nat (lambda Nat (app (app Subtype.{(succ 0)} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))))))\ndef SELF.PorsRadix.signer : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat)))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #7) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #6)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #2) #3)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.PorsRadix.attempts #3) #2) #1)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #5) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4)))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #0))))))))))\ndef SELF.PorsRadix.attempts : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #2) #1)) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3))))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3)))))))))\ndef SELF.PorsRadix.verifier : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) #4)) #3)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #1)) #0)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2)))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) #5)))))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "datatype": {
+          "cidx": 0,
+          "induct": [
+            "SELF",
+            "HeadContour",
+            "Pt"
+          ],
+          "isUnsafe": false,
+          "kind": "ctor",
+          "numFields": 4,
+          "numParams": 0
+        },
+        "kind": "ctor",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "Pt",
+          "mk"
+        ],
+        "type": "38900dadba58da423e3a0599f5d051a07abc55d29f4faca3f892dfc3bb4d7f88"
+      },
+      {
+        "datatype": {
+          "all": [
+            [
+              "SELF",
+              "HeadContour",
+              "Pt"
+            ]
+          ],
+          "ctors": [
+            [
+              "SELF",
+              "HeadContour",
+              "Pt",
+              "mk"
+            ]
+          ],
+          "isRec": false,
+          "isReflexive": false,
+          "isUnsafe": false,
+          "kind": "induct",
+          "numIndices": 0,
+          "numNested": 0,
+          "numParams": 0
+        },
+        "kind": "induct",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "Pt"
+        ],
+        "type": "733e2514046449c42d66e7059d7c0a5fb207a617be198f02230a265f24f85a7c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "boxes16"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "bc3e90a780d7eefd2230176e5819a16809836e27848e858e4c8fce4efc580a17"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "boxes20"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "801b45a45c54332828ab42f2805cdeeeca26513484bb67a21b0ef085c8748d0b"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "covered"
+        ],
+        "type": "ca9019392c6402c38d4d774afc9aab2c1eec0f4c1aa7f722ce216f7f4f7e7026",
+        "value": "a234f270f7749112e0464069b30e8237e43474a2c49631ee157e827d9d7a55fa"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "covers"
+        ],
+        "type": "5d63e00374a242acd554d660279591bc73ae57ac8a2962a0839395e768604169",
+        "value": "032fec064258a4470f20eb457f82d2b4d566eed1b4be11e6149885a3371c7df8"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "dom"
+        ],
+        "type": "7e7965c1872843e5421a08fd7e9481253b50f68d57d600f86625b8b89f59fea1",
+        "value": "6f74adb960faeb7c0feabcae27b005f0372a98b25fb2dbe3bba0dfb046f61957"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "Pt",
+          "a"
+        ],
+        "type": "796108c4dd9200934e4c1bedcde464ac47e8985df5dde1d8dddbb9939c77c380",
+        "value": "a3670f9bd5be0d5f77ab6612a60260862f108858af9c8eb0714521a01a09bd27"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "Pt",
+          "h"
+        ],
+        "type": "796108c4dd9200934e4c1bedcde464ac47e8985df5dde1d8dddbb9939c77c380",
+        "value": "447e96f7047fd374e69884666112a6a14ec9a1e60e79513334fc17be79556fc1"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "Pt",
+          "k"
+        ],
+        "type": "796108c4dd9200934e4c1bedcde464ac47e8985df5dde1d8dddbb9939c77c380",
+        "value": "596cb36a93364a03ad86beda1474cd465e283fd571edc9eaca925bc3323fffa8"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "Pt",
+          "z"
+        ],
+        "type": "796108c4dd9200934e4c1bedcde464ac47e8985df5dde1d8dddbb9939c77c380",
+        "value": "be8f80234ccf3bcb1d5660d4d34cafd3ff642a09f0e948c0f7bbc7092a0dc335"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "field"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "aaa3c2425ef894a66a451cf7ed881d7e7448e141ed80bcc95f86fa0e5f94920d"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "lowPrice"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "8ba6230a69445bed3556c2cf9a440b9bfbba6f4b174570298bf6f0f92086dfa2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "point"
+        ],
+        "type": "aead82802f955c371f5c7146eb09fcbf1282f41d012960eeab3efd8044274748",
+        "value": "f85165354fd1062aa1cb12af37ce8ea0b82e609ed088a2765053ad70d68b85ae"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "coord"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "acf376954dc6f427e5ea0d45c506ac9be2b6517844baa14784bf550c8994f956"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "rows16"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "441e41b16b0e4008a2445e025464d37a0d19a9e13023cfa68dfed47e7b2744f0"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "rows20"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "105644b96c07f2d94cdcae722ba6f915b9cd889f63c365fe98f81d44f659eeef"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "size"
+        ],
+        "type": "f70d385ac8ff021afb7c6962be2c99612eb7013a46d3ae0155b3392f8d335107",
+        "value": "665872df300173dcf9528acd9382cc3d3cfc32c6fff480a14e4f03a66931a50c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadContour",
+          "start"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "a532b8fa2347b55118a96ef9bac59d5eb7a425f90cac978a76db3e9874fce371"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "layer"
+        ],
+        "type": "858d1f2697d1644a4fc7540dff7d5a6b2a290b6e6c1145ed722ac384b1975f1d",
+        "value": "9c8fa75a15b8004962bfc94cc9c613836932b38499a8fca0e588be90bdf3de2a"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "signer"
+        ],
+        "type": "d42e2af479b37d9ca13288cdafe4077c3f4019f51097b5e7d51951e49914e9f4",
+        "value": "55177f9c39d33a9373caf9c7a8698757fd0de80ce86a488f482a1fa92dd30b00"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "attempts"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "17fda071d6366ccb7574ec7ab037cbd0a9f3b79e062859633f775971808f342c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "verifier"
+        ],
+        "type": "efce97b5c9eca82f9f16d00b4d3e89fe9277af5394523fe6e422c10d7f0fd8fa",
+        "value": "5ca4a372157172d5a288f4510529ece25585fc90ba9c56717057228e2868a1af"
+      }
+    ],
+    "levelParams": [],
+    "type": "936e4fa27d84887dffb7bf9db6ca7a825797f1af4cfab598eee16041049abeea",
+    "version": 1
+  },
+  "theorem": "B_9348b94b07351705e50d2ccc2efa6b7a6f33b23f3bf20a1c3d3dda99ad866c5c.HeadContour.geometry",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_9348b94b07351705e50d2ccc2efa6b7a6f33b23f3bf20a1c3d3dda99ad866c5c.HeadContour.geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "6df91d5e72c1ee7fd05bcfa0fc3bd3f7c5a18f6d6131ef1c027c6f44d6852613",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "02ea959d08f5e9ab1416ca9944196d1dee553319cbd110ca71b026afbf8cc635",
+    "baseline_hash": "f330d60bccc12303555318f7f0b29f802aca60c176829edd763be153a8d819db",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

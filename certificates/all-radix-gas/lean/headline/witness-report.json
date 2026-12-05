@@ -1,0 +1,234 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "base": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "f3842b24afdda2a7044f394fd645c086a42cbc3c09515fc3ba49cfa45292d02c",
+  "artifact_hash": "f3842b24afdda2a7044f394fd645c086a42cbc3c09515fc3ba49cfa45292d02c",
+  "assembly_hash": "f94e0a6d19eab9b90ddae8859b2b915bad028b8b39a297308266677ec7545339",
+  "proof_hash": "8df60f8e2be4bfd16cee27ea0b125e66687d1d1e4796ccc6b01d61291c239ca2",
+  "statement_hash": "0033d08a494da90d8a4d042bfc54506b3d6d41e162dd331400fba670bb9d0af9",
+  "proposition_hash": "42a00d40e7fcea2bf798d693ebb130cda87ec8b5a5da665c483df48ca672ef53",
+  "formal_statement": "theorem : (app (app And (app (app (app (app (app (app (app (app (app (app (app (app (app SELF.GasWitness.pors (app (app (app OfNat.ofNat.{0} Nat) 65536) (app instOfNatNat 65536))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 14) (app instOfNatNat 14))) (app (app (app OfNat.ofNat.{0} Nat) 17) (app instOfNatNat 17))) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5))) (app (app (app OfNat.ofNat.{0} Nat) 56) (app instOfNatNat 56))) (app (app (app OfNat.ofNat.{0} Nat) 160) (app instOfNatNat 160))) (app (app (app OfNat.ofNat.{0} Nat) 118) (app instOfNatNat 118))) (app (app (app OfNat.ofNat.{0} Nat) 3188) (app instOfNatNat 3188))) (app (app (app OfNat.ofNat.{0} Nat) 208) (app instOfNatNat 208))) (app (app (app OfNat.ofNat.{0} Nat) 9980271) (app instOfNatNat 9980271))) (app (app (app OfNat.ofNat.{0} Nat) 127520) (app instOfNatNat 127520))) (app (app (app OfNat.ofNat.{0} Nat) 175877) (app instOfNatNat 175877)))) (app (app (app (app (app (app (app (app (app (app (app (app (app SELF.GasWitness.pors (app (app (app OfNat.ofNat.{0} Nat) 1048576) (app instOfNatNat 1048576))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 13) (app instOfNatNat 13))) (app (app (app OfNat.ofNat.{0} Nat) 14) (app instOfNatNat 14))) (app (app (app OfNat.ofNat.{0} Nat) 6) (app instOfNatNat 6))) (app (app (app OfNat.ofNat.{0} Nat) 50) (app instOfNatNat 50))) (app (app (app OfNat.ofNat.{0} Nat) 180) (app instOfNatNat 180))) (app (app (app OfNat.ofNat.{0} Nat) 92) (app instOfNatNat 92))) (app (app (app OfNat.ofNat.{0} Nat) 3672) (app instOfNatNat 3672))) (app (app (app OfNat.ofNat.{0} Nat) 272) (app instOfNatNat 272))) (app (app (app OfNat.ofNat.{0} Nat) 8717353) (app instOfNatNat 8717353))) (app (app (app OfNat.ofNat.{0} Nat) 147693) (app instOfNatNat 147693))) (app (app (app OfNat.ofNat.{0} Nat) 188088) (app instOfNatNat 188088))))\ndef SELF.GasWitness.pors : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (Sort 0)))))))))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (let Nat (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9)) (let Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #10)) (let Nat (app (app (app SELF.GasWitness.words #10) #9) #8) (let (forall Nat Nat) (app SELF.GasWitness.authentication #12) (let Rat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #15) #14))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #13) #12))) (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #2)) (app (app And (app (app (app (app (app (app (app (app (app SELF.GasWitness.checkedAt #1) #16) #15) #4) #14) #13) #12) #2) #10)) (app (app And (app (app (app (app LE.le.{0} Rat) Rat.instLE) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app SELF.PorsMonotone.average #17) #0) (lambda Nat (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose (app (app (app (app Min.min.{0} Nat) instMinNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #5)) #4)) #5))))) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose #3) #4)))) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) (app (app NPow.toPow.{0} Rat) (app (app Monoid.toNPow.{0} Rat) Rat.monoid)))) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #9) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 32) (app instOfNatNat 32))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #4) #10)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #16) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #12) #15))))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #8) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) #4)) #10)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #16) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #13) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #12)) #11)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2)))) #15))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #7) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app SELF.GasWitness.hyper #16) #15) #13) #12) #2)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) #3)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app SELF.GasWitness.ceiling (app (app Nat.choose #3) #4)) (app #1 #10)))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #6) (app (app SELF.GasWitness.printedGas #9) #8))) (app (app (app Eq.{(succ 0)} Nat) #5) (app (app SELF.GasWitness.gas #9) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #8) #10)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #14) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4)))))) (app (app (app OfNat.ofNat.{0} Nat) 26) (app instOfNatNat 26)))))))))))))))))))))))))))))))\ndef SELF.GasWitness.authentication : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (let (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (app SELF.GasWitness.perfectChoices #1) (let (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (app (app SELF.GasWitness.mergeChoices #0) #0) (app (app List.length.{0} (app (app Prod.{0,0} Nat) Nat)) (app (app (app List.filter.{0} (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app Decidable.decide (app (app And (app (app (app Eq.{(succ 0)} Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9)))) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) #3))) (app (app (app (app instDecidableAnd (app (app (app Eq.{(succ 0)} Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9)))) (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) #3)) (app (app instDecidableEqNat (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9)))) (app (app Nat.decLe (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) #3))))) (app (app SELF.GasWitness.mergeChoices (app (app SELF.GasWitness.mergeChoices (app (app SELF.GasWitness.mergeChoices #0) #1)) #0)) (app (app SELF.GasWitness.mergeChoices #0) #0))))))))\ndef SELF.GasWitness.ceiling : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #1) #0)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #0)))\ndef SELF.GasWitness.checkedAt : (forall (forall Nat Nat) (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (Sort 0)))))))))) := (lambda (forall Nat Nat) (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (let Nat (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #5) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #4)) (app (app (app OfNat.ofNat.{0} Nat) 22) (app instOfNatNat 22))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) #0) #1)) (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #1) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) (app (app (app OfNat.ofNat.{0} Nat) 19) (app instOfNatNat 19))))) (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) (app #9 #0))) (app (app And (app (app (app (app (app (app (app (app SELF.GasWitness.qualifies #8) #7) #6) #5) #4) #3) #2) (app #9 #1))) (forall Nat (forall (app (app (app (app LE.le.{0} Nat) instLENat) #1) #0) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) #1) #3) (app Not (app (app (app (app (app (app (app (app SELF.GasWitness.qualifies #11) #10) #9) #8) #7) #6) #5) (app #12 #2))))))))))))))))))))\ndef SELF.GasWitness.gas : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app Max.max.{0} Nat) Nat.instMax) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 40) (app instOfNatNat 40))) #1)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) #1)) (app (app SELF.GasWitness.nearestEven (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 361175811518324500) (app instOfNatNat 361175811518324500))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 1942041884816754) (app instOfNatNat 1942041884816754))) #0))) (app (app (app OfNat.ofNat.{0} Nat) 10000000000000) (app instOfNatNat 10000000000000)))))))\ndef SELF.GasWitness.hyper : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #4) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #3)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #1) #2)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app SELF.GasWitness.ceiling (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #2) #1)) #0))))))))\ndef SELF.GasWitness.mergeChoices : (forall (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (forall (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) := (lambda (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (lambda (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (app (app (app (app (app (app HAppend.hAppend.{0,0,0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app (app instHAppendOfAppend.{0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.instAppend.{0} (app (app Prod.{0,0} Nat) Nat)))) (app (app (app (app (app (app HAppend.hAppend.{0,0,0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app (app instHAppendOfAppend.{0} (app List.{0} (app (app Prod.{0,0} Nat) Nat))) (app List.instAppend.{0} (app (app Prod.{0,0} Nat) Nat)))) (app (app (app (app List.map.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) #1)) (app (app (app (app List.map.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app Prod.fst.{0,0} Nat) Nat) #0)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.snd.{0,0} Nat) Nat) #0)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) #0))) (app (app (app (app List.flatMap.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app List.map.{0,0} (app (app Prod.{0,0} Nat) Nat)) (app (app Prod.{0,0} Nat) Nat)) (lambda (app (app Prod.{0,0} Nat) Nat) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.fst.{0,0} Nat) Nat) #1)) (app (app (app Prod.fst.{0,0} Nat) Nat) #0))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app Prod.snd.{0,0} Nat) Nat) #1)) (app (app (app Prod.snd.{0,0} Nat) Nat) #0))))) #1))) #1))))\ndef SELF.GasWitness.nearestEven : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #1)) #0)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #1) #0)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #0))))\ndef SELF.GasWitness.perfectChoices : (forall Nat (app List.{0} (app (app Prod.{0,0} Nat) Nat))) := (lambda Nat (app (app (app (app Nat.rec.{(succ 0)} (lambda Nat (app List.{0} (app (app Prod.{0,0} Nat) Nat)))) (app (app (app List.cons.{0} (app (app Prod.{0,0} Nat) Nat)) (app (app (app (app Prod.mk.{0,0} Nat) Nat) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (app List.nil.{0} (app (app Prod.{0,0} Nat) Nat)))) (lambda Nat (lambda (app List.{0} (app (app Prod.{0,0} Nat) Nat)) (app (app SELF.GasWitness.mergeChoices #0) #0)))) #0))\ndef SELF.GasWitness.printedGas : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app Max.max.{0} Nat) Nat.instMax) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 40) (app instOfNatNat 40))) #1)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) #1)) (app (app SELF.GasWitness.nearestEven (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 36117580) (app instOfNatNat 36117580))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 194204) (app instOfNatNat 194204))) #0))) (app (app (app OfNat.ofNat.{0} Nat) 1000) (app instOfNatNat 1000)))))))\ndef SELF.GasWitness.qualifies : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (Sort 0))))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (let Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #5) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4)) (let Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 42) (app instOfNatNat 42))) (app (app (app (app (app SELF.GasWitness.hyper #8) #7) #4) #3) #2))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app SELF.GasWitness.th #3)) (app (app (app OfNat.ofNat.{0} Nat) 42) (app instOfNatNat 42)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #8) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #7)))) (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #2)) (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 100) (app instOfNatNat 100))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 42) (app instOfNatNat 42))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) #1)) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 96) (app instOfNatNat 96))) (app (app SELF.GasWitness.ceiling (app (app Nat.choose #1) #7)) #2))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 111) (app instOfNatNat 111))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 42) (app instOfNatNat 42))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #7) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #6))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app SELF.GasWitness.th (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #7) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 96) (app instOfNatNat 96))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #6))))))))))))))))\ndef SELF.GasWitness.th : (forall Nat Nat) := (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 30) (app instOfNatNat 30))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 6) (app instOfNatNat 6))) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 28) (app instOfNatNat 28))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) #0))) (app (app (app OfNat.ofNat.{0} Nat) 31) (app instOfNatNat 31)))) (app (app (app OfNat.ofNat.{0} Nat) 32) (app instOfNatNat 32))))))\ndef SELF.GasWitness.words : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app Fintype.card.{0} (app (app Subtype.{(succ 0)} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1)))) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3))))))))\ndef SELF.PorsMonotone.average : (forall Nat (forall Rat (forall (forall Nat Rat) Rat))) := (lambda Nat (lambda Rat (lambda (forall Nat Rat) (app (app (app (app (app Finset.sum.{0,0} Nat) Rat) Rat.addCommMonoid) (app Finset.range (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app SELF.PorsMonotone.mass #3) #0) #2)) (app #1 #0)))))))\ndef SELF.PorsMonotone.mass : (forall Nat (forall Nat (forall Rat Rat))) := (lambda Nat (lambda Nat (lambda Rat (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose #2) #1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) #0) #1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Rat) Rat) Rat) (app (app instHSub.{0} Rat) Rat.instSub)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) #0)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) #1))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "pors"
+        ],
+        "type": "fec7d743d1f1acbe919613c31bcf825ff4e422111cba95cdbe87fd4ccf8ccf7f",
+        "value": "26a5d3163f8b56a2ae4f0378953823bc016d5551e0a38aad48a71c62f3be3043"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "authentication"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "3bc063796c354bfa37b2eb5edabd52c7016bfaa10aa628768b01338a04f990f2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "ceiling"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "616777c8fcb7ece85fb95bcc435cf1d119a4de8eca70e13a6b16553daec3658e"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "checkedAt"
+        ],
+        "type": "32c182133e98f79e8a4524a56cba9190be108922b647d473a34aef6bcca87426",
+        "value": "de6d308a13223d08e5644b174e70032be42657c199c6aa8cb895521a3ee9c464"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "gas"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "0d22da98338cd4d3c39da22ca5f328ec2ac65a7a892e06903b37ad6f130d9528"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "hyper"
+        ],
+        "type": "f70d385ac8ff021afb7c6962be2c99612eb7013a46d3ae0155b3392f8d335107",
+        "value": "e36784cecbd101120457d4fd6f1b0575498c50672c472891afaaaca54a3bd3ba"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "mergeChoices"
+        ],
+        "type": "5b17ec373f0143612b3c3bef9d471064604f7d15b227a469fb3ebf21b40e2282",
+        "value": "51c3fdf31390361f8afb500703773675bf85e772432a1c0a38617b82d44e04b1"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "nearestEven"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "1fe94050d199bb19752ced03191acbd32d8e0b62212ec610bd3c7358daf87fc5"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "perfectChoices"
+        ],
+        "type": "a57098264c07ba14c0b4e1a9661da4887cee63ebd626c6ac4c87cf880986bf12",
+        "value": "f1348bcdaa8ad4555820997417b2b85876129d5e3a827492e9b6c4726d431b7b"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "printedGas"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "799f5db1faae3a2c40e0b63b420e7c81c3e83883608ba9f09da1b3c9b04075f9"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "qualifies"
+        ],
+        "type": "2b9690d7e6dba28e93a92018a3bdb86346f56f34bcf8f24a785cff21997556c7",
+        "value": "749034a03941a675b6651d554046f022d1662a48ce0cb6bd3c81c75976011efb"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "th"
+        ],
+        "type": "802545a713491e704262af758fd86b3b491aeecd254960ff7ce8d3a0ecce7d72",
+        "value": "b3768083ebb567dd9d211e1de6df0a6bbfb2c619a410dd728f1a46c44eac6c56"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasWitness",
+          "words"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "d0ae0bd2c4f6a006c2c9ca2d2dc882d765e9da10cde4d0de23491192f42faa1e"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsMonotone",
+          "average"
+        ],
+        "type": "bdaf8fb898f7bcb10960755c87c037a77852e439f77cd14aa5fc5edaacb419e3",
+        "value": "235cea9a6694f2f78bef1105b30a1a4513b95656d0106d60e7f78d0452f37abd"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsMonotone",
+          "mass"
+        ],
+        "type": "bcb3c6bc8efccfd10959ffd808ca0081f5d25087776d0ba5c66527c159c3d75c",
+        "value": "ced41214ea591dc101d4c6f3246756500061043fabbb93676b6fb04cc6901545"
+      }
+    ],
+    "levelParams": [],
+    "type": "600f0c1011e2013b82a7e07901c78c0a48aec224fdd95c08f35e4394bb8c1f65",
+    "version": 1
+  },
+  "theorem": "B_f3842b24afdda2a7044f394fd645c086a42cbc3c09515fc3ba49cfa45292d02c.GasWitness.headline",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_f3842b24afdda2a7044f394fd645c086a42cbc3c09515fc3ba49cfa45292d02c.GasWitness.headline": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "b3a3ba74e0e3fa884bb3915d5ee48fada8aaef4c759450e653093c18b7160a3f",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "9fb9a8e242cc1fb5c5aa3fe4acad59f9680d01a5763467b8d03e209eaabee3d0",
+    "baseline_hash": "eb1d4e9bd9e0abc5577ba57b3122e6face09ee936985dcbb0431ef1cb79b5ed8",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

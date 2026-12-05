@@ -1,0 +1,29 @@
+{
+  "result": "pass",
+  "scope": "standalone mathematical proof replay",
+  "theorem": "GlobalGas.calibrated_minima",
+  "protocol": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "source_sha256": "6ae765a33d7ec32ff549fbd37d6216d42ce02b17b14cfe8371b0a9543b4ab6fd",
+  "export_sha256": "27388e3528e00998fc3c31634a52b73f32066763088b20d1e0034e9e85b88ef9",
+  "export_bytes": 45676113,
+  "baseline_sha256": "8c6a5621dc7f5af8abe3d8bfc8deb6e382ea5aaa2ace761891a1757f2a7c3290",
+  "con_leche_and_con_ron_memory_gib": 12,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable_declarations": 10062,
+  "kernels": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "elapsed_seconds": 408.6
+}

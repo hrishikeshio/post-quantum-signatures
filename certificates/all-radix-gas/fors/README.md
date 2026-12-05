@@ -47,6 +47,16 @@ For each remaining h,k,a, the exact binomial expectation before forced-zero grin
 
 For each remaining length and radix, deduct the fixed FORS work (k−1)(3·2^a−1)+1, the 2·2^z grinding hashes, and d[2^u(lw+2)−1] hypertree hashes. The remaining signer budget bounds the WOTS attempts per layer. As w increases, w^l grows and the remaining budget decreases. A failed bound using the uncapped composition count therefore excludes every larger radix. For each surviving radix, compute the first deficit e whose exact bounded-digit coefficient ν reaches the required count. Every smaller deficit that fails the uncapped composition bound can be skipped by binary search. The remaining deficits are visited in order. The first successful one yields the smallest H and simultaneously the smallest gas at that radix and length. No monotonicity of the exact digit coefficient is assumed.
 
+## Lean proof of the four calibrated lower bounds
+
+`ForsFloor.lean` proves `ForsGas.lower` for the four all-depth values in the first table. It uses the actual cardinality of fixed-sum radix words for signer work and the rational binomial expectation for security. The proof excludes every smaller gas value without assuming a verifier-hash ceiling. For each cost threshold, a finite comparison covers the entire natural-parameter space by insecure regions and residual signing cases. The extended model has 32 and 54 insecure region endpoints, with 4 and 14 residual signing rows. The fixed model has 35 and 55 endpoints, with 2 and 4 residual rows. A residual row constrains the WOTS length, minimum radix and maximum deficit. Unbounded composition counts and exact fixed-sum coefficients rule out every radix and target sum in those rows.
+
+On Linux, the following command replays the serialized theorem through the six pinned kernels using Docker with the `open-math-full-lean` image. The verifier checkout must be at `5c34c5d6d50e8e4da0932cbbf3d692315ea662f7`. The script checks this revision, enforces the 1,100-second time limit, and compares the exported declaration closure and axioms with the pinned Lean and Mathlib baseline. It sets one worker for con-leche’s verified declaration fold to limit memory use. The report records the worker count and content hashes for the source, proof export and baseline. [Pinned verifier](https://github.com/MuncleUscles/pnp.fun/tree/5c34c5d6d50e8e4da0932cbbf3d692315ea662f7)
+
+```sh
+python3 verify_floor.py /path/to/pnp.fun --source ForsFloor.lean --output ForsFloor-evidence.json
+```
+
 ## Prior work
 
 PASdeco reported 136,356 and 155,364 under z=a with additional target-layer and independent grinding restrictions, including ν≥2^112 and at most 2^18 WOTS attempts. With only the track's aggregate signer budget, the respective calibrated witnesses use 1,385,678 and 923,947 WOTS attempts. Their valid layers have 109 and 110 bits of cardinality. The prior report remains informative for its own restricted search. The two exact full-word byte minima in PR 137 optimize another objective. [PR 135](https://github.com/MuncleUscles/post-quantum-signatures/pull/135) · [PR 137](https://github.com/MuncleUscles/post-quantum-signatures/pull/137)

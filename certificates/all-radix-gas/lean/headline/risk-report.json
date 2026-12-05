@@ -1,0 +1,135 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "base": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "d6e71c9e146fc6c5725b23c6c8368b506c8772f99991be39dc776b4823285118",
+  "artifact_hash": "d6e71c9e146fc6c5725b23c6c8368b506c8772f99991be39dc776b4823285118",
+  "assembly_hash": "3360141de0139967637b875789b9d2ea20f958044fd400dd007052312d12a282",
+  "proof_hash": "85ba905fa9a66ab7c98b4c2e0b816f3c3558a0eb6512ead8b6aff7e905a0d7fa",
+  "statement_hash": "859b73ad4ff342954c8aabf7093cbecccd574bc804127cc23aa25e1a0586e4d3",
+  "proposition_hash": "34fae462907938552c78a8ef991bad57c3191b7f9ef9c2ca35ee13b97a0626fc",
+  "formal_statement": "theorem : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app Or (app (app And (app (app (app Eq.{(succ 0)} Nat) #6) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16)))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #5) SELF.HeadlineRisk.boxes16)) (app (app (app Eq.{(succ 0)} Nat) #4) (app (app (app OfNat.ofNat.{0} Nat) 23) (app instOfNatNat 23)))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #6) (app (app (app OfNat.ofNat.{0} Nat) 20) (app instOfNatNat 20)))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #5) SELF.HeadlineRisk.boxes20)) (app (app (app Eq.{(succ 0)} Nat) #4) (app (app (app OfNat.ofNat.{0} Nat) 47) (app instOfNatNat 47)))))) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) #4) #5) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #3) (forall (app (app (app (app LE.le.{0} Nat) instLENat) #5) (app (app (app SELF.HeadlineRisk.coord #8) #6) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) #5) (app (app (app SELF.HeadlineRisk.coord #9) #7) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) #5) (app (app (app SELF.HeadlineRisk.coord #10) #8) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2)))) (app (app (app (app LT.lt.{0} Rat) Rat.instLT) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) (app (app NPow.toPow.{0} Rat) (app (app Monoid.toNPow.{0} Rat) Rat.monoid)))) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))) (app (app (app (app SELF.PorsOrder.expectation #12) #8) #7) #6)))))))))))))))\ndef SELF.HeadlineRisk.boxes16 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 650820772323147432756839344638861187609325187630713352525277262679186742713476115445597337876633664315646473853162668276694848863718002810734541804299861724181765625199610272057101545600248220) (app instOfNatNat 650820772323147432756839344638861187609325187630713352525277262679186742713476115445597337876633664315646473853162668276694848863718002810734541804299861724181765625199610272057101545600248220))\ndef SELF.HeadlineRisk.boxes20 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 12667246861996644744238786344704499503267187244576814566194305616011768415331531794770528507966001833152573898754765634402772011867551351681494978763439835434298216635963195553947301352562840309135946809581408193421296115175358708899994050656917807793020437934395191331610511098106177773732807022771981193931742860886643505200738788869681895646177693537666360255906057416837272004364221441700897) (app instOfNatNat 12667246861996644744238786344704499503267187244576814566194305616011768415331531794770528507966001833152573898754765634402772011867551351681494978763439835434298216635963195553947301352562840309135946809581408193421296115175358708899994050656917807793020437934395191331610511098106177773732807022771981193931742860886643505200738788869681895646177693537666360255906057416837272004364221441700897))\ndef SELF.HeadlineRisk.coord : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #2) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) #1)) #0)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))))\ndef SELF.PorsOrder.expectation : (forall Nat (forall Nat (forall Nat (forall Nat Rat)))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (let Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #1) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #0)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app SELF.PorsMonotone.average (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Rat) Rat) Rat) (app (app instHDiv.{0} Rat) Rat.instDiv)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app OfNat.ofNat.{0} Rat) 2) (app Rat.instOfNat 2))) #3))) (lambda Nat (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose (app (app (app (app Min.min.{0} Nat) instMinNat) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #0) #3)) #1)) #3))))) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose #0) #2))))))))\ndef SELF.PorsMonotone.average : (forall Nat (forall Rat (forall (forall Nat Rat) Rat))) := (lambda Nat (lambda Rat (lambda (forall Nat Rat) (app (app (app (app (app Finset.sum.{0,0} Nat) Rat) Rat.addCommMonoid) (app Finset.range (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))) (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app SELF.PorsMonotone.mass #3) #0) #2)) (app #1 #0)))))))\ndef SELF.PorsMonotone.mass : (forall Nat (forall Nat (forall Rat Rat))) := (lambda Nat (lambda Nat (lambda Rat (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Rat) Rat) Rat) (app (app instHMul.{0} Rat) Rat.instMul)) (app (app (app Nat.cast.{0} Rat) Rat.instNatCast) (app (app Nat.choose #2) #1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) #0) #1))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Rat) Nat) Rat) (app (app (app instHPow.{0,0} Rat) Nat) Rat.instPowNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Rat) Rat) Rat) (app (app instHSub.{0} Rat) Rat.instSub)) (app (app (app OfNat.ofNat.{0} Rat) 1) (app Rat.instOfNat 1))) #0)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) #1))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadlineRisk",
+          "boxes16"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "bc3e90a780d7eefd2230176e5819a16809836e27848e858e4c8fce4efc580a17"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadlineRisk",
+          "boxes20"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "801b45a45c54332828ab42f2805cdeeeca26513484bb67a21b0ef085c8748d0b"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "HeadlineRisk",
+          "coord"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "acf376954dc6f427e5ea0d45c506ac9be2b6517844baa14784bf550c8994f956"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsOrder",
+          "expectation"
+        ],
+        "type": "15def769433f366761ee6c6485f20e814dcb2492fd2ef1f2c702c14493da0157",
+        "value": "261fd924c966bf0e43f343029b1c34907d4e0f14571cb638d6a9f220f10da9d6"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsMonotone",
+          "average"
+        ],
+        "type": "bdaf8fb898f7bcb10960755c87c037a77852e439f77cd14aa5fc5edaacb419e3",
+        "value": "235cea9a6694f2f78bef1105b30a1a4513b95656d0106d60e7f78d0452f37abd"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsMonotone",
+          "mass"
+        ],
+        "type": "bcb3c6bc8efccfd10959ffd808ca0081f5d25087776d0ba5c66527c159c3d75c",
+        "value": "ced41214ea591dc101d4c6f3246756500061043fabbb93676b6fb04cc6901545"
+      }
+    ],
+    "levelParams": [],
+    "type": "66aae4c22b5379375d900688138f5a3a32c829cf8f54b7e463ebdf79b52368c6",
+    "version": 1
+  },
+  "theorem": "B_d6e71c9e146fc6c5725b23c6c8368b506c8772f99991be39dc776b4823285118.HeadlineRisk.rejects",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_d6e71c9e146fc6c5725b23c6c8368b506c8772f99991be39dc776b4823285118.HeadlineRisk.rejects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "68535e421091cde045abb2a4f11b2f5b860bc31280b457369dafbf98cd421014",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "7e2666d7cb7f87010f6ed96c5038d7aa785daae8b4b0fd2f0002a513d7705f3f",
+    "baseline_hash": "3ce827ac8d58697f91bd2e2815d2768b0c78e50ca1f6cfe634678c77e4db18d6",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

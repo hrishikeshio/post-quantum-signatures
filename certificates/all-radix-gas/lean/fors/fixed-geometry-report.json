@@ -1,0 +1,372 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "base": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "06880625cc17edd432650579c2222e30f84b71b21396885adfab7a2af8115e26",
+  "artifact_hash": "06880625cc17edd432650579c2222e30f84b71b21396885adfab7a2af8115e26",
+  "assembly_hash": "4dd7b747d5edcaf0f6962fa6b3dd6157a5b7289ed7241d912ec9d1955cb95b03",
+  "proof_hash": "5403dc81cae23bff9849bf20b3acaaeebb06b975ccf21ae5e0069c5a5bdaeb56",
+  "statement_hash": "93ac7d1c8c50d5b4e67562d43173e45af735eefdc3f3704e00240a144ed4895e",
+  "proposition_hash": "29e5744984aa2ab33c7fe8d5a6340e2eda1101c54518c0ea2b76951a4aad6c7f",
+  "formal_statement": "theorem : (forall Bool (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #7) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #7) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #7) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #7) (forall (app (app (app Eq.{(succ 0)} Nat) #8) #7) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #6) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #9) #8)) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #10) #9) #8)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #9) (app Fin #11))) (lambda (forall (app Fin #9) (app Fin #11)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #10)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #10)) (app Fin.fintype #10))) (lambda (app Fin #10) (app (app Fin.val #12) (app #1 #0))))) #9))) (lambda (forall (app Fin #9) (app Fin #11)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #10)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #10)) (app Fin.fintype #10))) (lambda (app Fin #10) (app (app Fin.val #12) (app #1 #0))))) #9))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #9)) (lambda (app Fin #9) (app Fin #11))) (app instDecidableEqFin #9)) (app Fin.fintype #9)) (lambda (app Fin #9) (app Fin.fintype #11)))))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app (app (app SELF.GasFixed.sign #16) #15) #14) #13) #12) #11) #10) #9)) (app (app (app OfNat.ofNat.{0} Nat) 10000000) (app instOfNatNat 10000000))) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app SELF.GasFixed.gasLow (app (app (app (app (app SELF.GasFixed.size #17) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #17) #16)) #15) #14) #11)) (app (app (app (app (app (app (app SELF.GasFixed.verify #17) #16) #15) #14) #12) #11) #10))) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #18) Bool.true)) (app (app instDecidableEqBool #18) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 153920) (app instOfNatNat 153920))) (app (app (app OfNat.ofNat.{0} Nat) 135191) (app instOfNatNat 135191)))) (app (app Or (app (app (app SELF.GasFixed.covers (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #19) Bool.true)) (app (app instDecidableEqBool #19) Bool.true)) SELF.GasFixed.boxes20) SELF.GasFixed.boxes16)) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #19) Bool.true)) (app (app instDecidableEqBool #19) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 55) (app instOfNatNat 55))) (app (app (app OfNat.ofNat.{0} Nat) 35) (app instOfNatNat 35)))) (app (app (app (app SELF.GasFixed.Pt.mk (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #18) #17)) #16) #15) #14))) (app (app Exists.{(succ 0)} Nat) (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #0) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #20) Bool.true)) (app (app instDecidableEqBool #20) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app (app (app (app (app SELF.GasFixed.row (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #20) Bool.true)) (app (app instDecidableEqBool #20) Bool.true)) SELF.GasFixed.rows20) SELF.GasFixed.rows16)) #0) #19) #13) (app (app (app (app SELF.GasFixed.Pt.mk (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #19) #18)) #17) #16) #15)) #14) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #14) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #13)) #12))))))))))))))))))))))))))\nctor SELF.GasFixed.Pt.mk : (forall Nat (forall Nat (forall Nat (forall Nat SELF.GasFixed.Pt)))) [{\"cidx\":0,\"induct\":[\"SELF\",\"GasFixed\",\"Pt\"],\"isUnsafe\":false,\"kind\":\"ctor\",\"numFields\":4,\"numParams\":0}]\ninduct SELF.GasFixed.Pt : (Sort (succ 0)) [{\"all\":[[\"SELF\",\"GasFixed\",\"Pt\"]],\"ctors\":[[\"SELF\",\"GasFixed\",\"Pt\",\"mk\"]],\"isRec\":false,\"isReflexive\":false,\"isUnsafe\":false,\"kind\":\"induct\",\"numIndices\":0,\"numNested\":0,\"numParams\":0}]\ndef SELF.GasFixed.boxes16 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 241460715350554704632025841560356451546396256795963961518101212952562508229604600927700252992458310270185284634166092902421522503783984189799806514812757192017934513637472059820311861496521640712703727477141735407865481232421538588916777964142090953510683247563513584641420651721386713837283343) (app instOfNatNat 241460715350554704632025841560356451546396256795963961518101212952562508229604600927700252992458310270185284634166092902421522503783984189799806514812757192017934513637472059820311861496521640712703727477141735407865481232421538588916777964142090953510683247563513584641420651721386713837283343))\ndef SELF.GasFixed.boxes20 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 2429258955868287463363291830128376025505110252961069633901567532468252665345903306873367870765137981996382679568654546915793431652100941264076095924120041578306743188427338669264357396472717237040289256296456712988708219345624855721494618137089461482973977178773859793587165688612864660823630622571834688146355911907584979830802432029722247726974978277984227977927418316305101366765190141131270187748020219455520233479808072390711374018237103049266167047434367376) (app instOfNatNat 2429258955868287463363291830128376025505110252961069633901567532468252665345903306873367870765137981996382679568654546915793431652100941264076095924120041578306743188427338669264357396472717237040289256296456712988708219345624855721494618137089461482973977178773859793587165688612864660823630622571834688146355911907584979830802432029722247726974978277984227977927418316305101366765190141131270187748020219455520233479808072390711374018237103049266167047434367376))\ndef SELF.GasFixed.covers : (forall Nat (forall Nat (forall SELF.GasFixed.Pt (Sort 0)))) := (lambda Nat (lambda Nat (lambda SELF.GasFixed.Pt (app (app Exists.{(succ 0)} Nat) (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #0) #2)) (app (app SELF.GasFixed.dom #1) (app (app SELF.GasFixed.point #3) #0))))))))\ndef SELF.GasFixed.dom : (forall SELF.GasFixed.Pt (forall SELF.GasFixed.Pt (Sort 0))) := (lambda SELF.GasFixed.Pt (lambda SELF.GasFixed.Pt (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasFixed.Pt.h #1)) (app SELF.GasFixed.Pt.h #0))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasFixed.Pt.k #1)) (app SELF.GasFixed.Pt.k #0))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasFixed.Pt.a #1)) (app SELF.GasFixed.Pt.a #0))) (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasFixed.Pt.z #1)) (app SELF.GasFixed.Pt.z #0)))))))\ndef SELF.GasFixed.Pt.a : (forall SELF.GasFixed.Pt Nat) := (lambda SELF.GasFixed.Pt (proj SELF.GasFixed.Pt 2 #0))\ndef SELF.GasFixed.Pt.h : (forall SELF.GasFixed.Pt Nat) := (lambda SELF.GasFixed.Pt (proj SELF.GasFixed.Pt 0 #0))\ndef SELF.GasFixed.Pt.k : (forall SELF.GasFixed.Pt Nat) := (lambda SELF.GasFixed.Pt (proj SELF.GasFixed.Pt 1 #0))\ndef SELF.GasFixed.Pt.z : (forall SELF.GasFixed.Pt Nat) := (lambda SELF.GasFixed.Pt (proj SELF.GasFixed.Pt 3 #0))\ndef SELF.GasFixed.gasLow : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app Max.max.{0} Nat) Nat.instMax) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 40) (app instOfNatNat 40))) #1)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) #1)) (app SELF.GasFixed.execLow #0)))))\ndef SELF.GasFixed.execLow : (forall Nat Nat) := (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 3611758115183245000) (app instOfNatNat 3611758115183245000))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 19420418848167540) (app instOfNatNat 19420418848167540))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app (app OfNat.ofNat.{0} Nat) 49999999999999) (app instOfNatNat 49999999999999)))) (app (app (app OfNat.ofNat.{0} Nat) 100000000000000) (app instOfNatNat 100000000000000))))\ndef SELF.GasFixed.point : (forall Nat (forall Nat SELF.GasFixed.Pt)) := (lambda Nat (lambda Nat (app (app (app (app SELF.GasFixed.Pt.mk (app (app (app SELF.GasFixed.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (app (app (app SELF.GasFixed.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.GasFixed.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2)))) (app (app (app SELF.GasFixed.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))))))\ndef SELF.GasFixed.coord : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #2) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) #1)) #0)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))))\ndef SELF.GasFixed.row : (forall Nat (forall Nat (forall Nat (forall Nat (forall SELF.GasFixed.Pt (forall Nat (forall Nat (Sort 0)))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda SELF.GasFixed.Pt (lambda Nat (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #4) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5)))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #4) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app SELF.GasFixed.Pt.h #2)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #4) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app SELF.GasFixed.Pt.k #2)) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app SELF.GasFixed.Pt.a #2)) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4)))) (app SELF.GasFixed.Pt.z #2))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasFixed.Pt.z #2)) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #3) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5))))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 6) (app instOfNatNat 6)))) #1)) (app (app (app (app LE.le.{0} Nat) instLENat) #0) (app (app (app SELF.GasFixed.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))))))))))))))))))))\ndef SELF.GasFixed.field : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #2) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) #1)) #0)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))))\ndef SELF.GasFixed.rows16 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 11656965724378600437922040072053606145) (app instOfNatNat 11656965724378600437922040072053606145))\ndef SELF.GasFixed.rows20 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 936012632232535011732031014479898002212670292341034656618617712569508546050) (app instOfNatNat 936012632232535011732031014479898002212670292341034656618617712569508546050))\ndef SELF.GasFixed.sign : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat)))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #7) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #6)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #1) #2)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.PorsRadix.attempts #2) #1) #0)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #5) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #3)))))))))))\ndef SELF.GasFixed.size : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 32) (app instOfNatNat 32))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) #4))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app SELF.GasFixed.nodes #2) #1)) #3)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #4) #0)))))))))\ndef SELF.GasFixed.nodes : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #1) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))))\ndef SELF.GasFixed.verify : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) #5))) (app (app SELF.GasFixed.nodes #4) #3))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #1)) #0)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))))))))))\ndef SELF.PorsRadix.attempts : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #2) #1)) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3))))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3)))))))))\ndef SELF.PorsRadix.layer : (forall Nat (forall Nat (forall Nat (Sort (succ 0))))) := (lambda Nat (lambda Nat (lambda Nat (app (app Subtype.{(succ 0)} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "datatype": {
+          "cidx": 0,
+          "induct": [
+            "SELF",
+            "GasFixed",
+            "Pt"
+          ],
+          "isUnsafe": false,
+          "kind": "ctor",
+          "numFields": 4,
+          "numParams": 0
+        },
+        "kind": "ctor",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "Pt",
+          "mk"
+        ],
+        "type": "9b137d79486176c626264c07e7c73acfb31116726cbe5fbfd04cd4053d9c9e30"
+      },
+      {
+        "datatype": {
+          "all": [
+            [
+              "SELF",
+              "GasFixed",
+              "Pt"
+            ]
+          ],
+          "ctors": [
+            [
+              "SELF",
+              "GasFixed",
+              "Pt",
+              "mk"
+            ]
+          ],
+          "isRec": false,
+          "isReflexive": false,
+          "isUnsafe": false,
+          "kind": "induct",
+          "numIndices": 0,
+          "numNested": 0,
+          "numParams": 0
+        },
+        "kind": "induct",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "Pt"
+        ],
+        "type": "733e2514046449c42d66e7059d7c0a5fb207a617be198f02230a265f24f85a7c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "boxes16"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "136e4907381e4319d5fc5f38cc3f3731bc31bc7ab3f1572bc41ab8474076b1e2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "boxes20"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "8aa132808c55cf2befe8c60abf783544def311981392f2a90092c666123738f6"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "covers"
+        ],
+        "type": "520eabd9ccbb5d4b43b7836440a75650555b5b2c32d574685fc91d804fd2dd62",
+        "value": "aa659b7f9714d2e4f13b93f50e7f194fbfa420ba3834300e8e22f4c2069d2ca1"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "dom"
+        ],
+        "type": "07f964bcc41ce7c39e3e108313fc01234ab172741a8f89f242ce24ae4bc5ca6a",
+        "value": "d949948d9b2d346d17788f1534c149360e9a9181b7197b287918d05b40b33c17"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "Pt",
+          "a"
+        ],
+        "type": "94423bad611f277018c540fe4d4a823dde28617956c08b9ab2d10b6a5c388266",
+        "value": "a599b3f34b0f1030d6e94624639d586aac967c173725859cb3e58a719dee3d97"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "Pt",
+          "h"
+        ],
+        "type": "94423bad611f277018c540fe4d4a823dde28617956c08b9ab2d10b6a5c388266",
+        "value": "62831683a9175c4b34446afd7931b66fad68ff568124ac0d7a50c69183846d3a"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "Pt",
+          "k"
+        ],
+        "type": "94423bad611f277018c540fe4d4a823dde28617956c08b9ab2d10b6a5c388266",
+        "value": "0310c1ec78d2d7f420a03be6643701e0e474a070048782c13bdeed81216f3d2c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "Pt",
+          "z"
+        ],
+        "type": "94423bad611f277018c540fe4d4a823dde28617956c08b9ab2d10b6a5c388266",
+        "value": "7839bd6fc6fca5186efc130cfe8824ca8a5f2f46b0992f329a2e1012bc4b0a44"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "gasLow"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "0adc65355a40a37cb027e400bf89b3ae5d38c74f169bd1042a5370045dd32fe9"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "execLow"
+        ],
+        "type": "802545a713491e704262af758fd86b3b491aeecd254960ff7ce8d3a0ecce7d72",
+        "value": "324ef44ebef4f6c2bfe3fddee177cc8c3713d4e9112a0c0c9d0bd1d347a0d7c8"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "point"
+        ],
+        "type": "849b28f06872cc65876f48858bf8b5607916dc3a33af8362b6e6600d39deb596",
+        "value": "12e6b57dd7909f03295337bad5e22fc3706a1ed026e5fade4fe1152f72e3a230"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "coord"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "acf376954dc6f427e5ea0d45c506ac9be2b6517844baa14784bf550c8994f956"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "row"
+        ],
+        "type": "5f58ce4a207182a3ae8b15d3f974bce78951706f8c52b5411a17649cc5c483b0",
+        "value": "ba605e4da0556fafe7bad9485222057cbe19cf719936abe15d7ba10ebc3e1f7a"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "field"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "057b1b758a0a7460de9d16d33e41de2ab2fc684c981cceda9f861ed6aa360734"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "rows16"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "75b50d6a0d07d7fa3ddfb8f1d9ec711a06522a2812b3f5fb4bd80374e93431c3"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "rows20"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "f1a048547b1fc73bcf233e01067dc54b29489defd342c2752cf27d02d9b04985"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "sign"
+        ],
+        "type": "d42e2af479b37d9ca13288cdafe4077c3f4019f51097b5e7d51951e49914e9f4",
+        "value": "89ebe64cff9e9b3cc8b2c896a5b08edb3433aa0184262e64c9d9e5cdd8acb2c2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "size"
+        ],
+        "type": "f70d385ac8ff021afb7c6962be2c99612eb7013a46d3ae0155b3392f8d335107",
+        "value": "05618471d7164157a71e8e06fd3f3c0fdd31fcf5c6d4c813610a25acccd90b81"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "nodes"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "f9ba42118b88b70b3ebbecc65d3f4978f27571ae62f3f44cb04ab348817bb6d4"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasFixed",
+          "verify"
+        ],
+        "type": "efce97b5c9eca82f9f16d00b4d3e89fe9277af5394523fe6e422c10d7f0fd8fa",
+        "value": "330ca33f678c810787bf35922b40e930f1b9f8ca2aa0006e5664b898af77ee3b"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "attempts"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "17fda071d6366ccb7574ec7ab037cbd0a9f3b79e062859633f775971808f342c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "layer"
+        ],
+        "type": "858d1f2697d1644a4fc7540dff7d5a6b2a290b6e6c1145ed722ac384b1975f1d",
+        "value": "9c8fa75a15b8004962bfc94cc9c613836932b38499a8fca0e588be90bdf3de2a"
+      }
+    ],
+    "levelParams": [],
+    "type": "c1e01e2f6526e3f72b9062ff6c9c245f68bec85b29ebee7058fa7f486bf83639",
+    "version": 1
+  },
+  "theorem": "B_06880625cc17edd432650579c2222e30f84b71b21396885adfab7a2af8115e26.GasFixed.geometry",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_06880625cc17edd432650579c2222e30f84b71b21396885adfab7a2af8115e26.GasFixed.geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "5264ceab86803283d29882db1df778b8dc291e85ad6d4ef01c842b5581bc9f14",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "707980393eee7bc0ae0031d6376b17c975e72c1745c53e24451a511e6a7bfad0",
+    "baseline_hash": "b04cf463c54f09ed854f39ff312d12cb63f98dc09f9e91ba0c1ba4b3e6556888",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}

@@ -1,0 +1,372 @@
+{
+  "result": "pass",
+  "mode": "isolated",
+  "verified": true,
+  "production_verified": true,
+  "verification": "verified",
+  "checker": "open-mathematics-v5",
+  "problem": "post-quantum-signatures",
+  "repository": "MuncleUscles/post-quantum-signatures",
+  "head": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "base": "280cb9ef7020f0df554ba2f12c4511eff3b386b2",
+  "protocol_commit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+  "toolchain": "lean4:4.36.0",
+  "image": "sha256:f6649dca4f5a6ff2980bdfa2780b4b47fc6512c2bf1fb34980bda67a283eb44d",
+  "bundle_hash": "401fa957d238b3ef3cd815f00c0eeb31a8e988ffba64eb154b77b808c31b72c0",
+  "artifact_hash": "401fa957d238b3ef3cd815f00c0eeb31a8e988ffba64eb154b77b808c31b72c0",
+  "assembly_hash": "2efbfe50e8b5beb7802da4b5c4bb01ab398cfc9a6cca34399055e79efe9f35a8",
+  "proof_hash": "3765dd24198782cca730b82f4f4db0f78b3bdedad4c2204d804987ddfcf839d1",
+  "statement_hash": "d4010a28ea2b69b5a7a8d1ea73adf54a115122f30ddf88a483faf97ad34118f0",
+  "proposition_hash": "dd2b132e3e29825a3ec8dc492f1beedcb43840b7fd9d794179423a32ce654446",
+  "formal_statement": "theorem : (forall Bool (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #7) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #7) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #7) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #7) (forall (app (app (app (app LE.le.{0} Nat) instLENat) #8) #7) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #6) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) #8) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128)))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #9) #8)) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #10) #9) #8)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #9) (app Fin #11))) (lambda (forall (app Fin #9) (app Fin #11)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #10)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #10)) (app Fin.fintype #10))) (lambda (app Fin #10) (app (app Fin.val #12) (app #1 #0))))) #9))) (lambda (forall (app Fin #9) (app Fin #11)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #10)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #10)) (app Fin.fintype #10))) (lambda (app Fin #10) (app (app Fin.val #12) (app #1 #0))))) #9))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #9)) (lambda (app Fin #9) (app Fin #11))) (app instDecidableEqFin #9)) (app Fin.fintype #9)) (lambda (app Fin #9) (app Fin.fintype #11)))))) (forall (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app (app (app (app (app (app SELF.GasContour.sign #16) #15) #14) #13) #12) #11) #10) #9)) (app (app (app OfNat.ofNat.{0} Nat) 10000000) (app instOfNatNat 10000000))) (forall (app (app (app (app LT.lt.{0} Nat) instLTNat) (app (app SELF.GasContour.gasLow (app (app (app (app (app SELF.GasContour.size #17) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #17) #16)) #15) #14) #11)) (app (app (app (app (app (app (app SELF.GasContour.verify #17) #16) #15) #14) #12) #11) #10))) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #18) Bool.true)) (app (app instDecidableEqBool #18) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 153705) (app instOfNatNat 153705))) (app (app (app OfNat.ofNat.{0} Nat) 134547) (app instOfNatNat 134547)))) (app (app Or (app (app (app SELF.GasContour.covers (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #19) Bool.true)) (app (app instDecidableEqBool #19) Bool.true)) SELF.GasContour.boxes20) SELF.GasContour.boxes16)) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #19) Bool.true)) (app (app instDecidableEqBool #19) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 54) (app instOfNatNat 54))) (app (app (app OfNat.ofNat.{0} Nat) 32) (app instOfNatNat 32)))) (app (app (app (app SELF.GasContour.Pt.mk (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #18) #17)) #16) #15) #14))) (app (app Exists.{(succ 0)} Nat) (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #0) (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #20) Bool.true)) (app (app instDecidableEqBool #20) Bool.true)) (app (app (app OfNat.ofNat.{0} Nat) 14) (app instOfNatNat 14))) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))))) (app (app (app (app (app (app (app SELF.GasContour.row (app (app (app (app (app ite.{(succ 0)} Nat) (app (app (app Eq.{(succ 0)} Bool) #20) Bool.true)) (app (app instDecidableEqBool #20) Bool.true)) SELF.GasContour.rows20) SELF.GasContour.rows16)) #0) #19) #13) (app (app (app (app SELF.GasContour.Pt.mk (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #19) #18)) #17) #16) #15)) #14) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #14) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #13)) #12))))))))))))))))))))))))))\nctor SELF.GasContour.Pt.mk : (forall Nat (forall Nat (forall Nat (forall Nat SELF.GasContour.Pt)))) [{\"cidx\":0,\"induct\":[\"SELF\",\"GasContour\",\"Pt\"],\"isUnsafe\":false,\"kind\":\"ctor\",\"numFields\":4,\"numParams\":0}]\ninduct SELF.GasContour.Pt : (Sort (succ 0)) [{\"all\":[[\"SELF\",\"GasContour\",\"Pt\"]],\"ctors\":[[\"SELF\",\"GasContour\",\"Pt\",\"mk\"]],\"isRec\":false,\"isReflexive\":false,\"isUnsafe\":false,\"kind\":\"induct\",\"numIndices\":0,\"numNested\":0,\"numParams\":0}]\ndef SELF.GasContour.boxes16 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 87287534637540086773468898322863920540701163255528602761665549548346630740544536704135759306804822790204853123654582782447768899622259347714144893640674708027535472027875600138146496021562430029419962625321708143464986657858989195445492351376078058752386981951048853519) (app instOfNatNat 87287534637540086773468898322863920540701163255528602761665549548346630740544536704135759306804822790204853123654582782447768899622259347714144893640674708027535472027875600138146496021562430029419962625321708143464986657858989195445492351376078058752386981951048853519))\ndef SELF.GasContour.boxes20 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 24798418807061965865057035463097657706699984998703980256684049348545428094453284453128480949528422964638815653662084326659707868668601849295509015875052514918321551023683260545850571187434785542853374815420195124392376034982773843863255401074298024060452984048970112432314226027890089882619695535753595749332346437618772820010925101579815325692833525338209391407903042993786133278669246371405220245080838798827669145353111949016650649927848475047281914256) (app instOfNatNat 24798418807061965865057035463097657706699984998703980256684049348545428094453284453128480949528422964638815653662084326659707868668601849295509015875052514918321551023683260545850571187434785542853374815420195124392376034982773843863255401074298024060452984048970112432314226027890089882619695535753595749332346437618772820010925101579815325692833525338209391407903042993786133278669246371405220245080838798827669145353111949016650649927848475047281914256))\ndef SELF.GasContour.covers : (forall Nat (forall Nat (forall SELF.GasContour.Pt (Sort 0)))) := (lambda Nat (lambda Nat (lambda SELF.GasContour.Pt (app (app Exists.{(succ 0)} Nat) (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #0) #2)) (app (app SELF.GasContour.dom #1) (app (app SELF.GasContour.point #3) #0))))))))\ndef SELF.GasContour.dom : (forall SELF.GasContour.Pt (forall SELF.GasContour.Pt (Sort 0))) := (lambda SELF.GasContour.Pt (lambda SELF.GasContour.Pt (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasContour.Pt.h #1)) (app SELF.GasContour.Pt.h #0))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasContour.Pt.k #1)) (app SELF.GasContour.Pt.k #0))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasContour.Pt.a #1)) (app SELF.GasContour.Pt.a #0))) (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasContour.Pt.z #1)) (app SELF.GasContour.Pt.z #0)))))))\ndef SELF.GasContour.Pt.a : (forall SELF.GasContour.Pt Nat) := (lambda SELF.GasContour.Pt (proj SELF.GasContour.Pt 2 #0))\ndef SELF.GasContour.Pt.h : (forall SELF.GasContour.Pt Nat) := (lambda SELF.GasContour.Pt (proj SELF.GasContour.Pt 0 #0))\ndef SELF.GasContour.Pt.k : (forall SELF.GasContour.Pt Nat) := (lambda SELF.GasContour.Pt (proj SELF.GasContour.Pt 1 #0))\ndef SELF.GasContour.Pt.z : (forall SELF.GasContour.Pt Nat) := (lambda SELF.GasContour.Pt (proj SELF.GasContour.Pt 3 #0))\ndef SELF.GasContour.gasLow : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app Max.max.{0} Nat) Nat.instMax) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 40) (app instOfNatNat 40))) #1)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) #1)) (app SELF.GasContour.execLow #0)))))\ndef SELF.GasContour.execLow : (forall Nat Nat) := (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 3611758115183245000) (app instOfNatNat 3611758115183245000))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 19420418848167540) (app instOfNatNat 19420418848167540))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app (app OfNat.ofNat.{0} Nat) 49999999999999) (app instOfNatNat 49999999999999)))) (app (app (app OfNat.ofNat.{0} Nat) 100000000000000) (app instOfNatNat 100000000000000))))\ndef SELF.GasContour.point : (forall Nat (forall Nat SELF.GasContour.Pt)) := (lambda Nat (lambda Nat (app (app (app (app SELF.GasContour.Pt.mk (app (app (app SELF.GasContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0)))) (app (app (app SELF.GasContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.GasContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2)))) (app (app (app SELF.GasContour.coord #1) #0) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))))))\ndef SELF.GasContour.coord : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #2) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) #1)) #0)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))))\ndef SELF.GasContour.row : (forall Nat (forall Nat (forall Nat (forall Nat (forall SELF.GasContour.Pt (forall Nat (forall Nat (Sort 0)))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda SELF.GasContour.Pt (lambda Nat (lambda Nat (app (app And (app (app (app (app LT.lt.{0} Nat) instLTNat) #4) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5)))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #4) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 0) (app instOfNatNat 0))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app SELF.GasContour.Pt.h #2)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #4) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app SELF.GasContour.Pt.k #2)) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) (app SELF.GasContour.Pt.a #2)) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4)))) (app SELF.GasContour.Pt.z #2))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app SELF.GasContour.Pt.z #2)) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 8) (app instOfNatNat 8))))) (app (app And (app (app (app Eq.{(succ 0)} Nat) #3) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 5) (app instOfNatNat 5))))) (app (app And (app (app (app (app LE.le.{0} Nat) instLENat) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 6) (app instOfNatNat 6)))) #1)) (app (app (app (app LE.le.{0} Nat) instLENat) #0) (app (app (app SELF.GasContour.field #6) #5) (app (app (app OfNat.ofNat.{0} Nat) 7) (app instOfNatNat 7))))))))))))))))))))\ndef SELF.GasContour.field : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HMod.hMod.{0,0,0} Nat) Nat) Nat) (app (app instHMod.{0} Nat) Nat.instMod)) (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) #2) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 9) (app instOfNatNat 9))) #1)) #0)))) (app (app (app OfNat.ofNat.{0} Nat) 128) (app instOfNatNat 128))))))\ndef SELF.GasContour.rows16 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 1105629950870889480592137549707390964473477175483469612287767409994470934145) (app instOfNatNat 1105629950870889480592137549707390964473477175483469612287767409994470934145))\ndef SELF.GasContour.rows20 : Nat := (app (app (app OfNat.ofNat.{0} Nat) 5185926337565959227892236960060087056178287322647393180622109971780237324065297553978910555744119442116962355001652705036100791373808314659317961476432822175767747748315182652182351719641071885461534670218321098469319665413761945280098595167939006608919005600286082) (app instOfNatNat 5185926337565959227892236960060087056178287322647393180622109971780237324065297553978910555744119442116962355001652705036100791373808314659317961476432822175767747748315182652182351719641071885461534670218321098469319665413761945280098595167939006608919005600286082))\ndef SELF.GasContour.sign : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat)))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #7) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #6)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #1) #2)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app SELF.PorsRadix.attempts #2) #1) #0)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #5) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 3) (app instOfNatNat 3))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #4))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) #3)))))))))))\ndef SELF.GasContour.size : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 32) (app instOfNatNat 32))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 4) (app instOfNatNat 4))) #4))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app OfNat.ofNat.{0} Nat) 16) (app instOfNatNat 16))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app SELF.GasContour.nodes #2) #1)) #3)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #4) #0)))))))))\ndef SELF.GasContour.nodes : (forall Nat (forall Nat Nat)) := (lambda Nat (lambda Nat (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #1) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) #0) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1))))))\ndef SELF.GasContour.verify : (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat (forall Nat Nat))))))) := (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) #5))) (app (app SELF.GasContour.nodes #4) #3))) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) #6) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HMul.hMul.{0,0,0} Nat) Nat) Nat) (app (app instHMul.{0} Nat) instMulNat)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) #2) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) #1)) #0)) (app (app (app OfNat.ofNat.{0} Nat) 2) (app instOfNatNat 2))))))))))))\ndef SELF.PorsRadix.attempts : (forall Nat (forall Nat (forall Nat Nat))) := (lambda Nat (lambda Nat (lambda Nat (app (app (app (app (app (app HDiv.hDiv.{0,0,0} Nat) Nat) Nat) (app (app instHDiv.{0} Nat) Nat.instDiv)) (app (app (app (app (app (app HSub.hSub.{0,0,0} Nat) Nat) Nat) (app (app instHSub.{0} Nat) instSubNat)) (app (app (app (app (app (app HAdd.hAdd.{0,0,0} Nat) Nat) Nat) (app (app instHAdd.{0} Nat) instAddNat)) (app (app (app (app (app (app HPow.hPow.{0,0,0} Nat) Nat) Nat) (app (app (app instHPow.{0,0} Nat) Nat) (app (app NPow.toPow.{0} Nat) (app (app Monoid.toNPow.{0} Nat) Nat.instMonoid)))) #2) #1)) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3))))))) (app (app (app OfNat.ofNat.{0} Nat) 1) (app instOfNatNat 1)))) (app (app Fintype.card.{0} (app (app (app SELF.PorsRadix.layer #2) #1) #0)) (app (app (app (app Subtype.fintype.{0} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app instDecidableEqNat (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))) (app (app (app (app (app Pi.instFintype.{0,0} (app Fin #1)) (lambda (app Fin #1) (app Fin #3))) (app instDecidableEqFin #1)) (app Fin.fintype #1)) (lambda (app Fin #1) (app Fin.fintype #3)))))))))\ndef SELF.PorsRadix.layer : (forall Nat (forall Nat (forall Nat (Sort (succ 0))))) := (lambda Nat (lambda Nat (lambda Nat (app (app Subtype.{(succ 0)} (forall (app Fin #1) (app Fin #3))) (lambda (forall (app Fin #1) (app Fin #3)) (app (app (app Eq.{(succ 0)} Nat) (app (app (app (app (app Finset.sum.{0,0} (app Fin #2)) Nat) Nat.instAddCommMonoid) (app (app Finset.univ.{0} (app Fin #2)) (app Fin.fintype #2))) (lambda (app Fin #2) (app (app Fin.val #4) (app #1 #0))))) #1))))))",
+  "canonical_semantics": {
+    "definitions": [
+      {
+        "datatype": {
+          "cidx": 0,
+          "induct": [
+            "SELF",
+            "GasContour",
+            "Pt"
+          ],
+          "isUnsafe": false,
+          "kind": "ctor",
+          "numFields": 4,
+          "numParams": 0
+        },
+        "kind": "ctor",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "Pt",
+          "mk"
+        ],
+        "type": "6b90db9d886e27058ddfc54705d7aad3bc7cc0353750ca0da3129c39d05f0eab"
+      },
+      {
+        "datatype": {
+          "all": [
+            [
+              "SELF",
+              "GasContour",
+              "Pt"
+            ]
+          ],
+          "ctors": [
+            [
+              "SELF",
+              "GasContour",
+              "Pt",
+              "mk"
+            ]
+          ],
+          "isRec": false,
+          "isReflexive": false,
+          "isUnsafe": false,
+          "kind": "induct",
+          "numIndices": 0,
+          "numNested": 0,
+          "numParams": 0
+        },
+        "kind": "induct",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "Pt"
+        ],
+        "type": "733e2514046449c42d66e7059d7c0a5fb207a617be198f02230a265f24f85a7c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "boxes16"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "39c2a960036c533d9daee7ea61454126ab08d3031ff786baae9d3e271d8194f7"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "boxes20"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "1c042d0523404fc74a2c96ab21db072938da6049b81f9251f2d67c0ca915bcbf"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "covers"
+        ],
+        "type": "7580faf522660f7ef00950144c910e631b6012861dcf635a638e8cd0f4b842e9",
+        "value": "bf19f59e566234cc16da8d97640d57fc995c7277b7cf175df4b968fb8fe67b64"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "dom"
+        ],
+        "type": "fcf7b44d455d61f2cc1df84823b56cffaf2962c29df4158299dd108ca911d12f",
+        "value": "b380eff456eb50ffa9ba8881bd1d1bd2ab9ca7aff0c0953b6435a72a652cfaa5"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "Pt",
+          "a"
+        ],
+        "type": "dfae1ff74412de3abf282ddf8be1d7b73a08c842e9a8b0f0f953e9b18b24d3b9",
+        "value": "a83f56e4a8c7d763e2d75aa7dd378f2437bc55076f7173cd1eb06931140bfab5"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "Pt",
+          "h"
+        ],
+        "type": "dfae1ff74412de3abf282ddf8be1d7b73a08c842e9a8b0f0f953e9b18b24d3b9",
+        "value": "f852c1386fa96c2e94b7f108f0b29f2e75dcd995a16095e9c9f7561c3daea145"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "Pt",
+          "k"
+        ],
+        "type": "dfae1ff74412de3abf282ddf8be1d7b73a08c842e9a8b0f0f953e9b18b24d3b9",
+        "value": "6cbc7aa466c3d1d64bf46c5fcbc93670c374ea49895e348d407a38f64531ec55"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "Pt",
+          "z"
+        ],
+        "type": "dfae1ff74412de3abf282ddf8be1d7b73a08c842e9a8b0f0f953e9b18b24d3b9",
+        "value": "f2bf928702a76ccaaf5d9ff304b9bea0c375e01ac129f5db543a2a535a6590a3"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "gasLow"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "0addcdc00e815ef7dc97747b58f90de7c84566db9e73a24711ef2a4aed100dae"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "execLow"
+        ],
+        "type": "802545a713491e704262af758fd86b3b491aeecd254960ff7ce8d3a0ecce7d72",
+        "value": "324ef44ebef4f6c2bfe3fddee177cc8c3713d4e9112a0c0c9d0bd1d347a0d7c8"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "point"
+        ],
+        "type": "1e9ed1c0912dbe2f229adda57679b5bb9a283ae4a20179edf0078e9ac047e667",
+        "value": "f47133527ba725bb24da37e13c24563c7a5a01b5d8e86a7dbcb2da34537e09ba"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "coord"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "acf376954dc6f427e5ea0d45c506ac9be2b6517844baa14784bf550c8994f956"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "row"
+        ],
+        "type": "eb4016e528768d1c54e2096449bf5e05a68809d24bf0e824ee12bd20a7211cc0",
+        "value": "3b49097add395c99c1cfe5e3efbbc05537b63c8ff40b82ec170f99b952485c17"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "field"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "057b1b758a0a7460de9d16d33e41de2ab2fc684c981cceda9f861ed6aa360734"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "rows16"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "b2c1f08be0486f8f128d0eb29855319ea36a9ba674f2c382979325eb37e1081c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "rows20"
+        ],
+        "type": "7e97fa339c63d3c6208f697d5bf28ab087be09652d32314968c14d6aac85bf9b",
+        "value": "1a36a3fdd22ed8b52d5e140ca83c711ff1296beb12466c1fcb60fa02b107c95d"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "sign"
+        ],
+        "type": "d42e2af479b37d9ca13288cdafe4077c3f4019f51097b5e7d51951e49914e9f4",
+        "value": "89ebe64cff9e9b3cc8b2c896a5b08edb3433aa0184262e64c9d9e5cdd8acb2c2"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "size"
+        ],
+        "type": "f70d385ac8ff021afb7c6962be2c99612eb7013a46d3ae0155b3392f8d335107",
+        "value": "1ee5087102156f9d47bb23141c61c491544b7db49c64b22c2e0227c0a4531422"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "nodes"
+        ],
+        "type": "b92427bb03895e4000e53988a63e039bb5aee8e106ccf3e22b24a194043e399a",
+        "value": "f9ba42118b88b70b3ebbecc65d3f4978f27571ae62f3f44cb04ab348817bb6d4"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "GasContour",
+          "verify"
+        ],
+        "type": "efce97b5c9eca82f9f16d00b4d3e89fe9277af5394523fe6e422c10d7f0fd8fa",
+        "value": "ae3e90336003c0eea361a9a0c22910516e3dd5eaf240e0ca85359945bf01e9a6"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "attempts"
+        ],
+        "type": "b6bb20094e65c36518e5d10dd5bd90cbfe690011c1f8111895139fd225364357",
+        "value": "17fda071d6366ccb7574ec7ab037cbd0a9f3b79e062859633f775971808f342c"
+      },
+      {
+        "kind": "def",
+        "levelParams": [],
+        "name": [
+          "SELF",
+          "PorsRadix",
+          "layer"
+        ],
+        "type": "858d1f2697d1644a4fc7540dff7d5a6b2a290b6e6c1145ed722ac384b1975f1d",
+        "value": "9c8fa75a15b8004962bfc94cc9c613836932b38499a8fca0e588be90bdf3de2a"
+      }
+    ],
+    "levelParams": [],
+    "type": "862388a8e1e3e86a0d482ad2160990f9a0c3e9f368b21693ac0453f73dd365b4",
+    "version": 1
+  },
+  "theorem": "B_401fa957d238b3ef3cd815f00c0eeb31a8e988ffba64eb154b77b808c31b72c0.GasContour.geometry",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "B_401fa957d238b3ef3cd815f00c0eeb31a8e988ffba64eb154b77b808c31b72c0.GasContour.geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sorry": false,
+  "proof_body_uses": [],
+  "verified_dependencies": [],
+  "dependency_bundle_hashes": {},
+  "dependency_artifact_hashes": {},
+  "dependency_theorems": {},
+  "definition_closure_hash": "b475c83d0d7f08860911fd8ff780950703bab2d1b05783a8e7d9562e081d6708",
+  "full_kernel": {
+    "version": 1,
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "export_hash": "0a1d629599a26a2ff1ef58fb35322c158a5de31a6e7d1032c6b98ee66d631aa4",
+    "baseline_hash": "4b3a30d6ea18a6dce2863c9925748ce41e40095bd159e68c1c1fc8e777bdf6e4",
+    "checker_set": [
+      "leanchecker",
+      "leanchecker-paranoid",
+      "lean4lean",
+      "nanoda",
+      "con-leche",
+      "con-ron"
+    ]
+  },
+  "log": "",
+  "legacy_adapters": {},
+  "reuse_limit": "Direct references after bounded beta/zeta/constructor-projection reduction; not necessity, novelty, independence or allocation.",
+  "commit_binding": "Trusted caller resolves immutable accepted records and exact Git commits; checker binds identifiers and bytes."
+}
