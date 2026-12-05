@@ -27,7 +27,7 @@ Gas uses the study’s operations-based regression, all-nonzero calldata, and ex
 
 `CappedBytes.results` combines the joint minima, the family-specific bounds and a calibration check. For byte sizes divisible by four and greater than 2,016, the printed and full-precision regression coefficients give the same acceptance decision at this gas limit when applied to the same operation count. The gas amounts can differ by one. `PorsGasBytes.single20` gives the one-tree impossibility. [Lean source](CappedMinima.lean)
 
-The standalone Linux checks use the Lean 4.36.0 release kernels on the same serialized proof. The receipt records each command, exit code, binary and proof digest, and memory limit. The separate Mathlib audit covers 11,660 reachable declarations. [Proof receipt](minima-evidence.json)
+The standalone Linux checks use the Lean 4.36.0 release kernels on the same serialized proof. The receipt records each command, exit code, binary and proof digest, and memory limit. The separate Mathlib audit covers 11,660 reachable declarations. The archive contains the original checker reports, output streams and audit record, including the initial memory-limited attempts. [Proof receipt](minima-evidence.json) · [Original reports and logs](kernel-receipts.zip)
 
 To repeat the calculation with Docker, build the `open-math-full-lean` image from the pinned verifier checkout. The command below allows 24 GiB per container, uses one Lean compilation thread and runs the six kernels in sequence. The recorded Linux run applies a per-process virtual-memory limit. Docker counts memory at the container level. [Pinned verifier](https://github.com/MuncleUscles/pnp.fun/tree/5c34c5d6d50e8e4da0932cbbf3d692315ea662f7)
 
