@@ -1,0 +1,16 @@
+{
+  "result": "pass",
+  "queries": "any positive integer",
+  "scope": "no byte cap",
+  "fixed_sum_bound_at_length_128_times_signer_budget": 280474543761608171941885670150400000000,
+  "threshold_word_count": 340282366920938463463374607431768211456,
+  "higher_deficit_layer_pairs": 34,
+  "higher_deficit_positive_lengths": 681,
+  "closest_upper_ratio": "612500040538213836580490607030649307/664613997892457936451903530140172288",
+  "closest_layers_height_length_deficit": [
+    10,
+    11,
+    128,
+    31
+  ]
+}
