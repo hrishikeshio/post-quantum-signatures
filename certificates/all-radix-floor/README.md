@@ -24,6 +24,10 @@ With both hash caps enforced and d fixed to one, the full-word minima across the
 
 The checker repeats the strict-improvement search with d=1 and verifies both witnesses. The Lean single-tree theorem below also applies when the verifier has unlimited work. It supplies the weaker but more widely applicable lower bounds of 2,804 and 3,012 bytes.
 
+## Signer budget with unrestricted verification
+
+Removing the 450-hash verifier cap gives full-word minima of 2,536 and 2,732 bytes. The two attaining signatures use 4,335 and 4,297 verification hashes. The Lean theorem covers the two families and every positive layer count. [Exact signer-only minima, Sage costs and replay](signer-only/README.md)
+
 ## Reproduce the exhaustive calculation
 
 Run `python3 verify.py` here with Python 3.12 or newer and normal assertions enabled. The calculations use the standard library. They bound the search using the cost and capacity inequalities, certify the clipped-risk inequality at both attaining PORS tuples using an upper bound from factorial moments, and count every feasible strict improvement. The FORS audit uses outward-rounded probability intervals. The PORS audit uses downward-rounded positive terms for exclusions and integer Octopus subtree counts for the final candidates. No numerical tolerance decides an inequality.
