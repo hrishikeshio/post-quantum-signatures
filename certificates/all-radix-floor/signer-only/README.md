@@ -27,6 +27,6 @@ Use Linux with Docker, the pinned `open-math-full-lean` image and the verifier r
 python3 verify.py /path/to/pnp.fun --kernel-memory-gib 12 --output minima-evidence.json
 ```
 
-The standalone runner exports `SignerBytes.minima` and compares reachable declarations and axioms against the pinned Mathlib baseline. It allows 12 GiB for con-leche and con-ron and a two-hour overall time limit. The protocol's separate hosted checker retains its own resource and size limits. [Verifier source](https://github.com/MuncleUscles/pnp.fun/tree/5c34c5d6d50e8e4da0932cbbf3d692315ea662f7)
+All six independent kernels accepted the 47,173,459-byte export. The baseline audit found 9,934 reachable declarations and only `propext`, `Classical.choice` and `Quot.sound`. The complete replay took 963.1 seconds. The runner allows 12 GiB for con-leche and con-ron and a two-hour overall time limit. The protocol's separate hosted checker retains its own resource and size limits. [Replay evidence](minima-evidence.json) · [Verifier source](https://github.com/MuncleUscles/pnp.fun/tree/5c34c5d6d50e8e4da0932cbbf3d692315ea662f7)
 
 To replay the size, work and gas columns, use SageMath 10.6 with the study at `00d4244949b27dd5e419d988037f55918b8aa7a6`. Run `sage --preparse costs.sage` there, then `sage -python /path/to/check_sage.py`. The script supplies each witness's full-word length explicitly. The expected output is in `sage-results.jsonl`.
