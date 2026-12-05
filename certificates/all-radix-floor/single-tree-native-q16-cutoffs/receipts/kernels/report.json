@@ -1,0 +1,181 @@
+{
+  "result": "pass",
+  "scope": "standalone six-kernel replay of an existing serialized proof",
+  "protocol_revision_for_cli": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+  "lean_release_archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+  "runner_sha256": "cb0731db19d8367b65e4bc2031dbe68e4d0d2a56cf8a387b282ef954c8b05688",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "selected_checkers": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "binary_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+    "leanchecker-paranoid": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+    "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+    "nanoda_bin": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+    "con-leche": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+    "con-ron": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+  },
+  "limits": {
+    "wall_seconds": 1800,
+    "virtual_address_space_bytes": 17179869184,
+    "cpu_affinity": [
+      3
+    ],
+    "log_bytes_per_stream": 32768,
+    "filesystem": "read-only toolchain, proof and system libraries, private tmpfs",
+    "network": "private network namespace"
+  },
+  "checks": {
+    "leanchecker": {
+      "command": [
+        "/opt/lean/bin/leanchecker",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.678,
+      "stdout": {
+        "file": "leanchecker.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "leanchecker.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "leanchecker-paranoid": {
+      "command": [
+        "/opt/lean/bin/leanchecker-paranoid",
+        "--silent",
+        "--from-export",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.791,
+      "stdout": {
+        "file": "leanchecker-paranoid.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "leanchecker-paranoid.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "lean4lean": {
+      "command": [
+        "/opt/lean/bin/lean4lean",
+        "--import",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 6.53,
+      "stdout": {
+        "file": "lean4lean.stdout",
+        "bytes": 26,
+        "sha256": "c917694d626b8f0cb4db4a53c27758f242b0c3aa4754e814827c8b2a10322cad"
+      },
+      "stderr": {
+        "file": "lean4lean.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "nanoda": {
+      "command": [
+        "/opt/lean/bin/nanoda_bin",
+        "/input/nanoda.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.15,
+      "stdout": {
+        "file": "nanoda.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "file": "nanoda.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "con-leche": {
+      "command": [
+        "/opt/lean/bin/con-leche",
+        "--verified",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 12.241,
+      "stdout": {
+        "file": "con-leche.stdout",
+        "bytes": 51,
+        "sha256": "8f78605bdfad277071148b4d3d444953e21b2e4a270704a10b557b9015203274"
+      },
+      "stderr": {
+        "file": "con-leche.stderr",
+        "bytes": 162,
+        "sha256": "6705e65c397918977c7d1da98d494d4c37d4cd44b9b890b467bd781ae3ed4f59"
+      }
+    },
+    "con-ron": {
+      "command": [
+        "/opt/lean/bin/con-ron",
+        "--verified",
+        "--jobs=1",
+        "/input/proof.ndjson"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 143.417,
+      "stdout": {
+        "file": "con-ron.stdout",
+        "bytes": 49,
+        "sha256": "fc8e05230bdcb5186f11b314fc41c9007b75727477fade64af8a105645cf859f"
+      },
+      "stderr": {
+        "file": "con-ron.stderr",
+        "bytes": 160,
+        "sha256": "b765c67dc18be0dc15dcc90598f61f229ab4784e48fadf939807cea16858ae8c"
+      }
+    }
+  },
+  "source_sha256": "2a3f86d7c6e7ad9c82457f91cbf3215fcabe0013dd9129e5f274b94cebbe32d1",
+  "candidate_bytes": 21302184,
+  "candidate_sha256": "3a49ef8bfe12e0a223bde3179cbac1c2f7698a57d9d89ffd9a0139e0c8471226",
+  "nanoda_config_sha256": "e89c73b8959bd61df06c1d3ac8093442da7e27d7233d0c198d982d63c381a206",
+  "toolchain_probe": {
+    "command": [
+      "/opt/lean/bin/lean",
+      "--version"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.631,
+    "stdout": {
+      "file": "lean-version.stdout",
+      "bytes": 106,
+      "sha256": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2"
+    },
+    "stderr": {
+      "file": "lean-version.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "toolchain_id": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}

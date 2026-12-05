@@ -1,0 +1,4 @@
+'FullWordSingle16.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullWordPorsModel.exactWorkLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneTreePors.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=80.47 peak_rss=3155228 exit=0

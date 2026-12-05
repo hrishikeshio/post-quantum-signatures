@@ -1,0 +1,85 @@
+{
+  "result": "pass",
+  "semantics_count": 37,
+  "largest_lines": [
+    [
+      3042,
+      "def SELF.Single16Terminal.choicesDirect : (forall SELF.PorsOctopus.Sha"
+    ],
+    [
+      2662,
+      "theorem : (forall SELF.Single16Terminal.Row (forall Nat (forall Nat (f"
+    ],
+    [
+      2112,
+      "def SELF.Single16Terminal.refGas : (forall SELF.Single16Terminal.Row N"
+    ],
+    [
+      1974,
+      "def SELF.Single16Terminal.accepts : (forall SELF.Single16Terminal.Row "
+    ],
+    [
+      1244,
+      "def SELF.Single16Terminal.selectedTree : (forall SELF.Single16Terminal"
+    ],
+    [
+      1118,
+      "def SELF.Single16Terminal.chosen : (forall SELF.Single16Terminal.Row ("
+    ],
+    [
+      1081,
+      "def SELF.Single16Terminal.hGas : (forall Nat Nat) := (lambda Nat (app "
+    ],
+    [
+      1042,
+      "def SELF.Single16Terminal.costDirect : (forall SELF.PorsOctopus.Shape "
+    ],
+    [
+      1037,
+      "def SELF.Single16Terminal.rows : (app List.{0} SELF.Single16Terminal.R"
+    ],
+    [
+      1010,
+      "def SELF.Single16Terminal.treeWork : (forall SELF.Single16Terminal.Row"
+    ],
+    [
+      960,
+      "def SELF.Single16Terminal.countDirect : (forall SELF.PorsOctopus.Shape"
+    ],
+    [
+      935,
+      "def SELF.Single16Terminal.field : (forall Nat (forall Nat Nat)) := (la"
+    ]
+  ],
+  "scope": "local native bundle assembly, trust-zero compile and rendered Mathlib audit",
+  "native_proof_and_statement_json_bytes": 61469,
+  "bundle_bytes": 30377,
+  "bundle_sha256": "87747ef6420fac75da51674fa5130d8f1aacf278585f7b35650c4c68cce10b12",
+  "source_sha256": "481f41f49b83df3278e3b150046e78040c88e9539da04bb9e328079855c8f83b",
+  "bundle_source_bytes": 29572,
+  "candidate_source_sha256": "2a3f86d7c6e7ad9c82457f91cbf3215fcabe0013dd9129e5f274b94cebbe32d1",
+  "target": "B_87747ef6420fac75da51674fa5130d8f1aacf278585f7b35650c4c68cce10b12.Single16Terminal.exclusion",
+  "exact_octopus_links": [
+    "Single16Counts.cost_g9_17",
+    "Single16Counts.cost_g10_16",
+    "Single16Counts.cost_g10_17",
+    "Single16Counts.cost_g11_16",
+    "Single16Terminal.tree_eq",
+    "Single16Terminal.choicesDirect_eq",
+    "Single16Terminal.countDirect_eq",
+    "Single16Terminal.costDirect_eq",
+    "FastOctopus.decoded_eq"
+  ],
+  "statement_bytes": 30170,
+  "statement_hash": "203436975af267b41c78c8c0cb099cf48ef3294a807dce3bda5d629e017a7e7a",
+  "definitions_hash": "af2bdeca267e4fb4e935768a4b4ea96f6cd507c8d1018081fdf63e6f3cee60d8",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable": 5595,
+  "proof_bytes": 21302184,
+  "export_sha256": "3a49ef8bfe12e0a223bde3179cbac1c2f7698a57d9d89ffd9a0139e0c8471226",
+  "baseline_sha256": "86dc315b5a568836ee0b4d8478311703d4566c64802ecacbf005286d7c670d69"
+}

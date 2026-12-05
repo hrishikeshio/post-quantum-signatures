@@ -1,0 +1,3 @@
+'B_87747ef6420fac75da51674fa5130d8f1aacf278585f7b35650c4c68cce10b12.Single16Terminal.exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

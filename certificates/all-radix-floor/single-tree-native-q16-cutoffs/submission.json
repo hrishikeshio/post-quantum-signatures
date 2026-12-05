@@ -1,0 +1,58 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "Exclude q16 one-tree PORS+FP terminal cases below 2,980 bytes",
+  "research_direction": "Wave 3 Challenge III-C, full-word one-tree PORS+FP exact cutoff certificate at 65,536 queries.",
+  "claim": "For the 15 listed q16 PORS+FP one-layer geometries, the exact Octopus chooser excludes every profile below 2,980 bytes under 10 million signing hashes, 450 raw verifier hashes and the WOTS word-volume bound.",
+  "novelty": "Exact Octopus retries eliminate all 46 cutoff cells across four canonical tree shapes. One cell fails current acceptance. The other accepts earlier at cutoff 123.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/137#issuecomment-7440331651",
+      "relationship": "The standalone proof gives the 2,980-byte optimum with both hash caps."
+    },
+    {
+      "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/tree/00d4244949b27dd5e419d988037f55918b8aa7a6",
+      "relationship": "Defines the Octopus chooser and hash cost formulas."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/133",
+      "relationship": "zuoji-dev studied a distinct, fixed-layer height-14 FORS+C signing window."
+    }
+  ],
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/post-quantum-signatures/pull/137#issuecomment-7440331651",
+        "title": "Full-word single-tree exact minima",
+        "authors": [
+          "Hrishikesh Huilgolkar (@hrishikeshio)"
+        ],
+        "relationship": "The standalone proof gives the 2,980-byte optimum with both hash caps.",
+        "priority_evidence": "PR 137 published the full result first."
+      },
+      {
+        "reference": "https://github.com/nconsigny/EVM-SPHINCs-Parameters/tree/00d4244949b27dd5e419d988037f55918b8aa7a6",
+        "title": "Pinned SPHINCS− parameter study",
+        "authors": [
+          "nconsigny"
+        ],
+        "relationship": "Defines the Octopus chooser and hash cost formulas.",
+        "priority_evidence": "The study precedes this formalization."
+      }
+    ],
+    "discovery_basis": "Exact retry counts and first acceptance let weak compositions exclude the residuals."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/q16-one-tree-pors-canonical-cutoffs.json",
+    "reproduce": "Run pnp check research/submissions/q16-one-tree-pors-canonical-cutoffs.json --lean. The theorem is Single16Terminal.exclusion."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xf3C292732BDcb60C83aFf4624aF65d1e89C42696",
+    "contributions": "Hrishikesh Huilgolkar (@hrishikeshio) is the contributor and sole credit recipient. AI tools assisted with computation and Lean."
+  },
+  "limitations": "The theorem assumes residual geometry membership. The standalone proof derives it and supplies attainment. FORS+C is outside this artifact."
+}
