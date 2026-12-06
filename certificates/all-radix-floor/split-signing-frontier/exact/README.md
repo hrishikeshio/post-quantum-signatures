@@ -38,4 +38,6 @@ The serialized theorem occupies 84,116,787 bytes and has SHA-256 `482f3d5c7e20e4
 
 A second build extracted the published archive into an empty directory and compiled all 87 research modules against the pinned Lean and Mathlib libraries. It reproduced the selected theorem export byte for byte. The build and comparison took 31 minutes and 48 seconds. [Clean build and per-module receipts](clean-rebuild.json)
 
+All six pinned proof checkers accepted that same export. Five ran with one worker each. The sixth, con-ron, ran in verified mode with two workers and finished in 42 minutes and 20 seconds. The receipt archive binds every checker to its binary, arguments, result and proof hash. [Verification commands, raw logs and receipts](composite/README.md)
+
 Verify the source archive with SHA-256 `3070dab672ff8493ec7c8b8b44c4dee76b75bb249eba6a698613dc610b375bfa`. Its README gives the commands for rebuilding from source, exporting the theorem, auditing it against a fresh library baseline, and running the six checkers. Use the Lean, Mathlib and verifier revisions in the archive's `pins.json`.
