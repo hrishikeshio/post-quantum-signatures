@@ -25,4 +25,6 @@ Lean 4.36.0 compiled the combined theorem at trust level zero, with `propext`, `
 
 The serialized theorem occupies 84,116,787 bytes and has SHA-256 `482f3d5c7e20e4d45827b7c0938489405e7cac5ca3649d3aa98f082d2ed2d3e6`. An audit traced 14,295 declarations, including 4,854 outside the fresh library baseline. The dependency graph reaches both coverage proofs and the individual attainment proof for each of the nine pairs. [Dependency audit](dependency-audit.json)
 
+A second build extracted the published archive into an empty directory and compiled all 87 research modules against the pinned Lean and Mathlib libraries. It reproduced the selected theorem export byte for byte. The build and comparison took 31 minutes and 48 seconds. [Clean build and per-module receipts](clean-rebuild.json)
+
 Verify the source archive with SHA-256 `3070dab672ff8493ec7c8b8b44c4dee76b75bb249eba6a698613dc610b375bfa`. Its README gives the commands for rebuilding from source, exporting the theorem, auditing it against a fresh library baseline, and running the six checkers. Use the Lean, Mathlib and verifier revisions in the archive's `pins.json`.
