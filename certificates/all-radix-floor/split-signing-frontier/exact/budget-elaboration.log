@@ -1,0 +1,7 @@
+'FrontierSet.BudgetQueries.fits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSet.BudgetQueries.fitsInt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSet.BudgetQueries.q16_9500000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSet.BudgetQueries.q16_9250000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSet.BudgetQueries.q20_9500000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSet.BudgetQueries.q20_9250000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSet.BudgetQueries.q20_9210000' depends on axioms: [propext, Classical.choice, Quot.sound]

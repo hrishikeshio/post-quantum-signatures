@@ -19,6 +19,17 @@ The model allows any positive number of layers, including one, and independently
 
 The proof constructs a legal profile for each listed pair. To prove the list complete, it shows that every feasible profile at the minimum size has at least the signing work and verifier gas of some listed pair. The two volume-specific proofs use exact integer bounds on cutoff choice, gas, signing work and WOTS+C word counts. Finally, it checks that no listed pair improves on another in both coordinates. [Lower bound at 65,536 queries](MixedFrontier16.lean) · [Lower bound at 1,048,576 queries](MixedFrontier20.lean) · [Nine attaining profiles](../Frontier.lean)
 
+## Choosing a signing budget
+
+`fits_iff` proves that a minimum-size profile meets a pair of signing and gas limits exactly when a listed row meets both. For example, a signer with a budget of 9.5 million expected hashes can verify a 2,984-byte signature for 211,842 modeled gas. Lowering that signing budget to 9.25 million raises its minimum verifier gas by 194. At 2,792 bytes the same reduction takes the signer below the least feasible signing work. The caps apply to the expected number of signing hashes. Individual signing attempts can take longer. [Budget theorem](BudgetQueries.lean) · [Trust-zero build and axiom report](budget-elaboration.log)
+
+| Expected signing-hash limit | Minimum gas at 2,792 bytes and 65,536 queries | Minimum gas at 2,984 bytes and 1,048,576 queries |
+| ---: | ---: | ---: |
+| 9,500,000 | 205,857 | 211,842 |
+| 9,250,000 | No feasible profile | 212,036 |
+
+At 1,048,576 queries, a 9,210,000-hash budget gives a minimum of 212,231 gas. To recheck the budget results, compile `BudgetQueries.lean` after rebuilding the archive, with the archive's `oleans` directory on `LEAN_PATH` alongside the pinned Mathlib libraries.
+
 ## Verification
 
 Lean 4.36.0 compiled the combined theorem at trust level zero, with `propext`, `Classical.choice` and `Quot.sound` as its only axioms. The archive contains the complete 87-module research source closure and replay scripts. All 61 research sources used for the earlier gas minimum have identical bytes here. [Build log](elaboration.log) · [Source hashes and imports](sources.json) · [Complete replay archive](checked-source.zip)
