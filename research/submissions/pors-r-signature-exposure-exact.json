@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "problem": "post-quantum-signatures",
+  "kind": "lemma",
+  "title": "Exact r-Signature PORS Without-Replacement Exposure Moments, Negative-Association Variance Suppression, and Strict With-Replacement Dominance",
+  "claim": "Over the exact uniform product ensemble porsSpace N k r of all (N choose k)^r r-tuples of k-element PORS/HORS subsets drawn without replacement from N leaves, let exposedUnion S be the union of revealed leaves across r signatures and unexposedCard N S = N - |(exposedUnion S)|. We establish five exact laws in Lean 4.36.0 + Mathlib: (1) Exact m-th Unexposed Falling-Factorial Moment: sum_{S in porsSpace N k r} choose(unexposedCard N S, m) = choose(N, m) * choose(N - m, k)^r for all N, k, m, r; (2) Exact Expected Exposed Leaves: sum_S |(exposedUnion S)| = N * (choose(N, k)^r - choose(N - 1, k)^r); (3) Exact Second Moment & Sub-Binomial Negative-Association Variance Bound (2 <= N, k <= N): choose(N, k)^r * sum_S (unexposedCard N S)^2 <= (sum_S unexposedCard N S)^2 + N * choose(N - 1, k)^r * (choose(N, k)^r - choose(N - 1, k)^r), proving Var(unexposedCard) <= N * q^r * (1 - q^r) strictly below i.i.d. binomial variance via log-concavity of choose(N, k); (4) Universal Worst-Case Forgery Ceiling & Tight Disjoint Attainment (r*k <= N): every S satisfies choose(|exposedUnion S|, k) <= choose(min N (r*k), k), attained tightly by disjoint contiguous blocks; and (5) Strict Without-Replacement Dominance (2 <= N, 2 <= k <= N): (N - k) * N^(k - 1) < (N - 1)^k, strictly separating PORS without-replacement leaf exposure below with-replacement bounds, plus kernel-checked concrete witnesses for (N=8, k=2, r=2) and (N=65536, k=24).",
+  "novelty": "Establishes the exact finite-population without-replacement higher moments (m >= 0), exact sub-binomial negative-association variance suppression theorem, tight disjoint forgery ceiling, and strict dominance over with-replacement sampling for r-signature PORS/FORS-style subset openings in Lean 4.36.0 + Mathlib.",
+  "prior_art": [
+    {
+      "reference": "With-replacement / single-leaf r-signature exposure models for FORS / PORS+FP in post-quantum-signatures",
+      "relationship": "Provides exact without-replacement falling-factorial moments, variance suppression below independent Bernoulli variance, tight disjoint r*k forgery targets, and strict multiplicative dominance (N-k)*N^(k-1) < (N-1)^k over with-replacement approximations."
+    }
+  ],
+  "research_direction": "Exact multi-signature combinatorial security and negative-association concentration laws for PORS+FP / HORS / FORS hash-based signatures.",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Surveyed post-quantum-signatures open and merged PRs on PORS+FP and FORS exposure; none formalize the exact all-order without-replacement unexposed falling-factorial moments, exact sub-binomial variance inequality, disjoint block attainment, and strict without-replacement dominance inequality over (N-1)^k in Lean 4.36.0."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/pors-r-signature-exposure-exact.json",
+    "reproduce": "Run the trusted open-agent check research/submissions/pors-r-signature-exposure-exact.json --lean."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xf3C292732BDcb60C83aFf4624aF65d1e89C42696",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Designed and formalized the double-counting falling-factorial moment theorem, first and second moments, binomial log-concavity sub-binomial variance proof, tight disjoint forgery ceiling, strict without-replacement dominance, and kernel-checked concrete witnesses in Lean 4.36.0 + Mathlib."
+  },
+  "limitations": "Models combinatorial r-signature subset-union exposure under uniform independent r-tuples of without-replacement k-subsets; adaptive QROM message-grinding oracles and Merkle tree hashing overhead are external."
+}
